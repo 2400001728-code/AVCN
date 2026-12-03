@@ -1,0 +1,5696 @@
+// Auto-generated from Module 1-8 PDFs & Answer for MCQs 1-8 Excel files
+window.AVCN_DATA = {
+  "course": {
+    "title": "Anh Văn Chuyên Ngành CNTT (AVCN)",
+    "subtitle": "Faculty of Information Technology — Nguyen Tat Thanh University",
+    "author": "Dr. Cao Van Kien",
+    "totalModules": 8,
+    "totalQuestions": 320,
+    "totalVocab": 120
+  },
+  "modules": [
+    {
+      "id": 1,
+      "title": "Computer Today",
+      "titleVi": "Máy tính ngày nay",
+      "sourceFile": "Module 1 Computer Today.pdf",
+      "intro": "Introduction to MODULE 1: COMPUTER TODAY The lesson will be In this module, students This interactive approach conducted through 40 multiple-choice questions, will explore key concepts helps students solidify about modern computers, foundational knowledge designed to enhance understanding of the their roles, and while engaging with real- applications in daily life. world examples. current state and impact of computer technology.",
+      "questions": [
+        {
+          "id": "m1-q1",
+          "number": 1,
+          "question": "How can computer become miraculous?",
+          "options": {
+            "A": "Due to CPU",
+            "B": "Due to main memory",
+            "C": "Due to hardware and software",
+            "D": "Due to peripherals."
+          },
+          "answer": "C",
+          "vi": "Tại sao máy tính có thể trở nên kỳ diệu (làm được nhiều việc phi thường)? — Nhờ có phần cứng (hardware) và phần mềm (software).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q2",
+          "number": 2,
+          "question": "What are the results produced by a computer?",
+          "options": {
+            "A": "input",
+            "B": "devices",
+            "C": "monitor",
+            "D": "information"
+          },
+          "answer": "D",
+          "vi": "Kết quả do máy tính tạo ra được gọi là gì? — Information (thông tin).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q3",
+          "number": 3,
+          "question": "Information in the form of data is called……………..",
+          "options": {
+            "A": "hardware",
+            "B": "software",
+            "C": "data",
+            "D": "peripheral"
+          },
+          "answer": "C",
+          "vi": "Thông tin ở dạng dữ liệu thô để máy tính xử lý được gọi là gì? — Data (dữ liệu).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q4",
+          "number": 4,
+          "question": "What has the same meaning as a monitor?",
+          "options": {
+            "A": "Visual Display Unit",
+            "B": "Screen",
+            "C": "A & B",
+            "D": "None of the above"
+          },
+          "answer": "C",
+          "vi": "Từ nào có cùng nghĩa với 'monitor' (màn hình)? — Cả A (Visual Display Unit) và B (Screen).",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m1-q5",
+          "number": 5,
+          "question": "What are physical units that attached to the PC?",
+          "options": {
+            "A": "hardware",
+            "B": "software",
+            "C": "data",
+            "D": "peripheral"
+          },
+          "answer": "D",
+          "vi": "Những thiết bị vật lý gắn thêm vào PC gọi là gì? — Peripheral (thiết bị ngoại vi).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q6",
+          "number": 6,
+          "question": "What dose PC stand for?",
+          "options": {
+            "A": "powerful Computer",
+            "B": "personal Counter",
+            "C": "Personal computer",
+            "D": "Pocket Computer"
+          },
+          "answer": "C",
+          "vi": "PC là viết tắt của cụm từ nào? — Personal Computer (máy tính cá nhân).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q7",
+          "number": 7,
+          "question": "What is the program used for text manipulation?",
+          "options": {
+            "A": "Spreadsheet",
+            "B": "Graphic design",
+            "C": "Word processor",
+            "D": "Animation"
+          },
+          "answer": "C",
+          "vi": "Chương trình dùng để xử lý/soạn thảo văn bản là gì? — Word processor (trình xử lý văn bản).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q8",
+          "number": 8,
+          "question": "Results produced by the computer system is called …………",
+          "options": {
+            "A": "output",
+            "B": "input",
+            "C": "monitor",
+            "D": "port"
+          },
+          "answer": "A",
+          "vi": "Kết quả do hệ thống máy tính xuất ra được gọi là gì? — Output (đầu ra).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q9",
+          "number": 9,
+          "question": "The physical parts that make up a computer system is called …………….",
+          "options": {
+            "A": "software",
+            "B": "hardware",
+            "C": "peripheral",
+            "D": "data"
+          },
+          "answer": "B",
+          "vi": "Các bộ phận vật lý cấu thành hệ thống máy tính được gọi là gì? — Hardware (phần cứng).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q10",
+          "number": 10,
+          "question": "What is visual display unit?",
+          "options": {
+            "A": "peripheral",
+            "B": "microprocessor",
+            "C": "disk",
+            "D": "drive"
+          },
+          "answer": "A",
+          "vi": "Visual Display Unit (màn hình hiển thị) thuộc loại gì? — Peripheral (thiết bị ngoại vi).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q11",
+          "number": 11,
+          "question": "With online banking, clients can easily pay bills and __________ money from the comfort of their homes.",
+          "options": {
+            "A": "send",
+            "B": "steal",
+            "C": "transfer",
+            "D": "download"
+          },
+          "answer": "C",
+          "vi": "Với ngân hàng trực tuyến, khách hàng dễ dàng thanh toán hóa đơn và 'transfer' (chuyển) tiền ngay tại nhà.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q12",
+          "number": 12,
+          "question": "Computers have become an __________ part of our lives.",
+          "options": {
+            "A": "essential",
+            "B": "available",
+            "C": "irresponsible",
+            "D": "ornamental"
+          },
+          "answer": "A",
+          "vi": "Máy tính đã trở thành một phần 'essential' (thiết yếu) trong cuộc sống của chúng ta.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q13",
+          "number": 13,
+          "question": "The web has revolutionized the way people __________ with sites such as Google and Wikipedia, you can find the information you need in seconds.",
+          "options": {
+            "A": "do research",
+            "B": "store information",
+            "C": "display data",
+            "D": "complete exercises"
+          },
+          "answer": "A",
+          "vi": "Web đã cách mạng hóa cách mọi người 'do research' (nghiên cứu/tìm kiếm thông tin) với Google và Wikipedia.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q14",
+          "number": 14,
+          "question": "Young people who have grown up with PCs and Mobile phones are often called the _________.",
+          "options": {
+            "A": "digital technology",
+            "B": "digital devices",
+            "C": "digital generation",
+            "D": "gen Z"
+          },
+          "answer": "C",
+          "vi": "Những người trẻ lớn lên cùng PC và điện thoại di động thường được gọi là 'digital generation' (thế hệ số).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q15",
+          "number": 15,
+          "question": "__________ is the most influential component. Its function is to execute program instructions and coordinate the activities of all the other units. In a way, it is the 'brain' of the computer.",
+          "options": {
+            "A": "The central processing unit",
+            "B": "The software",
+            "C": "The hardware",
+            "D": "The case"
+          },
+          "answer": "A",
+          "vi": "'The central processing unit' (CPU - Bộ xử lý trung tâm) là thành phần quan trọng nhất, được ví như 'bộ não' của máy tính.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q16",
+          "number": 16,
+          "question": "What is a collection of eight bits called?",
+          "options": {
+            "A": "byte",
+            "B": "kilobyte",
+            "C": "bit",
+            "D": "binary digit"
+          },
+          "answer": "A",
+          "vi": "Một tập hợp gồm 8 bit được gọi là gì? — Byte.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q17",
+          "number": 17,
+          "question": "Core i9, ______ has about 4.2 billion transistors, is a new intel processor.",
+          "options": {
+            "A": "it",
+            "B": "which",
+            "C": "and",
+            "D": "but"
+          },
+          "answer": "B",
+          "vi": "Mệnh đề quan hệ không xác định sau dấu phẩy chỉ vật: dùng 'which' (Core i9, cái mà có khoảng 4,2 tỷ bóng bán dẫn...).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q18",
+          "number": 18,
+          "question": "In a computer, __________ is any electronic or mechanical part you can see or touch.",
+          "options": {
+            "A": "software",
+            "B": "peripheral",
+            "C": "hardware",
+            "D": "program"
+          },
+          "answer": "C",
+          "vi": "Trong máy tính, 'hardware' (phần cứng) là bất kỳ bộ phận điện tử hoặc cơ khí nào bạn có thể nhìn thấy hoặc chạm vào.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q19",
+          "number": 19,
+          "question": "A computer is an __________ machine which can accept data in a certain form, process the data, and give the results of the processing in a specified format as information.",
+          "options": {
+            "A": "electric",
+            "B": "electronic",
+            "C": "unnecessary",
+            "D": "output"
+          },
+          "answer": "B",
+          "vi": "Máy tính là một cỗ máy 'electronic' (điện tử) tiếp nhận dữ liệu, xử lý và xuất ra thông tin.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q20",
+          "number": 20,
+          "question": "With wifi readily available, it's now easy to ______ of libraries in cafes, hotels, parks, and many other public places.",
+          "options": {
+            "A": "give presentations",
+            "B": "display data",
+            "C": "access databases",
+            "D": "download"
+          },
+          "answer": "C",
+          "vi": "Với Wi-Fi phổ biến, giờ đây thật dễ dàng 'access databases' (truy cập cơ sở dữ liệu) của thư viện ở quán cà phê, khách sạn...",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q21",
+          "number": 21,
+          "question": "Cookies allow a website to __________ on a user's machine and later retrieve it; when you visit the website again, it remembers your preferences.",
+          "options": {
+            "A": "display data",
+            "B": "store information",
+            "C": "write letters",
+            "D": "send texts"
+          },
+          "answer": "B",
+          "vi": "Cookies cho phép trang web 'store information' (lưu trữ thông tin) trên máy người dùng để ghi nhớ tùy chọn khi quay lại.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q22",
+          "number": 22,
+          "question": "Airline pilots use computers to help them control the __________.",
+          "options": {
+            "A": "car",
+            "B": "ship",
+            "C": "rocket",
+            "D": "plane"
+          },
+          "answer": "D",
+          "vi": "Phi công sử dụng máy tính để giúp họ điều khiển 'plane' (máy bay).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q23",
+          "number": 23,
+          "question": "Mobiles let you send pictures and make video calls in face-to-face mode with a/ an __________ camera.",
+          "options": {
+            "A": "attached",
+            "B": "built-in",
+            "C": "modern",
+            "D": "portable"
+          },
+          "answer": "B",
+          "vi": "Điện thoại di động cho phép chụp ảnh và gọi video với camera 'built-in' (tích hợp sẵn).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q24",
+          "number": 24,
+          "question": "In airport control towers, computers are used to manage radar systems and __________ air traffic.",
+          "options": {
+            "A": "regulate",
+            "B": "provide",
+            "C": "encourage",
+            "D": "connect"
+          },
+          "answer": "A",
+          "vi": "Tại tháp kiểm soát không lưu, máy tính dùng để quản lý radar và 'regulate' (điều tiết) giao thông hàng không.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q25",
+          "number": 25,
+          "question": "ICT is the acronym for:",
+          "options": {
+            "A": "Internet and Computer Technology",
+            "B": "Internet and Content Technology",
+            "C": "Internet and Computer Transfer",
+            "D": "Information and Communication Technology"
+          },
+          "answer": "D",
+          "vi": "ICT là chữ viết tắt của cụm từ nào? — Information and Communication Technology (Công nghệ Thông tin và Truyền thông).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q26",
+          "number": 26,
+          "question": "Which one of the following is an example of mobile technology?",
+          "options": {
+            "A": "Digital camera",
+            "B": "Laser printer",
+            "C": "Smartphone",
+            "D": "Desktop computer"
+          },
+          "answer": "C",
+          "vi": "Ví dụ nào sau đây là công nghệ di động? — Smartphone (điện thoại thông minh).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q27",
+          "number": 27,
+          "question": "Which one of the following best describes the term hardware?",
+          "options": {
+            "A": "The physical components of a computer system",
+            "B": "The applications installed",
+            "C": "The program that controls saving data",
+            "D": "The parts of a computer system you can touch"
+          },
+          "answer": "A",
+          "vi": "Câu nào mô tả đúng nhất thuật ngữ 'hardware'? — Các thành phần vật lý của hệ thống máy tính.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q28",
+          "number": 28,
+          "question": "Which one of the following parts of the computer is responsible for controlling instructions to the hardware?",
+          "options": {
+            "A": "CD Drive",
+            "B": "Processor",
+            "C": "Power Supply",
+            "D": "Disk Drive"
+          },
+          "answer": "B",
+          "vi": "Bộ phận nào của máy tính chịu trách nhiệm điều khiển các lệnh gửi tới phần cứng? — Processor (bộ vi xử lý).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q29",
+          "number": 29,
+          "question": "Which one of the following describes RAM (Random Access Memory)?",
+          "options": {
+            "A": "RAM is read-and-write memory",
+            "B": "RAM is write-only memory",
+            "C": "RAM is a peripheral",
+            "D": "RAM cannot be changed"
+          },
+          "answer": "A",
+          "vi": "Câu nào mô tả đúng về RAM (Random Access Memory)? — RAM là bộ nhớ có thể đọc và ghi (read-and-write memory).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q30",
+          "number": 30,
+          "question": "The main purpose of RAM is to provide a:",
+          "options": {
+            "A": "Permanent storage area for data",
+            "B": "Removable storage medium for permanent data",
+            "C": "Temporary storage area for instructions and data",
+            "D": "Transfer of data from computer to screen"
+          },
+          "answer": "C",
+          "vi": "Mục đích chính của RAM là cung cấp: — Vùng lưu trữ tạm thời cho các lệnh và dữ liệu.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q31",
+          "number": 31,
+          "question": "Which one of the following does not use a Universal Serial Bus (USB) port?",
+          "options": {
+            "A": "Camcorder",
+            "B": "Memory stick",
+            "C": "Keyboard",
+            "D": "Scanner"
+          },
+          "answer": "A",
+          "vi": "Thiết bị nào sau đây thường không dùng cổng USB? — Camcorder (máy quay phim - theo bộ đề này dùng HDMI).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q32",
+          "number": 32,
+          "question": "Which one of the following uses a High-Definition Multimedia Interface (HDMI) port?",
+          "options": {
+            "A": "USB memory stick",
+            "B": "Keyboard",
+            "C": "Camcorder",
+            "D": "Scanner"
+          },
+          "answer": "C",
+          "vi": "Thiết bị nào sau đây sử dụng cổng HDMI? — Camcorder (máy quay phim).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q33",
+          "number": 33,
+          "question": "How do you connect a flash drive to a computer? connect the flash drive to:",
+          "options": {
+            "A": "The HDMI port on the computer",
+            "B": "The USB port on the computer",
+            "C": "The USB port on the printer",
+            "D": "The serial port on the computer"
+          },
+          "answer": "B",
+          "vi": "Làm thế nào để kết nối ổ flash (USB) với máy tính? — Cắm vào cổng USB trên máy tính.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q34",
+          "number": 34,
+          "question": "Which of the following routines connects a media player to a computer? use a cable to connect the media player to:",
+          "options": {
+            "A": "The computer's HDMI port.",
+            "B": "The computer's serial port.",
+            "C": "The computer's USB port.",
+            "D": "A printer."
+          },
+          "answer": "C",
+          "vi": "Cách kết nối máy nghe nhạc/media player với máy tính? — Dùng cáp nối vào cổng USB của máy tính.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q35",
+          "number": 35,
+          "question": "Software can best be described as:",
+          "options": {
+            "A": "The team of people who use the computer",
+            "B": "Programmed instructions for the computer perform tasks",
+            "C": "Computer-generated printed output",
+            "D": "The physical parts of a computer that cannot be seen"
+          },
+          "answer": "B",
+          "vi": "Phần mềm (Software) được mô tả đúng nhất là: — Các chỉ thị được lập trình để máy tính thực hiện tác vụ.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q36",
+          "number": 36,
+          "question": "A computer's operating system:",
+          "options": {
+            "A": "Schedules computer operators",
+            "B": "Manages hardware and memory",
+            "C": "Designs databases",
+            "D": "Sends emails"
+          },
+          "answer": "B",
+          "vi": "Hệ điều hành (Operating system) của máy tính có nhiệm vụ: — Quản lý phần cứng và bộ nhớ.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q37",
+          "number": 37,
+          "question": "Which one of the following is not an operating system?",
+          "options": {
+            "A": "Linux",
+            "B": "Windows 7",
+            "C": "PowerPoint",
+            "D": "Mac OS"
+          },
+          "answer": "C",
+          "vi": "Phần mềm nào sau đây KHÔNG phải là hệ điều hành? — PowerPoint (là phần mềm trình chiếu).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q38",
+          "number": 38,
+          "question": "Which one of the following is an example of software?",
+          "options": {
+            "A": "A printer",
+            "B": "A memory stick",
+            "C": "RAM.",
+            "D": "An Internet browser."
+          },
+          "answer": "D",
+          "vi": "Ví dụ nào sau đây là phần mềm? — An Internet browser (trình duyệt Internet).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q39",
+          "number": 39,
+          "question": "Instant messaging is an example of:",
+          "options": {
+            "A": "Media software",
+            "B": "E-mail application software",
+            "C": "Communication software",
+            "D": "Design software"
+          },
+          "answer": "C",
+          "vi": "Nhắn tin tức thời (Instant messaging) là ví dụ của: — Communication software (phần mềm giao tiếp/truyền thông).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m1-q40",
+          "number": 40,
+          "question": "Which one of the following is an agreement for the end-user to accept before using proprietary software?",
+          "options": {
+            "A": "End-user allowance agreement",
+            "B": "End-user license agreement",
+            "C": "End-user agreement",
+            "D": "End-user permission"
+          },
+          "answer": "B",
+          "vi": "Thỏa thuận người dùng cuối phải chấp nhận trước khi sử dụng phần mềm bản quyền gọi là gì? — End-user license agreement (EULA).",
+          "lockOptionOrder": false
+        }
+      ],
+      "color": "#6366f1",
+      "short": "M1",
+      "topics": [
+        "Hardware & Software",
+        "CPU & Memory",
+        "Ports & Peripherals"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Input/Output Devices",
+      "titleVi": "Thiết bị vào / ra",
+      "sourceFile": "Module 2 Input Output Devices.pdf",
+      "intro": "Introduction to MODULE 2: INPUT/OUTPUT DEVICES • In this module, students will learn about the essential components that allow interaction between users and computers. • Through 40 multiple-choice questions, this lesson will cover the functions and examples of various input and output devices, providing a comprehensive understanding of how data is entered and displayed in computing systems.",
+      "questions": [
+        {
+          "id": "m2-q1",
+          "number": 1,
+          "question": "What is the best definition of ‘mouse pointer’?",
+          "options": {
+            "A": "A special icon (normally an arrow) that indicates the current location of the mouse on the desktop screen.",
+            "B": "To press the right-side mouse button",
+            "C": "A hardware peripheral designed to ‘scan’ products into an inventory tracking system.",
+            "D": "All the above"
+          },
+          "answer": "A",
+          "vi": "Định nghĩa đúng nhất của 'mouse pointer' (con trỏ chuột)? — Biểu tượng đặc biệt (thường là mũi tên) chỉ vị trí hiện tại của chuột trên màn hình.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m2-q2",
+          "number": 2,
+          "question": "A pen shaped device which can sense light, and is used to point at spots on a video screen.",
+          "options": {
+            "A": "Mouse",
+            "B": "Light pen",
+            "C": "Joystick",
+            "D": "Plotter"
+          },
+          "answer": "B",
+          "vi": "Thiết bị hình cây bút cảm nhận ánh sáng, dùng để chỉ vào các điểm trên màn hình? — Light pen (bút quang).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q3",
+          "number": 3,
+          "question": "What is the best definition of ‘input device’?",
+          "options": {
+            "A": "A handheld input device for computers with one or more buttons and a rounded body meant to be slide around on a pad or flat surface.",
+            "B": "An input device or mouse alternative using a sensitive rectangular surface and a stylus",
+            "C": "A peripheral used primarily to enter data into a computer",
+            "D": "An input device using a light-sensitive pen shaped handle which can be used to draw on the computer screen"
+          },
+          "answer": "C",
+          "vi": "Định nghĩa đúng nhất của 'input device' (thiết bị đầu vào)? — Thiết bị ngoại vi chủ yếu dùng để nhập dữ liệu vào máy tính.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q4",
+          "number": 4,
+          "question": "What is the best definition of ‘speech recognition’?",
+          "options": {
+            "A": "The ability of a computer to convert spoken words from a user into usable data.",
+            "B": "A handheld input device for computers with one or more buttons and a rounded body meant to be slid around on a pad or flat surface",
+            "C": "An input device using a light- sensitive pen shaped handle which can be used to draw on the computer screen",
+            "D": "A hardware device plugged into a computer’s sound card optimized for voice commands or other audio recording"
+          },
+          "answer": "A",
+          "vi": "Định nghĩa đúng nhất của 'speech recognition' (nhận dạng giọng nói)? — Khả năng máy tính chuyển lời nói của người dùng thành dữ liệu sử dụng được.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q5",
+          "number": 5,
+          "question": "Data is transferred from the internal memory to the arithmetic –logical unit along………… known as buses.",
+          "options": {
+            "A": "cables",
+            "B": "roads",
+            "C": "paths",
+            "D": "channels"
+          },
+          "answer": "D",
+          "vi": "Dữ liệu được truyền từ bộ nhớ trong đến ALU dọc theo các 'channels' (kênh truyền) gọi là bus.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q6",
+          "number": 6,
+          "question": "What is the best definition of ‘right-click’?",
+          "options": {
+            "A": "An input device using a light- sensitive pen shaped handle which can be used to draw on the computer screen",
+            "B": "An input device or mouse alternative using a sensitive rectangular surface and a stylus",
+            "C": "To press the right-side mouse button",
+            "D": "An input device with a vertical rod mounted on a base used to control pointing devices or on-screen objects; normally with one or more buttons"
+          },
+          "answer": "C",
+          "vi": "Định nghĩa đúng nhất của 'right-click' (nhấp chuột phải)? — Nhấn nút chuột bên phải.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q7",
+          "number": 7,
+          "question": "Which device of computer operation dispenses with the use of the keyboard?",
+          "options": {
+            "A": "Mouse",
+            "B": "Touch",
+            "C": "Joystick",
+            "D": "Light pen"
+          },
+          "answer": "B",
+          "vi": "Thiết bị nào giúp thao tác máy tính mà không cần dùng bàn phím? — Touch (màn hình cảm ứng).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q8",
+          "number": 8,
+          "question": "The feed data into and accept device that can both data from a computer is..….",
+          "options": {
+            "A": "ALU",
+            "B": "Input/Output device",
+            "C": "CPU",
+            "D": "All of the above"
+          },
+          "answer": "B",
+          "vi": "Thiết bị có thể vừa nhập dữ liệu vào vừa nhận dữ liệu từ máy tính là: — Input/Output device (thiết bị vào/ra).",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m2-q9",
+          "number": 9,
+          "question": "What is the best definition of ‘barcode reader’?",
+          "options": {
+            "A": "an input device using a light- sensitive pen shaped handle which can be used to draw on the computer screen",
+            "B": "an input device with a vertical rod mounted on a base used to control pointing devices or on-screen objects; normally with one or more buttons",
+            "C": "a hardware peripheral designed to ‘scan’ products into an inventory tracking system"
+          },
+          "answer": "C",
+          "vi": "Định nghĩa đúng nhất của 'barcode reader' (máy đọc mã vạch)? — Thiết bị ngoại vi quét sản phẩm vào hệ thống theo dõi hàng tồn kho.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q10",
+          "number": 10,
+          "question": "What is the best definition of ‘microphone’?",
+          "options": {
+            "A": "to press the right-side mouse button",
+            "B": "a display that also acts as an input device by allowing a user to navigate a program by touching specific locations of the screen",
+            "C": "a hardware device plugged into a computer’s sound card optimized for voice commands or other audio recording."
+          },
+          "answer": "C",
+          "vi": "Định nghĩa đúng nhất của 'microphone'? — Thiết bị gắn vào card âm thanh để thu lệnh thoại hoặc ghi âm.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q11",
+          "number": 11,
+          "question": "The first……computer which was as big as a house was built in the 1940s.",
+          "options": {
+            "A": "Digital",
+            "B": "Analogue",
+            "C": "Portable",
+            "D": "Personal"
+          },
+          "answer": "A",
+          "vi": "Máy tính 'Digital' (kỹ thuật số) đầu tiên to bằng cả ngôi nhà được chế tạo vào những năm 1940.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q12",
+          "number": 12,
+          "question": "The printer has……of ink.",
+          "options": {
+            "A": "finished",
+            "B": "ended",
+            "C": "run out"
+          },
+          "answer": "C",
+          "vi": "Máy in đã hết mực: dùng cụm từ 'run out of ink'.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q13",
+          "number": 13,
+          "question": "Unfortunately, my scanner isn’t……at the moment.",
+          "options": {
+            "A": "working",
+            "B": "going",
+            "C": "doing"
+          },
+          "answer": "A",
+          "vi": "Tiếc là máy quét của tôi hiện không hoạt động: 'isn't working'.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q14",
+          "number": 14,
+          "question": "Please……the CD-ROM.",
+          "options": {
+            "A": "insert",
+            "B": "introduce",
+            "C": "inject"
+          },
+          "answer": "A",
+          "vi": "Vui lòng cho đĩa CD-ROM vào: 'insert the CD-ROM'.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q15",
+          "number": 15,
+          "question": "The projector isn’t working because it isn’t…",
+          "options": {
+            "A": "plugged",
+            "B": "plugged in",
+            "C": "plugged into"
+          },
+          "answer": "B",
+          "vi": "Máy chiếu không hoạt động vì nó chưa được cắm điện: 'plugged in'.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q16",
+          "number": 16,
+          "question": "The batteries in my digital camera are nearly dead. They need…",
+          "options": {
+            "A": "to change",
+            "B": "exchanging",
+            "C": "changing"
+          },
+          "answer": "A",
+          "vi": "Pin máy ảnh kỹ thuật số gần hết, chúng cần được thay: 'need to change' (theo đáp án của bài).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q17",
+          "number": 17,
+          "question": "I have to ……a computer screen for eight hours a day.",
+          "options": {
+            "A": "see",
+            "B": "look at",
+            "C": "watch"
+          },
+          "answer": "C",
+          "vi": "Tôi phải nhìn màn hình máy tính 8 tiếng mỗi ngày: 'watch' (theo đáp án của bài).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q18",
+          "number": 18,
+          "question": "Switch off your computer, and ……it from the wall socket.",
+          "options": {
+            "A": "de-plug",
+            "B": "unplug",
+            "C": "non-plug"
+          },
+          "answer": "B",
+          "vi": "Tắt máy tính và rút phích cắm khỏi ổ điện trên tường: 'unplug'.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q19",
+          "number": 19,
+          "question": "I turned off the photocopier and……the plug.",
+          "options": {
+            "A": "pulled out",
+            "B": "extracted",
+            "C": "took away"
+          },
+          "answer": "A",
+          "vi": "Tôi đã tắt máy photocopy và rút phích cắm ra: 'pulled out the plug'.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q20",
+          "number": 20,
+          "question": "…….any key to continue",
+          "options": {
+            "A": "Kick",
+            "B": "Smash",
+            "C": "Hit"
+          },
+          "answer": "C",
+          "vi": "Nhấn phím bất kỳ để tiếp tục: 'Hit any key to continue'.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q21",
+          "number": 21,
+          "question": "There are millions of ………………in a today’s chip",
+          "options": {
+            "A": "Pixel",
+            "B": "Applications",
+            "C": "Transistors",
+            "D": "Pits"
+          },
+          "answer": "C",
+          "vi": "Có hàng triệu bóng bán dẫn ('Transistors') trong một con chip ngày nay.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q22",
+          "number": 22,
+          "question": "Apple and IBM are the first two companies that produced………….",
+          "options": {
+            "A": "Mainframes",
+            "B": "Servers",
+            "C": "Portable computers",
+            "D": "Personal computers"
+          },
+          "answer": "D",
+          "vi": "Apple và IBM là hai công ty đầu tiên sản xuất 'Personal computers' (máy tính cá nhân).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q23",
+          "number": 23,
+          "question": "The most powerful type of computer is a………………….",
+          "options": {
+            "A": "Mainframe",
+            "B": "Supercomputer",
+            "C": "Laptop",
+            "D": "PDA"
+          },
+          "answer": "B",
+          "vi": "Loại máy tính mạnh nhất là 'Supercomputer' (siêu máy tính).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q24",
+          "number": 24,
+          "question": "How many………….are there in a byte?",
+          "options": {
+            "A": "zeros",
+            "B": "pits",
+            "C": "bits",
+            "D": "digits"
+          },
+          "answer": "C",
+          "vi": "Có bao nhiêu 'bits' trong một byte? — 8 bits.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q25",
+          "number": 25,
+          "question": "The word “built-in” has the closest meaning to ____",
+          "options": {
+            "A": "monetary",
+            "B": "integrated",
+            "C": "financial",
+            "D": "digital"
+          },
+          "answer": "B",
+          "vi": "Từ 'built-in' (tích hợp sẵn) đồng nghĩa gần nhất với 'integrated'.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q26",
+          "number": 26,
+          "question": "Which of the following groups are only input devices?",
+          "options": {
+            "A": "Mouse, keyboard, monitor, Joystick",
+            "B": "Mouse, keyboard, Scanner, Joystick, Light pen",
+            "C": "Mouse, keyboard, Trackball, Touch Screen, Microphone",
+            "D": "Both B and C"
+          },
+          "answer": "D",
+          "vi": "Nhóm nào chỉ gồm toàn các thiết bị đầu vào? — Cả B (chuột, bàn phím, máy quét, cần điều khiển, bút quang) và C (chuột, bàn phím, trackball, màn hình cảm ứng, micro). Lưu ý nhóm A có monitor là thiết bị ra.",
+          "answerNote": "Lưu ý: Bộ đáp án 2024 (MCQs 3–7) từng ghi B, nhưng bộ đáp án cập nhật 2025 (MCQs 2 & 8) đã sửa thành D (Both B and C) vì cả nhóm B và C đều chỉ gồm thiết bị đầu vào.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m2-q27",
+          "number": 27,
+          "question": "____ are the physical units attached to the computer. They include storage devices and input/ output devices.",
+          "options": {
+            "A": "The cases",
+            "B": "Programs",
+            "C": "Hard drives",
+            "D": "Peripherals"
+          },
+          "answer": "D",
+          "vi": "'Peripherals' (thiết bị ngoại vi) là các đơn vị vật lý gắn vào máy tính, gồm thiết bị lưu trữ và thiết bị vào/ra.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q28",
+          "number": 28,
+          "question": "To avoid red eyes, use the camera's red eye __________ feature.",
+          "options": {
+            "A": "reduce",
+            "B": "reduced",
+            "C": "reduction",
+            "D": "reducing"
+          },
+          "answer": "C",
+          "vi": "Để tránh mắt đỏ khi chụp ảnh, hãy dùng tính năng 'red eye reduction' (giảm mắt đỏ).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q29",
+          "number": 29,
+          "question": "You need to have a_______ card on your computer to hear speech and music.",
+          "options": {
+            "A": "flash",
+            "B": "reader",
+            "C": "memory",
+            "D": "sound"
+          },
+          "answer": "D",
+          "vi": "Bạn cần có card âm thanh ('sound card') trên máy tính để nghe giọng nói và âm nhạc.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q30",
+          "number": 30,
+          "question": "__________ is the number of pixels contained in a display, horizontally and vertically",
+          "options": {
+            "A": "brightness",
+            "B": "resolution",
+            "C": "contrast",
+            "D": "colour depth"
+          },
+          "answer": "B",
+          "vi": "'Resolution' (độ phân giải) là số lượng điểm ảnh (pixel) theo chiều ngang và chiều dọc trên màn hình.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q31",
+          "number": 31,
+          "question": "The key “______” moves the cursor to the beginning of a new line. It is also used to confirm commands.",
+          "options": {
+            "A": "shift",
+            "B": "space bar",
+            "C": "Ctrl",
+            "D": "return/enter"
+          },
+          "answer": "D",
+          "vi": "Phím 'return/enter' đưa con trỏ xuống đầu dòng mới và cũng dùng để xác nhận lệnh.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q32",
+          "number": 32,
+          "question": "What machine is used to create the printing plates?",
+          "options": {
+            "A": "Platesetter",
+            "B": "Text flow",
+            "C": "Kerning",
+            "D": "Printing plate"
+          },
+          "answer": "A",
+          "vi": "Máy nào dùng để tạo bản kẽm/bản in (printing plates)? — Platesetter (máy ghi bản kẽm).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q33",
+          "number": 33,
+          "question": "Choose the right answer from the following sentences:",
+          "options": {
+            "A": "This computer is biger than all the others in the shop.",
+            "B": "This computer is more big than all the others in the shop.",
+            "C": "This computer is the biggest of all the others in the shop.",
+            "D": "This computer is very big compared to the others in the shop."
+          },
+          "answer": "C",
+          "vi": "Chọn câu đúng ngữ pháp so sánh nhất: 'This computer is the biggest of all the others in the shop.'",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q34",
+          "number": 34,
+          "question": "Similarly, the mouse is used to change the shape of a graphic object. For example, if you want to convert a square into a rectangle, you __________ one corner of the square and stretch it into a rectangle.",
+          "options": {
+            "A": "hold",
+            "B": "double-click",
+            "C": "drag",
+            "D": "move"
+          },
+          "answer": "C",
+          "vi": "Để biến hình vuông thành hình chữ nhật, bạn 'drag' (kéo) một góc của hình vuông và kéo giãn ra.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q35",
+          "number": 35,
+          "question": "This inkjet printer runs __________ a laser one.",
+          "options": {
+            "A": "as fast as",
+            "B": "as clearly as",
+            "C": "more clearly than",
+            "D": "the fastest"
+          },
+          "answer": "A",
+          "vi": "So sánh bằng: Máy in phun này chạy nhanh ngang máy in laser — 'as fast as'.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q36",
+          "number": 36,
+          "question": "Examples of output devices are the monitor, the printer, the speaker and the __________.",
+          "options": {
+            "A": "modem",
+            "B": "barcode reader",
+            "C": "projector",
+            "D": "microphone"
+          },
+          "answer": "C",
+          "vi": "Ví dụ về thiết bị đầu ra (output devices): màn hình, máy in, loa và 'projector' (máy chiếu).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q37",
+          "number": 37,
+          "question": "__________ is the smallest unit on a display screen or bitmapped image (usually a colored dot)",
+          "options": {
+            "A": "aspect",
+            "B": "ratio resolution",
+            "C": "color depth",
+            "D": "pixel"
+          },
+          "answer": "D",
+          "vi": "'Pixel' là đơn vị nhỏ nhất trên màn hình hiển thị hoặc ảnh bitmap (thường là một chấm màu).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q38",
+          "number": 38,
+          "question": "Modern televisions use technology to display images. What does LCD stand for in the term \"LCD TV\"?",
+          "options": {
+            "A": "Liquid Crystal Display",
+            "B": "Liquid Current Display",
+            "C": "Led Crystal Display",
+            "D": "Led Current Display"
+          },
+          "answer": "A",
+          "vi": "LCD trong 'LCD TV' viết tắt của từ gì? — Liquid Crystal Display (Màn hình tinh thể lỏng).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m2-q39",
+          "number": 39,
+          "question": "A device that allows users to feed data into a computer for analysis and storage and to give commands to the computer is called",
+          "options": {
+            "A": "Output device",
+            "B": "Input device",
+            "C": "Memory",
+            "D": "Both a and b"
+          },
+          "answer": "B",
+          "vi": "Thiết bị cho phép người dùng đưa dữ liệu vào máy tính và ra lệnh gọi là 'Input device' (thiết bị đầu vào).",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m2-q40",
+          "number": 40,
+          "question": "User communicates with a computer with the help of which devices?",
+          "options": {
+            "A": "Input device",
+            "B": "Output device",
+            "C": "Software device",
+            "D": "Both a and b"
+          },
+          "answer": "D",
+          "vi": "Người dùng giao tiếp với máy tính thông qua các thiết bị nào? — Cả a và b (Input devices & Output devices).",
+          "lockOptionOrder": true
+        }
+      ],
+      "color": "#0ea5e9",
+      "short": "M2",
+      "topics": [
+        "Mouse & Keyboard",
+        "Display & Pixels",
+        "I/O Phrasal Verbs"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Storage Devices",
+      "titleVi": "Thiết bị lưu trữ",
+      "sourceFile": "Module 3 Storage Devices.pdf",
+      "intro": "Introduction to MODULE 3: STORAGE DEVICES • In this module, students will explore different types of storage used in computer systems, from traditional hard drives to modern solid-state drives. • The lesson, structured through 40 multiple-choice questions, will cover the functions, capacities, and applications of various storage devices, helping students understand how data is stored, retrieved, and managed in computing environments",
+      "questions": [
+        {
+          "id": "m3-q1",
+          "number": 1,
+          "question": "Which of the following is a physical storage media?",
+          "options": {
+            "A": "Tape Storage",
+            "B": "Optical Storage",
+            "C": "Flash memory",
+            "D": "All of the mentioned"
+          },
+          "answer": "D",
+          "vi": "Thiết bị nào sau đây là phương tiện lưu trữ vật lý? — Tất cả các đáp án trên (Băng từ, Đĩa quang, Bộ nhớ Flash).",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m3-q2",
+          "number": 2,
+          "question": "The _________ is the fastest and most costly form of storage, which is relatively small; its use is managed by the computer system hardware.",
+          "options": {
+            "A": "Cache",
+            "B": "Disk",
+            "C": "Main memory",
+            "D": "Flash memory"
+          },
+          "answer": "A",
+          "vi": "'Cache' (bộ nhớ đệm) là dạng lưu trữ nhanh nhất và đắt nhất, dung lượng nhỏ, do phần cứng hệ thống quản lý.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m3-q3",
+          "number": 3,
+          "question": "Which of the following stores several gigabytes of data but usually lost when power failure?",
+          "options": {
+            "A": "Flash memory",
+            "B": "Disk",
+            "C": "Main memory",
+            "D": "Secondary memory"
+          },
+          "answer": "C",
+          "vi": "Bộ nhớ nào lưu được vài gigabyte dữ liệu nhưng thường bị mất khi mất điện? — Main memory (bộ nhớ chính / RAM).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m3-q4",
+          "number": 4,
+          "question": "The flash memory storage used are",
+          "options": {
+            "A": "NOR Flash",
+            "B": "OR Flash",
+            "C": "AND Flash",
+            "D": "All of the mentioned"
+          },
+          "answer": "A",
+          "vi": "Loại bộ nhớ flash được sử dụng phổ biến là: — NOR Flash (theo đáp án học phần).",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m3-q5",
+          "number": 5,
+          "question": "__________ is increasingly being used in server systems to improve performance by caching frequently used data, since it provides faster access than disk, with larger storage capacity than main memory.",
+          "options": {
+            "A": "Flash memory",
+            "B": "Disk",
+            "C": "Main memory",
+            "D": "Secondary memory"
+          },
+          "answer": "A",
+          "vi": "'Flash memory' ngày càng được dùng nhiều trong máy chủ để tăng hiệu năng bằng cách lưu đệm dữ liệu hay dùng.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m3-q6",
+          "number": 6,
+          "question": "Which is the cheapest memory device in terms of costs/ bit?",
+          "options": {
+            "A": "Semiconductor memory",
+            "B": "Magnetic disks",
+            "C": "Compact disks",
+            "D": "Magnetic tapes"
+          },
+          "answer": "C",
+          "vi": "Thiết bị nhớ nào rẻ nhất tính theo chi phí trên mỗi bit? — Compact disks (đĩa CD).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m3-q7",
+          "number": 7,
+          "question": "The primary medium for the long-term online storage of data is the __________ where the entire database is stored on magnetic disk.",
+          "options": {
+            "A": "Semiconductor memory",
+            "B": "Magnetic disks",
+            "C": "Compact disks",
+            "D": "Magnetic tapes"
+          },
+          "answer": "B",
+          "vi": "Phương tiện chính để lưu trữ dữ liệu trực tuyến dài hạn là 'Magnetic disks' (đĩa từ / ổ cứng).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m3-q8",
+          "number": 8,
+          "question": "Optical disk _______ systems contain a few drives and numerous disks that can be loaded into one of the drives automatically (by a robot arm) on demand.",
+          "options": {
+            "A": "Tape Storage",
+            "B": "Jukebox",
+            "C": "Flash memory",
+            "D": "All of the mentioned"
+          },
+          "answer": "B",
+          "vi": "Hệ thống 'Jukebox' đĩa quang chứa vài ổ đĩa và nhiều đĩa có thể tự động nạp vào ổ bằng cánh tay robot.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m3-q9",
+          "number": 9,
+          "question": "There are “record-once” versions of the compact disk and digital video disk, which can be written only once; such disks are also called __________ disks.",
+          "options": {
+            "A": "Write-once, read-many (WORM)",
+            "B": "CD-R",
+            "C": "DVD-W",
+            "D": "CD-ROM"
+          },
+          "answer": "A",
+          "vi": "Các loại đĩa chỉ ghi một lần, đọc nhiều lần gọi là đĩa WORM (Write-once, read-many).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m3-q10",
+          "number": 10,
+          "question": "Tape storage is referred to as __________ storage.",
+          "options": {
+            "A": "Direct-access",
+            "B": "Random-access",
+            "C": "Sequential-access",
+            "D": "All of the mentioned"
+          },
+          "answer": "C",
+          "vi": "Lưu trữ băng từ (Tape storage) được gọi là lưu trữ truy cập tuần tự ('Sequential-access').",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m3-q11",
+          "number": 11,
+          "question": "Statement 1: Cache storage is very fast Statement 2: Cache storage is very cheap",
+          "options": {
+            "A": "Both the statements are true",
+            "B": "Statement 1 is true but statement 2 is false",
+            "C": "Statement 1 is false but statement 2 is true",
+            "D": "Both the statements are false"
+          },
+          "answer": "B",
+          "vi": "Nhận định 1: Bộ nhớ Cache rất nhanh (Đúng). Nhận định 2: Bộ nhớ Cache rất rẻ (Sai — thực tế rất đắt).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m3-q12",
+          "number": 12,
+          "question": "What is the difference between flash memory and main memory?",
+          "options": {
+            "A": "Data is retained in flash memory",
+            "B": "Data access is faster in flash memory",
+            "C": "Data storage is very large in flash memory",
+            "D": "None of the mentioned"
+          },
+          "answer": "A",
+          "vi": "Sự khác biệt giữa bộ nhớ flash và bộ nhớ chính (RAM) là gì? — Dữ liệu vẫn được giữ lại trong bộ nhớ flash khi mất điện.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m3-q13",
+          "number": 13,
+          "question": "What is the full form of USB?",
+          "options": {
+            "A": "Universal Serial Binary",
+            "B": "Universal Storage Base",
+            "C": "Universal Serial Bus",
+            "D": "Uninterrupted Service Bus"
+          },
+          "answer": "C",
+          "vi": "USB là viết tắt của cụm từ nào? — Universal Serial Bus.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m3-q14",
+          "number": 14,
+          "question": "DVD is a form of ______ storage",
+          "options": {
+            "A": "Magnetic storage",
+            "B": "USB storage",
+            "C": "Tape storage",
+            "D": "Optical storage"
+          },
+          "answer": "D",
+          "vi": "DVD là một dạng lưu trữ quang học ('Optical storage').",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m3-q15",
+          "number": 15,
+          "question": "Which of the following is a part of the Magnetic disk assembly?",
+          "options": {
+            "A": "Spindle",
+            "B": "Read write head",
+            "C": "Arm",
+            "D": "All of the mentioned"
+          },
+          "answer": "D",
+          "vi": "Thành phần nào thuộc cụm đĩa từ? — Tất cả đáp án trên (Trục xoay, Bề mặt đĩa, Đầu đọc/ghi).",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m3-q16",
+          "number": 16,
+          "question": "When a large number of disks are connected by a high speed network to a number of server computers, it is known as ________ architecture",
+          "options": {
+            "A": "Storage area network",
+            "B": "High performance network",
+            "C": "Multiple disk network",
+            "D": "Local area network"
+          },
+          "answer": "A",
+          "vi": "Khi nhiều ổ đĩa kết nối qua mạng tốc độ cao tới các máy chủ, kiến trúc đó gọi là SAN ('Storage area network').",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m3-q17",
+          "number": 17,
+          "question": "The time from when a read or write request is issued to when the actual data transfer begins is called _______",
+          "options": {
+            "A": "Seek time",
+            "B": "Access time",
+            "C": "Average latency time",
+            "D": "Data transfer rate"
+          },
+          "answer": "B",
+          "vi": "Thời gian từ lúc phát yêu cầu đọc/ghi đến khi bắt đầu truyền dữ liệu thực sự gọi là 'Access time' (thời gian truy cập).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m3-q18",
+          "number": 18,
+          "question": "The time for repositioning the arm is called as _________",
+          "options": {
+            "A": "Seek time",
+            "B": "Access time",
+            "C": "Reposition time",
+            "D": "Latency time"
+          },
+          "answer": "A",
+          "vi": "Thời gian di chuyển cánh tay đầu đọc đến đúng track gọi là 'Seek time' (thời gian tìm kiếm).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m3-q19",
+          "number": 19,
+          "question": "Which of the following is a measure of reliability of a disk?",
+          "options": {
+            "A": "Seek time",
+            "B": "Average latency time",
+            "C": "Mean time to failure",
+            "D": "Average seek time"
+          },
+          "answer": "C",
+          "vi": "Thước đo độ tin cậy của ổ đĩa là gì? — Mean time to failure (MTTF - thời gian trung bình trước khi hỏng).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m3-q20",
+          "number": 20,
+          "question": "What is buffering?",
+          "options": {
+            "A": "The blocks read from disk are directly accessed",
+            "B": "The blocks read from disk are temporarily stored in a memory",
+            "C": "The blocks read from disk are organized in a particular fashion to cater requests.",
+            "D": "None of the mentioned"
+          },
+          "answer": "B",
+          "vi": "Buffering (tạo bộ đệm) là gì? — Các khối dữ liệu đọc từ đĩa được lưu tạm thời trong bộ nhớ.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m3-q21",
+          "number": 21,
+          "question": "What is an NVRAM?",
+          "options": {
+            "A": "RAM which is non- volatile in nature",
+            "B": "RAM whose data is not lost during power failures",
+            "C": "RAM that significantly speeds up data transfers",
+            "D": "All of the mentioned"
+          },
+          "answer": "D",
+          "vi": "NVRAM là gì? — Non-volatile RAM (RAM không bay hơi, giữ dữ liệu khi mất điện, thường có pin dự phòng).",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m3-q22",
+          "number": 22,
+          "question": "Files that support log disks are called as ________",
+          "options": {
+            "A": "Logging file systems",
+            "B": "Jorte File Systems",
+            "C": "Journaling File Systems",
+            "D": "Channelizing File Systems"
+          },
+          "answer": "C",
+          "vi": "Hệ thống tệp hỗ trợ nhật ký đĩa (log disks) gọi là 'Journaling File Systems'.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m3-q23",
+          "number": 23,
+          "question": "What word describes the situation where mail fails to be delivered?",
+          "options": {
+            "A": "mismail",
+            "B": "multimedia",
+            "C": "mailbox",
+            "D": "blogger"
+          },
+          "answer": "A",
+          "vi": "Từ nào mô tả tình trạng thư bị gửi thất lạc/không đến nơi? — 'mismail'.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m3-q24",
+          "number": 24,
+          "question": "A __________ is about one trillion bytes - about as much text as the books and magazines in a huge library.",
+          "options": {
+            "A": "1GB",
+            "B": "1TB",
+            "C": "1MB",
+            "D": "1KB"
+          },
+          "answer": "B",
+          "vi": "1TB (1 Terabyte) tương đương khoảng một nghìn tỷ byte (khoảng 10^12 byte).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m3-q25",
+          "number": 25,
+          "question": "A __________ is about one million bytes - about as much text as a 300-page novel.",
+          "options": {
+            "A": "1TB",
+            "B": "1GB",
+            "C": "1KB",
+            "D": "1MB"
+          },
+          "answer": "D",
+          "vi": "1MB (1 Megabyte) tương đương khoảng một triệu byte (khoảng một cuốn tiểu thuyết 300 trang).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m3-q26",
+          "number": 26,
+          "question": "Hard drives can _________ hundreds times of more data than floppy disks.",
+          "options": {
+            "A": "earn",
+            "B": "keep",
+            "C": "take",
+            "D": "hold"
+          },
+          "answer": "D",
+          "vi": "Ổ cứng (Hard drives) có thể chứa ('hold') lượng dữ liệu gấp hàng trăm lần đĩa mềm.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m3-q27",
+          "number": 27,
+          "question": "Which of the following is NOT a function of an operating system?",
+          "options": {
+            "A": "Managing files and folders",
+            "B": "Running applications",
+            "C": "Connecting to the internet",
+            "D": "Creating new hardware components"
+          },
+          "answer": "D",
+          "vi": "Việc nào KHÔNG phải là chức năng của hệ điều hành? — Tạo ra các linh kiện phần cứng mới ('Creating new hardware components').",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m3-q28",
+          "number": 28,
+          "question": "____________has smallest storage capacity",
+          "options": {
+            "A": "CD",
+            "B": "Zip disk",
+            "C": "Hard disk",
+            "D": "Floppy disk"
+          },
+          "answer": "D",
+          "vi": "Thiết bị nào có dung lượng lưu trữ nhỏ nhất? — Floppy disk (đĩa mềm, chỉ khoảng 1.44MB).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m3-q29",
+          "number": 29,
+          "question": "The phrase” make a copy of data or software in case the original disk is damaged” is the closest meaning to:________.",
+          "options": {
+            "A": "take up",
+            "B": "make up",
+            "C": "back up",
+            "D": "head up"
+          },
+          "answer": "C",
+          "vi": "Cụm từ 'tạo bản sao dữ liệu phòng khi đĩa gốc hỏng' đồng nghĩa gần nhất với 'back up' (sao lưu).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m3-q30",
+          "number": 30,
+          "question": "Flash memory card is as small as a__________.",
+          "options": {
+            "A": "button",
+            "B": "card",
+            "C": "stamp",
+            "D": "can"
+          },
+          "answer": "B",
+          "vi": "Thẻ nhớ flash nhỏ bằng một chiếc thẻ ('card').",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m3-q31",
+          "number": 31,
+          "question": "RAM capacity can be expanded by adding extra __________, usually contained in small circuit boards called dual in-line memory modules (DIMMs).",
+          "options": {
+            "A": "RAM",
+            "B": "ROM",
+            "C": "chips",
+            "D": "memory cards"
+          },
+          "answer": "C",
+          "vi": "Dung lượng RAM có thể mở rộng bằng cách gắn thêm các 'chips' nhớ trên thanh DIMM.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m3-q32",
+          "number": 32,
+          "question": "A portable storage device that can be easily connected to a computer to transfer data is a:",
+          "options": {
+            "A": "Hard Disk Drive (HDD)",
+            "B": "Central Processing Unit (CPU)",
+            "C": "Internal hard drive",
+            "D": "Flash drive"
+          },
+          "answer": "D",
+          "vi": "Thiết bị lưu trữ di động dễ dàng cắm vào máy tính để truyền dữ liệu là 'Flash drive' (ổ USB).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m3-q33",
+          "number": 33,
+          "question": "The average time required for a computer's read/write heads to move and find a data is called:",
+          "options": {
+            "A": "allowed time",
+            "B": "limited time",
+            "C": "duration",
+            "D": "access time"
+          },
+          "answer": "D",
+          "vi": "Thời gian trung bình đầu đọc/ghi di chuyển và tìm dữ liệu gọi là 'access time'.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m3-q34",
+          "number": 34,
+          "question": "Which term refers to the amount of data a storage device can hold?",
+          "options": {
+            "A": "Capacity",
+            "B": "Hold",
+            "C": "Access time",
+            "D": "Transfer rate"
+          },
+          "answer": "A",
+          "vi": "Thuật ngữ nào chỉ lượng dữ liệu mà thiết bị lưu trữ có thể chứa? — Capacity (dung lượng).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m3-q35",
+          "number": 35,
+          "question": "New disks need___________ before using them.",
+          "options": {
+            "A": "to format",
+            "B": "to be formatted",
+            "C": "being formatted",
+            "D": "formatted"
+          },
+          "answer": "B",
+          "vi": "Đĩa mới cần được định dạng ('to be formatted') trước khi sử dụng.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m3-q36",
+          "number": 36,
+          "question": "Which storage technology uses magnetization to store data?",
+          "options": {
+            "A": "Solid-state",
+            "B": "Magnetic",
+            "C": "Optical",
+            "D": "Flash"
+          },
+          "answer": "B",
+          "vi": "Công nghệ lưu trữ nào dùng từ tính để lưu dữ liệu? — Magnetic (lưu trữ từ tính).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m3-q37",
+          "number": 37,
+          "question": "What is the primary advantage of solid-state drives (SSDs) over traditional hard disk drives (HDDs)?",
+          "options": {
+            "A": "Faster data access",
+            "B": "Higher capacity",
+            "C": "Lower cost",
+            "D": "Greater durability"
+          },
+          "answer": "A",
+          "vi": "Ưu điểm chính của SSD so với HDD truyền thống là gì? — Truy xuất dữ liệu nhanh hơn ('Faster data access').",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m3-q38",
+          "number": 38,
+          "question": "Which storage technology uses laser light to read and write data on discs?",
+          "options": {
+            "A": "Solid-state",
+            "B": "Magnetic",
+            "C": "Optical",
+            "D": "Flash"
+          },
+          "answer": "C",
+          "vi": "Công nghệ lưu trữ nào dùng tia laser để đọc và ghi dữ liệu trên đĩa? — Optical (quang học).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m3-q39",
+          "number": 39,
+          "question": "Which data storage technology is often used for long-term archival storage due to its high capacity and low cost per gigabyte?",
+          "options": {
+            "A": "Magnetic tape",
+            "B": "Optical disc",
+            "C": "Solid-state drive (SSD)",
+            "D": "Hard disk drive (HDD)"
+          },
+          "answer": "A",
+          "vi": "Công nghệ nào thường dùng lưu trữ dự phòng dài hạn nhờ dung lượng lớn và chi phí/GB thấp? — Magnetic tape (băng từ).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m3-q40",
+          "number": 40,
+          "question": "Which storage technology is commonly used for high-speed data transfer and caching in modern computer systems?",
+          "options": {
+            "A": "Magnetic tape",
+            "B": "Optical disc",
+            "C": "Solid-state drive (SSD)",
+            "D": "Hard disk drive (HDD)"
+          },
+          "answer": "C",
+          "vi": "Công nghệ nào thường dùng để truyền dữ liệu tốc độ cao và caching trong máy tính hiện đại? — Solid-state drive (SSD).",
+          "lockOptionOrder": false
+        }
+      ],
+      "color": "#10b981",
+      "short": "M3",
+      "topics": [
+        "Cache & RAM",
+        "HDD vs SSD",
+        "Optical & Tape"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Basic Software",
+      "titleVi": "Phần mềm cơ bản",
+      "sourceFile": "Module 4 Basic Software.pdf",
+      "intro": "Introduction to MODULE 4: BASIC SOFTWARE • In this module, students will learn about essential software types, including operating systems, utilities, and application software. • The lesson is organized through 40 multiple-choice questions, designed to provide a solid foundation in understanding how software functions within a computer system and its role in everyday computing tasks.",
+      "questions": [
+        {
+          "id": "m4-q1",
+          "number": 1,
+          "question": "What is the primary function of word processing software?",
+          "options": {
+            "A": "Creating and editing spreadsheets",
+            "B": "Creating and editing text documents",
+            "C": "Creating and editing presentations",
+            "D": "Managing databases"
+          },
+          "answer": "B",
+          "vi": "Chức năng chính của phần mềm xử lý văn bản (word processing) là gì? — Tạo và chỉnh sửa tài liệu văn bản.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q2",
+          "number": 2,
+          "question": "Which feature of word processing software allows you to change the appearance of text, such as font, size, and color?",
+          "options": {
+            "A": "Spell check",
+            "B": "Formatting",
+            "C": "Printing",
+            "D": "Page layout"
+          },
+          "answer": "B",
+          "vi": "Tính năng nào cho phép đổi phông chữ, cỡ chữ, màu sắc? — Formatting (định dạng).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q3",
+          "number": 3,
+          "question": "What is the purpose of a spell check feature in word processing software?",
+          "options": {
+            "A": "To create charts and graphs",
+            "B": "To check and correct spelling errors in a document",
+            "C": "To design presentations",
+            "D": "To calculate mathematical formulas"
+          },
+          "answer": "B",
+          "vi": "Mục đích của tính năng kiểm tra chính tả (spell check) là gì? — Kiểm tra và sửa lỗi chính tả trong tài liệu.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q4",
+          "number": 4,
+          "question": "Which type of software allows you to insert and format images, shapes, and diagrams within a document?",
+          "options": {
+            "A": "Spreadsheet software",
+            "B": "Presentation software",
+            "C": "Word processing software",
+            "D": "Database software"
+          },
+          "answer": "C",
+          "vi": "Loại phần mềm nào cho phép chèn và định dạng ảnh, hình khối, sơ đồ trong tài liệu? — Word processing software.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q5",
+          "number": 5,
+          "question": "What is the primary function of a table of contents feature in word processing software?",
+          "options": {
+            "A": "To create mathematical formulas",
+            "B": "To generate an index of keywords",
+            "C": "To provide an organized list of document sections and headings",
+            "D": "To design presentations"
+          },
+          "answer": "C",
+          "vi": "Chức năng chính của mục lục tự động (table of contents) là gì? — Cung cấp danh sách có cấu trúc các mục và tiêu đề của tài liệu.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q6",
+          "number": 6,
+          "question": "What is the primary function of spreadsheet software?",
+          "options": {
+            "A": "Creating and editing text documents",
+            "B": "Creating and editing images and graphics",
+            "C": "Creating and managing numerical data and calculations",
+            "D": "Designing presentations"
+          },
+          "answer": "C",
+          "vi": "Chức năng chính của phần mềm bảng tính (spreadsheet)? — Tạo và quản lý dữ liệu số và các phép tính toán.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q7",
+          "number": 7,
+          "question": "In spreadsheet software, what do you call the intersection of a row and a column where data is entered?",
+          "options": {
+            "A": "Cell",
+            "B": "Block",
+            "C": "Table",
+            "D": "Formula"
+          },
+          "answer": "A",
+          "vi": "Trong bảng tính, giao điểm giữa hàng và cột gọi là gì? — Cell (ô tính).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q8",
+          "number": 8,
+          "question": "What type of data can be represented in a spreadsheet cell?",
+          "options": {
+            "A": "Text",
+            "B": "Images",
+            "C": "Videos",
+            "D": "All of the above"
+          },
+          "answer": "D",
+          "vi": "Những loại dữ liệu nào có thể biểu diễn trong ô bảng tính? — Tất cả đáp án trên (Văn bản, Hình ảnh, Video - theo đáp án cập nhật của môn học).",
+          "answerNote": "Lưu ý: Bộ đáp án 2024 (MCQs 5–7) từng ghi A (Text), nhưng bộ đáp án cập nhật 2025 (MCQs 4 & 8) chọn D (All of the above).",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m4-q9",
+          "number": 9,
+          "question": "Which feature in spreadsheet software is used for performing calculations based on cell values?",
+          "options": {
+            "A": "Sort",
+            "B": "Filter",
+            "C": "Formula",
+            "D": "Chart"
+          },
+          "answer": "C",
+          "vi": "Tính năng nào trong bảng tính dùng để tính toán dựa trên giá trị các ô? — Formula (công thức).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q10",
+          "number": 10,
+          "question": "What is the primary function of a chart or graph in spreadsheet software?",
+          "options": {
+            "A": "To create tables of data",
+            "B": "To perform calculations",
+            "C": "To display data visually for better understanding",
+            "D": "To edit text documents"
+          },
+          "answer": "C",
+          "vi": "Mục đích chính của biểu đồ/đồ thị trong bảng tính là gì? — Hiển thị dữ liệu trực quan giúp dễ hiểu hơn.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q11",
+          "number": 11,
+          "question": "What is the primary function of presentation software?",
+          "options": {
+            "A": "Creating and editing text documents",
+            "B": "Creating and editing images and graphics",
+            "C": "Designing and delivering visual presentations",
+            "D": "Managing numerical data and calculations"
+          },
+          "answer": "C",
+          "vi": "Chức năng chính của phần mềm trình chiếu (presentation)? — Thiết kế và trình bày các bài thuyết trình trực quan.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q12",
+          "number": 12,
+          "question": "Which feature allows you to organize and sequence slides in a presentation?",
+          "options": {
+            "A": "Slide sorter",
+            "B": "Spell check",
+            "C": "Slide transition",
+            "D": "Word art"
+          },
+          "answer": "A",
+          "vi": "Tính năng nào giúp sắp xếp thứ tự các slide trong bài thuyết trình? — Slide sorter.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q13",
+          "number": 13,
+          "question": "What is the purpose of slide transitions in presentation software?",
+          "options": {
+            "A": "To organize slides",
+            "B": "To add animations to text and objects",
+            "C": "To create charts and graphs",
+            "D": "To change the layout of slides"
+          },
+          "answer": "B",
+          "vi": "Mục đích của hiệu ứng chuyển trang (slide transitions) trong phần mềm trình chiếu? — Thêm hiệu ứng khi chuyển slide / đối tượng (theo đáp án B của bộ đề).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q14",
+          "number": 14,
+          "question": "Which feature in presentation software allows you to add visual effects and animations to text and objects?",
+          "options": {
+            "A": "Slide sorter",
+            "B": "Spell check",
+            "C": "Slide transition",
+            "D": "Animation effects"
+          },
+          "answer": "D",
+          "vi": "Tính năng nào cho phép thêm hiệu ứng chuyển động cho văn bản và đối tượng? — Animation effects.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q15",
+          "number": 15,
+          "question": "What is the purpose of speaker notes in presentation software?",
+          "options": {
+            "A": "To create charts and graphs",
+            "B": "To provide additional information or cues to the presenter",
+            "C": "To organize slides",
+            "D": "To design visual elements"
+          },
+          "answer": "B",
+          "vi": "Mục đích của ghi chú diễn giả (speaker notes) là gì? — Cung cấp thông tin bổ sung hoặc gợi ý cho người thuyết trình.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q16",
+          "number": 16,
+          "question": "Which software category is best suited for creating a budget with numerical calculations?",
+          "options": {
+            "A": "Word processing software",
+            "B": "Spreadsheet software",
+            "C": "Presentation software",
+            "D": "Database software"
+          },
+          "answer": "B",
+          "vi": "Loại phần mềm nào phù hợp nhất để lập ngân sách có tính toán số liệu? — Spreadsheet software (phần mềm bảng tính).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q17",
+          "number": 17,
+          "question": "Which software is commonly used for designing business reports and proposals with text and graphics?",
+          "options": {
+            "A": "Word processing software",
+            "B": "Spreadsheet software",
+            "C": "Presentation software",
+            "D": "Video editing software"
+          },
+          "answer": "A",
+          "vi": "Phần mềm nào thường dùng thiết kế báo cáo kinh doanh và đề xuất có chữ và hình? — Word processing software.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q18",
+          "number": 18,
+          "question": "What software is suitable for creating a visual slide show to accompany a speech or lecture?",
+          "options": {
+            "A": "Word processing software",
+            "B": "Spreadsheet software",
+            "C": "Presentation software",
+            "D": "Graphics design software"
+          },
+          "answer": "C",
+          "vi": "Phần mềm nào phù hợp tạo slide trình chiếu đi kèm bài phát biểu/bài giảng? — Presentation software.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q19",
+          "number": 19,
+          "question": "Which software type is used for creating and managing a list of contacts and their details?",
+          "options": {
+            "A": "Word processing software",
+            "B": "Spreadsheet software",
+            "C": "Presentation software",
+            "D": "Contact management software"
+          },
+          "answer": "D",
+          "vi": "Loại phần mềm dùng quản lý danh sách liên hệ và thông tin chi tiết? — Contact management software.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q20",
+          "number": 20,
+          "question": "What software is commonly used for designing and printing labels and envelopes?",
+          "options": {
+            "A": "Word processing software",
+            "B": "Spreadsheet software",
+            "C": "Presentation software",
+            "D": "Label design software"
+          },
+          "answer": "D",
+          "vi": "Phần mềm thường dùng để thiết kế và in nhãn dán, phong bì? — Label design software.",
+          "answerNote": "Lưu ý: Bộ đáp án 2024 (MCQs 5–7) từng ghi A, nhưng bộ đáp án cập nhật 2025 (MCQs 4 & 8) đã sửa thành D (Label design software).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q21",
+          "number": 21,
+          "question": "What is the term for a predefined document template in word processing software that helps users create documents with a consistent format?",
+          "options": {
+            "A": "Style",
+            "B": "Theme",
+            "C": "Template",
+            "D": "Font"
+          },
+          "answer": "C",
+          "vi": "Thuật ngữ chỉ mẫu tài liệu định sẵn giúp giữ bố cục nhất quán? — Template (mẫu).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q22",
+          "number": 22,
+          "question": "Which function in spreadsheet software allows you to find the highest value in a range of cells?",
+          "options": {
+            "A": "MAX",
+            "B": "MIN",
+            "C": "SUM",
+            "D": "AVERAGE"
+          },
+          "answer": "A",
+          "vi": "Hàm nào trong bảng tính dùng để tìm giá trị lớn nhất trong vùng ô? — MAX.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q23",
+          "number": 23,
+          "question": "What is the term for a collection of slides in a presentation software file?",
+          "options": {
+            "A": "Document",
+            "B": "Worksheet",
+            "C": "Workbook",
+            "D": "Presentation"
+          },
+          "answer": "D",
+          "vi": "Tập hợp các slide trong một tệp trình chiếu gọi là gì? — Presentation (bài thuyết trình).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q24",
+          "number": 24,
+          "question": "Which software type is commonly used for managing and organizing personal or business appointments and schedules?",
+          "options": {
+            "A": "Word processing software",
+            "B": "Spreadsheet software",
+            "C": "Presentation software",
+            "D": "Calendar software"
+          },
+          "answer": "D",
+          "vi": "Phần mềm thường dùng để quản lý lịch hẹn cá nhân hoặc công việc? — Calendar software.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q25",
+          "number": 25,
+          "question": "What software category is best suited for creating a visual representation of data, such as charts and graphs?",
+          "options": {
+            "A": "Word processing software",
+            "B": "Spreadsheet software",
+            "C": "Presentation software",
+            "D": "Graphics design software"
+          },
+          "answer": "B",
+          "vi": "Nhóm phần mềm phù hợp nhất để tạo biểu đồ trực quan từ dữ liệu? — Spreadsheet software.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q26",
+          "number": 26,
+          "question": "What is the term for a list of references or sources used in a document created using word processing software?",
+          "options": {
+            "A": "Index",
+            "B": "Bibliography",
+            "C": "Table of Contents",
+            "D": "Appendix"
+          },
+          "answer": "B",
+          "vi": "Danh mục tài liệu tham khảo/nguồn trích dẫn trong văn bản gọi là gì? — Bibliography.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q27",
+          "number": 27,
+          "question": "Which feature in word processing software allows you to automatically generate page numbers in a document?",
+          "options": {
+            "A": "Spell check",
+            "B": "Page layout",
+            "C": "Header and footer",
+            "D": "Thesaurus"
+          },
+          "answer": "C",
+          "vi": "Tính năng nào tự động đánh số trang trong tài liệu văn bản? — Header and footer (đầu trang và chân trang).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q28",
+          "number": 28,
+          "question": "We need to have __________ to read PDF files.",
+          "options": {
+            "A": "Adobe Acrobat designer",
+            "B": "Adobe script",
+            "C": "Adobe Acrobat Reader",
+            "D": "Adobe Acrobat Writer"
+          },
+          "answer": "C",
+          "vi": "Chúng ta cần có phần mềm gì để đọc các tệp PDF? — Adobe Acrobat Reader.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q29",
+          "number": 29,
+          "question": "What is the term for a single entry or set of data in a database?",
+          "options": {
+            "A": "Search",
+            "B": "File",
+            "C": "Field",
+            "D": "Typeface"
+          },
+          "answer": "C",
+          "vi": "Thuật ngữ chỉ một mục/trường dữ liệu đơn lẻ trong cơ sở dữ liệu? — Field (trường).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q30",
+          "number": 30,
+          "question": "Choose the correct connector to complete the sentence: \"I enjoy using graphic design software _________ it allows me to create stunning visuals.\"",
+          "options": {
+            "A": "so",
+            "B": "but",
+            "C": "because",
+            "D": "however"
+          },
+          "answer": "C",
+          "vi": "Chọn từ nối chỉ nguyên nhân: 'Tôi thích dùng phần mềm thiết kế đồ họa BỞI VÌ (because) nó giúp tôi tạo hình ảnh đẹp.'",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q31",
+          "number": 31,
+          "question": "Which of the following connectors is used to show contrast?",
+          "options": {
+            "A": "and",
+            "B": "because",
+            "C": "however",
+            "D": "therefore"
+          },
+          "answer": "C",
+          "vi": "Từ nối nào dùng để chỉ sự tương phản (contrast)? — 'however' (tuy nhiên).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q32",
+          "number": 32,
+          "question": "What does Database software primarily allow users to do?",
+          "options": {
+            "A": "Edit and format text documents",
+            "B": "Store and manage large amounts of structured data for easy retrieval",
+            "C": "Create pie charts and graphs",
+            "D": "Analyze and interpret numerical data"
+          },
+          "answer": "B",
+          "vi": "Phần mềm Cơ sở dữ liệu (Database) chủ yếu cho phép người dùng làm gì? — Lưu trữ và quản lý lượng lớn dữ liệu có cấu trúc để dễ truy xuất.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q33",
+          "number": 33,
+          "question": "Information in entered on a database via __________.",
+          "options": {
+            "A": "tables",
+            "B": "records",
+            "C": "fields",
+            "D": "databases"
+          },
+          "answer": "C",
+          "vi": "Thông tin được nhập vào cơ sở dữ liệu thông qua các 'fields' (trường dữ liệu).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q34",
+          "number": 34,
+          "question": "Some companies have several computers sharing a data via a_______.",
+          "options": {
+            "A": "web",
+            "B": "telephone",
+            "C": "query",
+            "D": "network"
+          },
+          "answer": "D",
+          "vi": "Một số công ty có nhiều máy tính chia sẻ dữ liệu thông qua một mạng ('network').",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q35",
+          "number": 35,
+          "question": "What is the purpose of the 'clipboard' in a computing context?",
+          "options": {
+            "A": "To store files permanently",
+            "B": "To provide a list of running applications",
+            "C": "To temporarily store copied or cut data",
+            "D": "To display system notifications"
+          },
+          "answer": "C",
+          "vi": "Mục đích của 'clipboard' (bảng nhớ tạm) là gì? — Lưu tạm thời dữ liệu vừa được sao chép (copy) hoặc cắt (cut).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q36",
+          "number": 36,
+          "question": "Each field holds a__________ piece of information",
+          "options": {
+            "A": "unseparated",
+            "B": "complex",
+            "C": "separate",
+            "D": "complete"
+          },
+          "answer": "C",
+          "vi": "Mỗi trường (field) chứa một mẩu thông tin riêng biệt ('separate').",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q37",
+          "number": 37,
+          "question": "Which software is best suited for organizing and analyzing numerical data in rows & columns using formulas and charts?",
+          "options": {
+            "A": "Word Processing",
+            "B": "Databases",
+            "C": "Spreadsheets",
+            "D": "Graphics Design"
+          },
+          "answer": "C",
+          "vi": "Phần mềm phù hợp nhất để tổ chức và phân tích dữ liệu số theo hàng & cột dùng công thức và biểu đồ? — Spreadsheets.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q38",
+          "number": 38,
+          "question": "Schools use word processors to write letters, and databases to keep __________ of students and teachers.",
+          "options": {
+            "A": "touch",
+            "B": "healthy",
+            "C": "records",
+            "D": "letters"
+          },
+          "answer": "C",
+          "vi": "Trường học dùng trình soạn thảo để viết thư, và dùng CSDL để lưu hồ sơ ('records') của học sinh và giáo viên.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q39",
+          "number": 39,
+          "question": "_________ consists of three elements: typeface, type style and type size.",
+          "options": {
+            "A": "An insert",
+            "B": "An alignment",
+            "C": "A font",
+            "D": "An icon"
+          },
+          "answer": "C",
+          "vi": "Một phông chữ ('A font') gồm 3 yếu tố: kiểu chữ (typeface), kiểu dáng (type style) và cỡ chữ (type size).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m4-q40",
+          "number": 40,
+          "question": "In word processing software, what is the term for a predefined set of formatting settings, such as font, size, and color?",
+          "options": {
+            "A": "Template",
+            "B": "Style",
+            "C": "Layout",
+            "D": "Theme"
+          },
+          "answer": "B",
+          "vi": "Trong xử lý văn bản, tập hợp các thiết lập định dạng định sẵn (font, size, color) gọi là gì? — Style.",
+          "lockOptionOrder": false
+        }
+      ],
+      "color": "#f59e0b",
+      "short": "M4",
+      "topics": [
+        "Word Processing",
+        "Spreadsheets",
+        "Presentations & DB"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Faces of the Internet",
+      "titleVi": "Các khía cạnh của Internet",
+      "sourceFile": "Module 5 Faces of the Internet.pdf",
+      "intro": "Introduction to MODULE 5: Faces of the Internet This module explores the key components of the internet in five units: The Internet and Email – Learn about the internet’s origins and email’s role as a primary communication tool. The Web – Understand the structure of the World Wide Web and its impact on digital life. Chat and Conferencing – Explore the rise of real-time communication tools like chat and video conferencing. Internet Security – Study online threats and how to protect data and privacy.",
+      "questions": [
+        {
+          "id": "m5-q1",
+          "number": 1,
+          "question": "What is the internet?",
+          "options": {
+            "A": "Programming language",
+            "B": "Network connecting computers all over the world",
+            "C": "Computer program to transfer data",
+            "D": "All of these"
+          },
+          "answer": "B",
+          "vi": "Internet là gì? — Mạng kết nối các máy tính trên toàn thế giới.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m5-q2",
+          "number": 2,
+          "question": "What is e-mail?",
+          "options": {
+            "A": "Method of exchanging messages via electronic devices",
+            "B": "Speed message transfer to location",
+            "C": "Musical messaging service",
+            "D": "None of these"
+          },
+          "answer": "A",
+          "vi": "E-mail là gì? — Phương thức trao đổi tin nhắn thông qua các thiết bị điện tử.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m5-q3",
+          "number": 3,
+          "question": "E-mail stands for?",
+          "options": {
+            "A": "Electrical mail",
+            "B": "Electronic messaging service",
+            "C": "Electronic mail",
+            "D": "All of these"
+          },
+          "answer": "C",
+          "vi": "E-mail viết tắt của cụm từ nào? — Electronic mail (Thư điện tử).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m5-q4",
+          "number": 4,
+          "question": "What does WWW stand for?",
+          "options": {
+            "A": "Working window web",
+            "B": "Web window word",
+            "C": "World Wide Web",
+            "D": "None of these"
+          },
+          "answer": "C",
+          "vi": "WWW viết tắt của cụm từ nào? — World Wide Web.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m5-q5",
+          "number": 5,
+          "question": "What is the URL of a website?",
+          "options": {
+            "A": "It is the location of website on internet",
+            "B": "It is used to create internet",
+            "C": "It is location of peripheral on internet",
+            "D": "None of these"
+          },
+          "answer": "A",
+          "vi": "URL của một trang web là gì? — Là địa chỉ/vị trí của trang web trên Internet.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m5-q6",
+          "number": 6,
+          "question": "Putting files to the server from the computer is?",
+          "options": {
+            "A": "Downloading",
+            "B": "Uploading",
+            "C": "Trashing",
+            "D": "Transferring"
+          },
+          "answer": "B",
+          "vi": "Đưa tệp từ máy tính cá nhân lên máy chủ gọi là gì? — Uploading (tải lên).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m5-q7",
+          "number": 7,
+          "question": "What does FTP stand for?",
+          "options": {
+            "A": "Folder Text Protocol",
+            "B": "File Transfer Push",
+            "C": "Fixed Terminology Placement",
+            "D": "File Transfer Protocol"
+          },
+          "answer": "D",
+          "vi": "FTP viết tắt của cụm từ nào? — File Transfer Protocol (Giao thức truyền tệp).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m5-q8",
+          "number": 8,
+          "question": "The address of a website is also known as?",
+          "options": {
+            "A": "Location",
+            "B": "Mail id",
+            "C": "URL",
+            "D": "None of these"
+          },
+          "answer": "C",
+          "vi": "Địa chỉ của một trang web còn được gọi là gì? — URL.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m5-q9",
+          "number": 9,
+          "question": "Where are Emails received or sent to users?",
+          "options": {
+            "A": "Physical Address",
+            "B": "E-mail Address",
+            "C": "Website Location",
+            "D": "None of these"
+          },
+          "answer": "B",
+          "vi": "Email được gửi đến hoặc nhận từ người dùng tại đâu? — E-mail Address (Địa chỉ email).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m5-q10",
+          "number": 10,
+          "question": "ISP stands for?",
+          "options": {
+            "A": "Internet Security Platform",
+            "B": "Internet service Provider",
+            "C": "Instant service processor",
+            "D": "None of these"
+          },
+          "answer": "B",
+          "vi": "ISP viết tắt của cụm từ nào? — Internet Service Provider (Nhà cung cấp dịch vụ Internet).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m5-q11",
+          "number": 11,
+          "question": "OTP stands for?",
+          "options": {
+            "A": "One Time Password",
+            "B": "Over Time Process",
+            "C": "One Time Process",
+            "D": "All of these"
+          },
+          "answer": "A",
+          "vi": "OTP viết tắt của cụm từ nào? — One Time Password (Mật khẩu dùng một lần).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m5-q12",
+          "number": 12,
+          "question": "Which of these is not required to login to an email?",
+          "options": {
+            "A": "Email",
+            "B": "Physical address",
+            "C": "Password",
+            "D": "None of these"
+          },
+          "answer": "B",
+          "vi": "Thông tin nào không cần thiết để đăng nhập email? — Physical address (Địa chỉ nhà/vật lý).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m5-q13",
+          "number": 13,
+          "question": "What does IP stand for?",
+          "options": {
+            "A": "Internet Process",
+            "B": "Instant processing",
+            "C": "Internet Protocol",
+            "D": "Information Program"
+          },
+          "answer": "C",
+          "vi": "IP viết tắt của cụm từ nào? — Internet Protocol (Giao thức Internet).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m5-q14",
+          "number": 14,
+          "question": "Why is the IP address of a computer required?",
+          "options": {
+            "A": "Identify it on internet",
+            "B": "Play music",
+            "C": "Access e-mail account",
+            "D": "None of these"
+          },
+          "answer": "A",
+          "vi": "Tại sao cần địa chỉ IP của máy tính? — Để định danh máy tính trên mạng Internet.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m5-q15",
+          "number": 15,
+          "question": "Internet can be accessed using which of these software's?",
+          "options": {
+            "A": "Gaming Program",
+            "B": "Music Player",
+            "C": "Web Browser",
+            "D": "All of these"
+          },
+          "answer": "C",
+          "vi": "Có thể truy cập Internet bằng phần mềm nào? — Web Browser (Trình duyệt web).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m5-q16",
+          "number": 16,
+          "question": "TCP stands for?",
+          "options": {
+            "A": "Total communication Platform",
+            "B": "Transmission control protocol",
+            "C": "Technical communication platform",
+            "D": "All of these"
+          },
+          "answer": "B",
+          "vi": "TCP viết tắt của cụm từ nào? — Transmission Control Protocol (Giao thức điều khiển truyền vận).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m5-q17",
+          "number": 17,
+          "question": "What is Cyber Security?",
+          "options": {
+            "A": "Cyber Security provides security against malware",
+            "B": "Cyber Security provides security against cyber-terrorists",
+            "C": "Cyber Security protects a system from cyber attacks",
+            "D": "All of the mentioned"
+          },
+          "answer": "D",
+          "vi": "An ninh mạng (Cyber Security) là gì? — Bảo vệ hệ thống, mạng và dữ liệu kết nối Internet (tất cả đáp án).",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m5-q18",
+          "number": 18,
+          "question": "What does cyber security protect?",
+          "options": {
+            "A": "Cyber security protects criminals",
+            "B": "Cyber security protects internet-connected systems",
+            "C": "Cyber security protects hackers",
+            "D": "None of the mentioned"
+          },
+          "answer": "B",
+          "vi": "An ninh mạng bảo vệ đối tượng nào? — Bảo vệ các hệ thống kết nối Internet.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m5-q19",
+          "number": 19,
+          "question": "Which of the following is defined as an attempt to steal, spy, damage or destroy computer systems, networks, or their associated information?",
+          "options": {
+            "A": "Cyber attack",
+            "B": "Computer security",
+            "C": "Cryptography",
+            "D": "Digital hacking"
+          },
+          "answer": "A",
+          "vi": "Hành động nhằm đánh cắp, theo dõi, phá hoại hệ thống máy tính/mạng hoặc thông tin gọi là gì? — Cyber attack (Tấn công mạng).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m5-q20",
+          "number": 20,
+          "question": "Which of the following is a type of cyber security?",
+          "options": {
+            "A": "Cloud Security",
+            "B": "Network Security",
+            "C": "Application Security",
+            "D": "All of the above"
+          },
+          "answer": "D",
+          "vi": "Loại hình an ninh mạng nào sau đây? — Tất cả các đáp án trên.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m5-q21",
+          "number": 21,
+          "question": "What are the features of cyber security?",
+          "options": {
+            "A": "Compliance",
+            "B": "Defense against internal threats",
+            "C": "Threat Prevention",
+            "D": "All of the above"
+          },
+          "answer": "D",
+          "vi": "Đặc điểm/tính năng của an ninh mạng gồm những gì? — Tất cả các đáp án trên.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m5-q22",
+          "number": 22,
+          "question": "Which of the following is an objective of network security?",
+          "options": {
+            "A": "Confidentiality",
+            "B": "Integrity",
+            "C": "Availability",
+            "D": "All of the above"
+          },
+          "answer": "D",
+          "vi": "Mục tiêu của an ninh mạng (network security) là gì? — Tất cả các đáp án trên (Bảo mật, Toàn vẹn, Sẵn sàng).",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m5-q23",
+          "number": 23,
+          "question": "Which of the following is a component of cyber security?",
+          "options": {
+            "A": "Internet Of Things",
+            "B": "AI",
+            "C": "Database",
+            "D": "Attacks"
+          },
+          "answer": "A",
+          "vi": "Thành phần nào liên quan đến bảo mật an ninh mạng trong đề? — Internet Of Things (IoT).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m5-q24",
+          "number": 24,
+          "question": "Which of the following is a type of cyber attack?",
+          "options": {
+            "A": "Phishing",
+            "B": "SQL Injections",
+            "C": "Password Attack",
+            "D": "All of the above"
+          },
+          "answer": "D",
+          "vi": "Loại hình tấn công mạng nào sau đây? — Tất cả các đáp án trên.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m5-q25",
+          "number": 25,
+          "question": "Which of the following is not an advantage of cyber security?",
+          "options": {
+            "A": "Makes the system slower",
+            "B": "Minimizes computer freezing and crashes",
+            "C": "Gives privacy to users",
+            "D": "Protects system against viruses"
+          },
+          "answer": "A",
+          "vi": "Điều nào KHÔNG phải ưu điểm của an ninh mạng? — Làm hệ thống chạy chậm hơn ('Makes the system slower').",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m5-q26",
+          "number": 26,
+          "question": "What is web technology?",
+          "options": {
+            "A": "A collection of tools and techniques used to create and deliver content on the World Wide Web",
+            "B": "A type of software that enables users to access and interact with information on the internet",
+            "C": "A network of interconnected computers that share information and services",
+            "D": "A system for storing and retrieving information on the internet"
+          },
+          "answer": "A",
+          "vi": "Công nghệ web (web technology) là gì? — Tập hợp công cụ và kỹ thuật tạo và phân phối nội dung trên World Wide Web.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m5-q27",
+          "number": 27,
+          "question": "Which of the following programming languages is commonly used for server-side scripting in web development?",
+          "options": {
+            "A": "HTML",
+            "B": "CSS",
+            "C": "JavaScript",
+            "D": "PHP"
+          },
+          "answer": "D",
+          "vi": "Ngôn ngữ lập trình nào thường dùng cho kịch bản phía máy chủ (server-side scripting)? — PHP.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m5-q28",
+          "number": 28,
+          "question": "Which of the following is used to read a HTML page and render it?",
+          "options": {
+            "A": "Web server",
+            "B": "Web matrix",
+            "C": "Web browser",
+            "D": "None of the mentioned"
+          },
+          "answer": "C",
+          "vi": "Công cụ nào dùng để đọc trang HTML và hiển thị (render) nó? — Web browser (Trình duyệt web).",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m5-q29",
+          "number": 29,
+          "question": "Which of the Internet system do you download, and view documents published on the Internet?",
+          "options": {
+            "A": "FTP",
+            "B": "Email",
+            "C": "Newsgroups",
+            "D": "The web"
+          },
+          "answer": "D",
+          "vi": "Hệ thống Internet nào cho phép bạn tải xuống và xem các tài liệu được xuất bản? — The web.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m5-q30",
+          "number": 30,
+          "question": "The phrase “have a live conversation, by typing messages at the keyboard” is closest meaning to: _________.",
+          "options": {
+            "A": "Chat and IM",
+            "B": "Telnet",
+            "C": "The web",
+            "D": "Email"
+          },
+          "answer": "A",
+          "vi": "Cụm từ 'trò chuyện trực tiếp bằng cách gõ tin nhắn trên bàn phím' đồng nghĩa với: 'Chat and IM' (Instant Messaging).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m5-q31",
+          "number": 31,
+          "question": "The geographical region covered by one or several access points is called a ____",
+          "options": {
+            "A": "wireless access point",
+            "B": "hotspot",
+            "C": "wireless network device",
+            "D": "signal zone"
+          },
+          "answer": "B",
+          "vi": "Khu vực địa lý được phủ sóng bởi một hoặc nhiều điểm truy cập Wi-Fi gọi là 'hotspot' (điểm phát sóng).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m5-q32",
+          "number": 32,
+          "question": "A phrase “a friend list or contact list” is the closest meaning to:",
+          "options": {
+            "A": "In real time",
+            "B": "Flat-rate",
+            "C": "Instant Messaging",
+            "D": "Buddy list"
+          },
+          "answer": "D",
+          "vi": "Cụm từ 'danh sách bạn bè hoặc danh sách liên hệ' đồng nghĩa với 'Buddy list'.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m5-q33",
+          "number": 33,
+          "question": "The standard protocol that allows computers to communicate over the Internet is called_______.",
+          "options": {
+            "A": "An P address",
+            "B": "HTTP",
+            "C": "POP3",
+            "D": "TCP/IP"
+          },
+          "answer": "D",
+          "vi": "Giao thức chuẩn cho phép các máy tính giao tiếp qua Internet gọi là 'TCP/IP'.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m5-q34",
+          "number": 34,
+          "question": "What is a hacker?",
+          "options": {
+            "A": "is someone who obtains illegal or unauthorized access to computer data.",
+            "B": "is someone who obtains regular or unauthorized access to computer data.",
+            "C": "is someone who obtains illegal or allow to access to computer data.",
+            "D": "is someone who obtains regular or access to computer data."
+          },
+          "answer": "A",
+          "vi": "Hacker là ai? — Người truy cập trái phép/bất hợp pháp vào dữ liệu máy tính.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m5-q35",
+          "number": 35,
+          "question": "The mail you received is stored in the mail _________ of your ISP.",
+          "options": {
+            "A": "address",
+            "B": "server",
+            "C": "junk",
+            "D": "IP"
+          },
+          "answer": "B",
+          "vi": "Thư bạn nhận được lưu trữ trên máy chủ thư ('mail server') của nhà cung cấp dịch vụ ISP.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m5-q36",
+          "number": 36,
+          "question": "The Internet was popular in Vietnam in_________.",
+          "options": {
+            "A": "1987",
+            "B": "1997",
+            "C": "1995",
+            "D": "2007"
+          },
+          "answer": "B",
+          "vi": "Internet bắt đầu phổ biến/chính thức kết nối tại Việt Nam vào năm nào? — 1997.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m5-q37",
+          "number": 37,
+          "question": "The main content of a web page is usually displayed in a section called the:",
+          "options": {
+            "A": "Sidebar",
+            "B": "Header",
+            "C": "Footer",
+            "D": "Body"
+          },
+          "answer": "D",
+          "vi": "Nội dung chính của trang web thường nằm trong phần thẻ nào? — Body.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m5-q38",
+          "number": 38,
+          "question": "Someone is trying to illegally _________ your computer system to steal your data.",
+          "options": {
+            "A": "open",
+            "B": "hack into",
+            "C": "see",
+            "D": "touch"
+          },
+          "answer": "B",
+          "vi": "Ai đó đang cố gắng đột nhập trái phép ('hack into') vào hệ thống máy tính của bạn để đánh cắp dữ liệu.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m5-q39",
+          "number": 39,
+          "question": "You're considering installing a new software program, but you're unsure if your computer can run it. How would you best describe the potential issue between the software and your operating system?",
+          "options": {
+            "A": "The software might not completely work with your operating system.",
+            "B": "The software might be a little different from your operating system.",
+            "C": "The software might not be fully compatible with your operating system.",
+            "D": "The software might not understand your operating system."
+          },
+          "answer": "C",
+          "vi": "Mô tả vấn đề tiềm ẩn khi cài phần mềm mới trên hệ điều hành của bạn: Phần mềm có thể không hoàn toàn tương thích ('compatible') với hệ điều hành.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m5-q40",
+          "number": 40,
+          "question": "__________ is a website that allows users not only view, share photos but also take the time to attach tags to their pictures?",
+          "options": {
+            "A": "MoveOn",
+            "B": "eBay",
+            "C": "Flickr",
+            "D": "Google"
+          },
+          "answer": "C",
+          "vi": "Trang web nào cho phép người dùng xem, chia sẻ ảnh và gắn thẻ (tags) cho ảnh? — Flickr.",
+          "lockOptionOrder": false
+        }
+      ],
+      "color": "#ec4899",
+      "short": "M5",
+      "topics": [
+        "Internet & Email",
+        "Web & Protocols",
+        "Cyber Security"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Creative Software",
+      "titleVi": "Phần mềm sáng tạo",
+      "sourceFile": "Module 6 Creative software.pdf",
+      "intro": "Introduction to MODULE 6: Creative software In this module, students will explore various software tools that enable • creativity in digital environments. • Through 40 multiple-choice questions, this lesson covers essential types of creative software used in design, audio, video, and multimedia production. Students will gain insights into the functions and applications of these tools, • developing a foundational understanding of how creative software supports artistic and professional work in computing systems.",
+      "questions": [
+        {
+          "id": "m6-q1",
+          "number": 1,
+          "question": "Software documentation refers to…",
+          "options": {
+            "A": "anything written about how the software is designed or functions",
+            "B": "the documents which, the user has to sign before using the software legally",
+            "C": "the compatibility of the software with IBM-PC",
+            "D": "None of the above"
+          },
+          "answer": "A",
+          "vi": "Tài liệu phần mềm (Software documentation) đề cập đến điều gì? — Mọi tài liệu viết về cách phần mềm được thiết kế hoặc vận hành.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m6-q2",
+          "number": 2,
+          "question": "Distance learning and videoconferencing are concepts made …………. with the use of an electronic classroom or boardroom accessible to people in remote locations.",
+          "options": {
+            "A": "invisible",
+            "B": "available",
+            "C": "impossible",
+            "D": "possibly"
+          },
+          "answer": "B",
+          "vi": "Học từ xa và hội nghị truyền hình trở nên khả dụng ('available') nhờ phòng học/phòng họp điện tử.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m6-q3",
+          "number": 3,
+          "question": "Software in computer…",
+          "options": {
+            "A": "enhances the capabilities of the hardware machine",
+            "B": "increase the speed of central processing unit",
+            "C": "Both of above",
+            "D": "None of above"
+          },
+          "answer": "A",
+          "vi": "Phần mềm trong máy tính có vai trò gì? — Nâng cao khả năng hoạt động của phần cứng.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m6-q4",
+          "number": 4,
+          "question": "Which of the following is not a type of software?",
+          "options": {
+            "A": "System Software",
+            "B": "Application Software",
+            "C": "Utility Software",
+            "D": "Entertainment Software"
+          },
+          "answer": "D",
+          "vi": "Loại nào sau đây không được xếp vào nhóm phân loại chính trong đề? — Entertainment Software (theo đáp án của bài).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m6-q5",
+          "number": 5,
+          "question": "What is the best definition of ‘compatible’?",
+          "options": {
+            "A": "Characterized by not having a constant time interval between successive bits, characters or events",
+            "B": "No longer of use due to passage of time and the increase of surrounding technology",
+            "C": "Capable of being used with or connected to other devices or components without modification",
+            "D": "None of above"
+          },
+          "answer": "C",
+          "vi": "Định nghĩa đúng nhất của 'compatible' (tương thích)? — Có thể dùng chung hoặc kết nối với thiết bị/thành phần khác mà không cần chỉnh sửa.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m6-q6",
+          "number": 6,
+          "question": "What is the best definition of ‘execute’?",
+          "options": {
+            "A": "To start a program on a computer",
+            "B": "The act of deleting information from a file system or database",
+            "C": "To end a program or a process before its completion",
+            "D": "To magnetically prepare or a disk to receive data or erase and prepare an existing disk drive"
+          },
+          "answer": "A",
+          "vi": "Định nghĩa đúng nhất của 'execute' (thực thi)? — Khởi chạy một chương trình trên máy tính.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m6-q7",
+          "number": 7,
+          "question": "A system program is a program designed to execute ………part of an operating system.",
+          "options": {
+            "A": "to",
+            "B": "as",
+            "C": "unlike",
+            "D": "like"
+          },
+          "answer": "B",
+          "vi": "Chương trình hệ thống được thiết kế để chạy như một phần ('as part') của hệ điều hành.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m6-q8",
+          "number": 8,
+          "question": "What is the best definition of ‘system software ‘?",
+          "options": {
+            "A": "A set of programs and files that control the hardware and software resources of a computer system",
+            "B": "All the programs which control the basic functions of a computer",
+            "C": "All the applications which are used for specific purposes",
+            "D": "Software that is available free of charge but protected by copyright."
+          },
+          "answer": "A",
+          "vi": "Định nghĩa đúng nhất của 'system software' (phần mềm hệ thống)? — Tập hợp chương trình và tệp điều khiển tài nguyên phần cứng và phần mềm.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m6-q9",
+          "number": 9,
+          "question": "What is the best definition of ‘proprietary’?",
+          "options": {
+            "A": "A program in which the code is distributed allowing programmers to alter and change the original software as much as they like",
+            "B": "Data programmed into a hardware device which provides its basic functionality; normally in the form of an EPROM",
+            "C": "Privately developed and owned technology",
+            "D": "All the above"
+          },
+          "answer": "C",
+          "vi": "Định nghĩa đúng nhất của 'proprietary' (độc quyền/bản quyền)? — Công nghệ được phát triển và sở hữu riêng tư.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m6-q10",
+          "number": 10,
+          "question": "What is the best definition of ‘open source’?",
+          "options": {
+            "A": "A computer failure due to faulty hardware or a serious software bug",
+            "B": "Software distributed without cost by the developer which normally cannot be modified or sold without permission",
+            "C": "Software in which the license stipulates that the user cannot see, edit, or manipulate the source code of a software program",
+            "D": "A program in which the code is distributed allowing programmers to alter and change the original software as much as they like"
+          },
+          "answer": "D",
+          "vi": "Định nghĩa đúng nhất của 'open source' (mã nguồn mở)? — Chương trình công khai mã nguồn cho phép lập trình viên chỉnh sửa tùy ý.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m6-q11",
+          "number": 11,
+          "question": "What is the best definition of ‘firmware’?",
+          "options": {
+            "A": "An incorrect action attributable to poor judgment, ignorance, or inattention",
+            "B": "Data programmed into a hardware device which provides its basic functionality; normally in the form of an EPROM",
+            "C": "Software in which the license stipulates that the user cannot see, edit, or manipulate the source code of a software program",
+            "D": "All the above"
+          },
+          "answer": "B",
+          "vi": "Định nghĩa đúng nhất của 'firmware' (phần sụn)? — Dữ liệu lập trình sẵn vào thiết bị phần cứng (như EPROM) cung cấp chức năng cơ bản.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m6-q12",
+          "number": 12,
+          "question": "What is the best definition of ‘format’?",
+          "options": {
+            "A": "To magnetically prepare or a disk to receive data or erase and prepare an existing disk drive",
+            "B": "Software which converts the data from a component or peripheral into data that an operating system can use",
+            "C": "A confidential authentication information composed of a string of characters",
+            "D": "To start a program on a computer"
+          },
+          "answer": "A",
+          "vi": "Định nghĩa đúng nhất của 'format' (định dạng đĩa)? — Chuẩn bị đĩa từ để nhận dữ liệu hoặc xóa và chuẩn bị lại ổ đĩa.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m6-q13",
+          "number": 13,
+          "question": "Which of the following instructs the computer hardware, what to do and how to do it?",
+          "options": {
+            "A": "Hardware",
+            "B": "Operating system",
+            "C": "Software",
+            "D": "Device driver"
+          },
+          "answer": "C",
+          "vi": "Thành phần nào chỉ dẫn phần cứng máy tính phải làm gì và làm như thế nào? — Software (Phần mềm).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m6-q14",
+          "number": 14,
+          "question": "A set of computer programs used on a computer to perform different tasks is called",
+          "options": {
+            "A": "computer instructions",
+            "B": "processor",
+            "C": "software",
+            "D": "hardware"
+          },
+          "answer": "C",
+          "vi": "Tập hợp các chương trình máy tính dùng để thực hiện nhiều tác vụ khác nhau gọi là 'software' (phần mềm).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m6-q15",
+          "number": 15,
+          "question": "Which of the following is not a type of software?",
+          "options": {
+            "A": "System software",
+            "B": "Application software",
+            "C": "Utility software",
+            "D": "Driver software"
+          },
+          "answer": "D",
+          "vi": "Loại nào không thuộc danh mục phân loại phần mềm chính trong câu này? — Driver software (theo đáp án bài: System, Application, Utility là 3 loại chính).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m6-q16",
+          "number": 16,
+          "question": "Which software is used to manage and control the hardware components and allows interaction between the hardware and the other different types of software?",
+          "options": {
+            "A": "Application software",
+            "B": "System software",
+            "C": "Utility software",
+            "D": "Operating system"
+          },
+          "answer": "B",
+          "vi": "Phần mềm nào quản lý, điều khiển phần cứng và làm cầu nối với các phần mềm khác? — System software.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m6-q17",
+          "number": 17,
+          "question": "Which of the following is the part of system software?",
+          "options": {
+            "A": "Operating system",
+            "B": "Utility software",
+            "C": "Browser software",
+            "D": "both a and b"
+          },
+          "answer": "D",
+          "vi": "Thành phần nào thuộc phần mềm hệ thống? — Cả a và b (Operating system & Utility software).",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m6-q18",
+          "number": 18,
+          "question": "The main function of computer software is to turn data into",
+          "options": {
+            "A": "information",
+            "B": "program",
+            "C": "object",
+            "D": "both a and c"
+          },
+          "answer": "A",
+          "vi": "Chức năng chính của phần mềm máy tính là biến dữ liệu (data) thành thông tin ('information').",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m6-q19",
+          "number": 19,
+          "question": "A computer program that functions as an intermediary between a computer user and the computer hardware is called",
+          "options": {
+            "A": "software",
+            "B": "hardware",
+            "C": "operating system.",
+            "D": "driver"
+          },
+          "answer": "C",
+          "vi": "Chương trình đóng vai trò trung gian giữa người dùng và phần cứng máy tính gọi là 'operating system' (hệ điều hành).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m6-q20",
+          "number": 20,
+          "question": "One or more defects occurring in the computer software that prevents the software from working is called ….",
+          "options": {
+            "A": "bot",
+            "B": "system error",
+            "C": "bug",
+            "D": "slug"
+          },
+          "answer": "C",
+          "vi": "Một hoặc nhiều lỗi xảy ra khiến phần mềm không hoạt động gọi là 'bug' (lỗi phần mềm).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m6-q21",
+          "number": 21,
+          "question": "Bug means",
+          "options": {
+            "A": "logical errors in the program",
+            "B": "syntax error in the program",
+            "C": "runtime error",
+            "D": "All of the above"
+          },
+          "answer": "A",
+          "vi": "Bug có nghĩa là gì? — Lỗi logic trong chương trình ('logical errors in the program').",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m6-q22",
+          "number": 22,
+          "question": "A mistake in an algorithm that generates incorrect results or output is called",
+          "options": {
+            "A": "logical error",
+            "B": "syntax error",
+            "C": "compile-time error",
+            "D": "procedural error"
+          },
+          "answer": "A",
+          "vi": "Sai sót trong thuật toán tạo ra kết quả/đầu ra sai gọi là 'logical error' (lỗi logic).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m6-q23",
+          "number": 23,
+          "question": "The process of finding errors/defects/bugs in the software program is called",
+          "options": {
+            "A": "Debugging",
+            "B": "Interpreting",
+            "C": "Compiling",
+            "D": "Testing"
+          },
+          "answer": "D",
+          "vi": "Quá trình tìm kiếm lỗi/khiếm khuyết trong chương trình phần mềm gọi là 'Testing' (kiểm thử).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m6-q24",
+          "number": 24,
+          "question": "Software programs developed for performing particular tasks related to managing computer resources is called",
+          "options": {
+            "A": "System software",
+            "B": "Utility software",
+            "C": "Application software",
+            "D": "Helper software"
+          },
+          "answer": "B",
+          "vi": "Các chương trình phát triển để thực hiện tác vụ cụ thể liên quan đến quản lý tài nguyên máy tính gọi là 'Utility software' (phần mềm tiện ích).",
+          "answerNote": "Lưu ý: Bộ đáp án 2024 (MCQs 7) từng ghi C, nhưng bộ đáp án cập nhật 2025 (MCQs 6 & 8) chọn B (Utility software).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m6-q25",
+          "number": 25,
+          "question": "Which of the following is not a kind of system software?",
+          "options": {
+            "A": "BIOS software",
+            "B": "Unix, Linux",
+            "C": "Microsoft Windows, and Mac OS",
+            "D": "Microsoft Word"
+          },
+          "answer": "D",
+          "vi": "Phần mềm nào KHÔNG phải là phần mềm hệ thống? — Microsoft Word (là phần mềm ứng dụng).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m6-q26",
+          "number": 26,
+          "question": "Which of the following is not application software?",
+          "options": {
+            "A": "MS-Word",
+            "B": "Google Docs",
+            "C": "Adobe Acrobat",
+            "D": "Turbo C compiler"
+          },
+          "answer": "D",
+          "vi": "Phần mềm nào KHÔNG phải là phần mềm ứng dụng? — Turbo C compiler (trình biên dịch là công cụ/phần mềm hệ thống).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m6-q27",
+          "number": 27,
+          "question": "Application software is developed to accomplish",
+          "options": {
+            "A": "real-world tasks",
+            "B": "operating system tasks",
+            "C": "computer-centric tasks",
+            "D": "All of the above"
+          },
+          "answer": "A",
+          "vi": "Phần mềm ứng dụng (Application software) được phát triển để giải quyết các tác vụ thực tế ('real-world tasks').",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m6-q28",
+          "number": 28,
+          "question": "What can interactive games do compared to regular games?",
+          "options": {
+            "A": "They use multimedia and virtual reality",
+            "B": "They have a physical game board",
+            "C": "They do not require any user input",
+            "D": "They have better graphics and music"
+          },
+          "answer": "A",
+          "vi": "Trò chơi tương tác (interactive games) làm được gì so với game thông thường? — Chúng sử dụng đa phương tiện và thực tế ảo (VR).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m6-q29",
+          "number": 29,
+          "question": "CAD software is widely used by engineers and designers. What does CAD stand for?",
+          "options": {
+            "A": "Computer Assistant Digital",
+            "B": "Computing Ads Design",
+            "C": "Computer Aided Design",
+            "D": "Computer Assist Design"
+          },
+          "answer": "C",
+          "vi": "CAD viết tắt của cụm từ nào? — Computer Aided Design (Thiết kế có sự hỗ trợ của máy tính).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m6-q30",
+          "number": 30,
+          "question": "__________ a photograph means cutting out the parts of an image you don't need.",
+          "options": {
+            "A": "Cutting",
+            "B": "Cropping",
+            "C": "Crop",
+            "D": "Cut"
+          },
+          "answer": "B",
+          "vi": "'Cropping' (cắt ảnh) có nghĩa là cắt bỏ những phần ảnh bạn không cần.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m6-q31",
+          "number": 31,
+          "question": "The phrase “the process of manipulating video images” is the closest meaning to:",
+          "options": {
+            "A": "video editing",
+            "B": "audio editing",
+            "C": "podcast",
+            "D": "webcast"
+          },
+          "answer": "A",
+          "vi": "Cụm từ 'quá trình xử lý/chỉnh sửa hình ảnh video' đồng nghĩa gần nhất với 'video editing' (biên tập video).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m6-q32",
+          "number": 32,
+          "question": "Multimedia can combine ________, high quality sound, graphics, photo images, animations and full –movie video.",
+          "options": {
+            "A": "article",
+            "B": "text",
+            "C": "file",
+            "D": "folder"
+          },
+          "answer": "B",
+          "vi": "Đa phương tiện (Multimedia) kết hợp văn bản ('text'), âm thanh chất lượng cao, đồ họa, ảnh, hoạt hình và video.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m6-q33",
+          "number": 33,
+          "question": "What is the full form of GUI?",
+          "options": {
+            "A": "Graphical Universal Interface",
+            "B": "Graphical User Interface",
+            "C": "General Utility Interface",
+            "D": "General Universal Interface"
+          },
+          "answer": "B",
+          "vi": "GUI viết tắt của cụm từ nào? — Graphical User Interface (Giao diện người dùng đồ họa).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m6-q34",
+          "number": 34,
+          "question": "Which of the following characteristics should not be used to assess the quality of a WebApp?",
+          "options": {
+            "A": "aesthetics",
+            "B": "reliability",
+            "C": "maintainability",
+            "D": "usability"
+          },
+          "answer": "A",
+          "vi": "Đặc tính nào theo đề KHÔNG dùng để đánh giá chất lượng WebApp theo bộ tiêu chí chuẩn? — aesthetics (theo đáp án của bài).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m6-q35",
+          "number": 35,
+          "question": "Which of these are WebApp interaction mechanisms?",
+          "options": {
+            "A": "Graphic icons",
+            "B": "Graphic images",
+            "C": "Navigation menus",
+            "D": "All of the above"
+          },
+          "answer": "D",
+          "vi": "Cơ chế tương tác của WebApp gồm những gì? — Tất cả các đáp án trên.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m6-q36",
+          "number": 36,
+          "question": "Content design is conducted by",
+          "options": {
+            "A": "Copywriters and graphic designer",
+            "B": "Web engineers",
+            "C": "both a and b",
+            "D": "none of the above"
+          },
+          "answer": "C",
+          "vi": "Thiết kế nội dung (Content design) được thực hiện bởi cả hai đối tượng (both a and b).",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m6-q37",
+          "number": 37,
+          "question": "The importance of software design can be summarized in a single word",
+          "options": {
+            "A": "accuracy",
+            "B": "complexity",
+            "C": "efficiency",
+            "D": "quality"
+          },
+          "answer": "D",
+          "vi": "Tầm quan trọng của thiết kế phần mềm có thể tóm gọn trong một từ: 'quality' (chất lượng).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m6-q38",
+          "number": 38,
+          "question": "In traditional software engineering modules must serve in which of the following roles?",
+          "options": {
+            "A": "Control component",
+            "B": "Infrastructure component",
+            "C": "Problem domain component",
+            "D": "All of the above"
+          },
+          "answer": "D",
+          "vi": "Trong kỹ nghệ phần mềm truyền thống, các module phải đảm nhiệm những vai trò nào? — Tất cả các đáp án trên.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m6-q39",
+          "number": 39,
+          "question": "Which of the following is golden rule for interface design?",
+          "options": {
+            "A": "Place the user in control",
+            "B": "Reduce the user’s memory load",
+            "C": "Make the interface consistent",
+            "D": "All of the given options"
+          },
+          "answer": "D",
+          "vi": "Quy tắc vàng cho thiết kế giao diện (interface design) là gì? — Tất cả các lựa chọn trên.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m6-q40",
+          "number": 40,
+          "question": "Open source software is software code is available for modification or enhancement by anyone. Which of the following is an example of open source software?",
+          "options": {
+            "A": "Adobe Photoshop",
+            "B": "Microsoft Word",
+            "C": "Libre Office",
+            "D": "Skype"
+          },
+          "answer": "C",
+          "vi": "Ví dụ nào sau đây là phần mềm mã nguồn mở? — LibreOffice.",
+          "lockOptionOrder": false
+        }
+      ],
+      "color": "#8b5cf6",
+      "short": "M6",
+      "topics": [
+        "Open Source vs Proprietary",
+        "Testing & Bugs",
+        "Multimedia & CAD"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Programming / Jobs in ICT",
+      "titleVi": "Lập trình & Nghề nghiệp ICT",
+      "sourceFile": "Module 7 Programming Jobs in ICT.pdf",
+      "intro": "In this module, students will discover essential concepts in programming and explore various ICT career paths. Introduction to MODULE 7: The lesson will be conducted through 40 multiple-choice questions, aimed at building familiarity with programming basics and Programming/ understanding diverse job roles in the ICT field. Jobs in ICT This interactive approach allows students to strengthen foundational skills while gaining insights into the demand and opportunities in ICT careers.",
+      "questions": [
+        {
+          "id": "m7-q1",
+          "number": 1,
+          "question": "What is the term used for small programs written in Java that can be added to web pages to create interactive features?",
+          "options": {
+            "A": "Scripts",
+            "B": "Applets",
+            "C": "Modules",
+            "D": "Widgets"
+          },
+          "answer": "B",
+          "vi": "Thuật ngữ chỉ các chương trình nhỏ viết bằng Java có thể nhúng vào trang web tạo tính tương tác? — Applets.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m7-q2",
+          "number": 2,
+          "question": "Complete the sentence: A computer ____ is a set of instructions in a language that tells the computer how to do a specific task.",
+          "options": {
+            "A": "document",
+            "B": "file",
+            "C": "website",
+            "D": "program"
+          },
+          "answer": "D",
+          "vi": "Một 'program' (chương trình) máy tính là tập hợp chỉ thị bằng một ngôn ngữ để máy tính thực hiện tác vụ cụ thể.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m7-q3",
+          "number": 3,
+          "question": "Programmers write code in a language that humans can understand, called the source code. What software is used to convert source code into machine code?",
+          "options": {
+            "A": "Interpreter",
+            "B": "Compiler",
+            "C": "Assembler",
+            "D": "Debugger"
+          },
+          "answer": "B",
+          "vi": "Phần mềm nào chuyển đổi mã nguồn (source code) sang mã máy (machine code)? — Compiler (Trình biên dịch).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m7-q4",
+          "number": 4,
+          "question": "Complete the sentence: I'm not interested in ____ this computer language.",
+          "options": {
+            "A": "learn",
+            "B": "learning",
+            "C": "to learn",
+            "D": "learned"
+          },
+          "answer": "B",
+          "vi": "Sau giới từ 'in' dùng V-ing: 'I'm not interested in learning this computer language.'",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m7-q5",
+          "number": 5,
+          "question": "Recruitment websites are a good place to look for ______.",
+          "options": {
+            "A": "employment",
+            "B": "A job",
+            "C": "A profession",
+            "D": "All the answers are correct"
+          },
+          "answer": "D",
+          "vi": "Các trang web tuyển dụng là nơi tốt để tìm việc làm/cơ hội nghề nghiệp (Tất cả đáp án đều đúng).",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m7-q6",
+          "number": 6,
+          "question": "What is programming?",
+          "options": {
+            "A": "The process of designing computer hardware",
+            "B": "The process of writing instructions for a computer to perform tasks",
+            "C": "The process of repairing computer software",
+            "D": "The process of analyzing computer algorithms"
+          },
+          "answer": "B",
+          "vi": "Lập trình (Programming) là gì? — Quá trình viết các chỉ thị cho máy tính thực hiện tác vụ.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m7-q7",
+          "number": 7,
+          "question": "What is a program or set of instructions that a computer can execute called?",
+          "options": {
+            "A": "Algorithm",
+            "B": "Script",
+            "C": "Software",
+            "D": "Compiler"
+          },
+          "answer": "C",
+          "vi": "Một chương trình hoặc tập hợp lệnh mà máy tính có thể thực thi gọi là 'Software' (Phần mềm).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m7-q8",
+          "number": 8,
+          "question": "What is the purpose of a programming language?",
+          "options": {
+            "A": "To write computer hardware specifications",
+            "B": "To communicate with other programmers",
+            "C": "To facilitate communication between humans and computers",
+            "D": "To design computer algorithms"
+          },
+          "answer": "C",
+          "vi": "Mục đích của ngôn ngữ lập trình là gì? — Làm cầu nối giao tiếp giữa con người và máy tính.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m7-q9",
+          "number": 9,
+          "question": "What does \"debugging\" refer to in programming?",
+          "options": {
+            "A": "Writing code",
+            "B": "Testing code",
+            "C": "Fixing errors in code",
+            "D": "Documenting code"
+          },
+          "answer": "C",
+          "vi": "'Debugging' (gỡ lỗi) trong lập trình là gì? — Tìm và sửa lỗi trong mã nguồn.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m7-q10",
+          "number": 10,
+          "question": "Which of the following is NOT a high-level programming language?",
+          "options": {
+            "A": "C++",
+            "B": "Python",
+            "C": "Assembly language",
+            "D": "Java"
+          },
+          "answer": "C",
+          "vi": "Ngôn ngữ nào sau đây KHÔNG phải ngôn ngữ lập trình bậc cao? — Assembly language (Hợp ngữ - ngôn ngữ bậc thấp).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m7-q11",
+          "number": 11,
+          "question": "What is the purpose of a variable in programming?",
+          "options": {
+            "A": "To store data that can be changed during program execution",
+            "B": "To store data that cannot be changed during program execution",
+            "C": "To perform mathematical calculations",
+            "D": "To print output to the screen"
+          },
+          "answer": "A",
+          "vi": "Mục đích của biến (variable) trong lập trình là gì? — Lưu trữ dữ liệu có thể thay đổi trong quá trình chạy chương trình.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m7-q12",
+          "number": 12,
+          "question": "Which data type is used to store whole numbers in programming?",
+          "options": {
+            "A": "Float",
+            "B": "String",
+            "C": "Integer",
+            "D": "Boolean"
+          },
+          "answer": "C",
+          "vi": "Kiểu dữ liệu nào dùng để lưu số nguyên trong lập trình? — Integer.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m7-q13",
+          "number": 13,
+          "question": "What is a \"conditional statement\" in programming?",
+          "options": {
+            "A": "A statement that is always executed",
+            "B": "A statement that performs calculations",
+            "C": "A statement that makes decisions based on conditions",
+            "D": "A statement that repeats a task"
+          },
+          "answer": "C",
+          "vi": "Câu lệnh điều kiện (conditional statement) là gì? — Câu lệnh đưa ra quyết định rẽ nhánh dựa trên điều kiện.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m7-q14",
+          "number": 14,
+          "question": "What is the purpose of a loop in programming?",
+          "options": {
+            "A": "To perform a task only once",
+            "B": "To repeat a task multiple times",
+            "C": "To make decisions",
+            "D": "To store data"
+          },
+          "answer": "B",
+          "vi": "Mục đích của vòng lặp (loop) trong lập trình là gì? — Lặp lại một tác vụ nhiều lần.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m7-q15",
+          "number": 15,
+          "question": "What is the extension of java code files?",
+          "options": {
+            "A": ".js",
+            "B": ".txt",
+            "C": ".class",
+            "D": ".java"
+          },
+          "answer": "D",
+          "vi": "Phần mở rộng của tệp mã nguồn Java là gì? — .java.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m7-q16",
+          "number": 16,
+          "question": "Which of these is the purpose of recruitment?",
+          "options": {
+            "A": "Make sure that there is match between cost and benefit",
+            "B": "Help increase the success rate of the selection process by reducing the number of visibly underqualified or over qualified job applicants.",
+            "C": "Help the firm create more culturally diverse work - force",
+            "D": "None of the above"
+          },
+          "answer": "B",
+          "vi": "Mục đích của tuyển dụng (recruitment) là gì? — Tăng tỷ lệ thành công của quy trình chọn lọc bằng cách giảm số ứng viên không đạt/quá dư tiêu chuẩn.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m7-q17",
+          "number": 17,
+          "question": "The poor quality of selection will mean extra cost on _______ and supervision.",
+          "options": {
+            "A": "Training",
+            "B": "Recruitment",
+            "C": "Work quality",
+            "D": "None of the above"
+          },
+          "answer": "A",
+          "vi": "Chất lượng tuyển chọn kém sẽ gây tốn thêm chi phí cho đào tạo ('Training') và giám sát.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m7-q18",
+          "number": 18,
+          "question": "Selection is now ____ and is handled by the human resource department.",
+          "options": {
+            "A": "Unplanned",
+            "B": "Outsourced",
+            "C": "Centralised",
+            "D": "None of the above"
+          },
+          "answer": "C",
+          "vi": "Việc tuyển chọn hiện nay được tập trung hóa ('Centralised') và do phòng Nhân sự (HR) xử lý.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m7-q19",
+          "number": 19,
+          "question": "Which of the following is a programming language?",
+          "options": {
+            "A": "Python",
+            "B": "Photoshop",
+            "C": "Microsoft Word",
+            "D": "Adobe Illustrator"
+          },
+          "answer": "A",
+          "vi": "Ngôn ngữ nào sau đây là ngôn ngữ lập trình? — Python.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m7-q20",
+          "number": 20,
+          "question": "Which programming paradigm emphasizes on writing code that is easy to read and maintain?",
+          "options": {
+            "A": "Procedural programming",
+            "B": "Object-oriented programming",
+            "C": "Functional programming",
+            "D": "Structured programming"
+          },
+          "answer": "B",
+          "vi": "Mô hình lập trình nào chú trọng viết mã dễ đọc và dễ bảo trì? — Object-oriented programming (Lập trình hướng đối tượng - OOP).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m7-q21",
+          "number": 21,
+          "question": "What is the term used for a block of code that is executed repeatedly until a certain condition is met?",
+          "options": {
+            "A": "Function",
+            "B": "Loop",
+            "C": "Condition",
+            "D": "Variable"
+          },
+          "answer": "B",
+          "vi": "Khối lệnh thực thi lặp đi lặp lại cho đến khi đạt điều kiện nào đó gọi là 'Loop' (Vòng lặp).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m7-q22",
+          "number": 22,
+          "question": "Which programming language is used for developing Android apps?",
+          "options": {
+            "A": "Java",
+            "B": "C#",
+            "C": "Python",
+            "D": "Swift"
+          },
+          "answer": "A",
+          "vi": "Ngôn ngữ lập trình nào dùng để phát triển ứng dụng Android? — Java.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m7-q23",
+          "number": 23,
+          "question": "Which of the following is not a valid variable name in most programming languages?",
+          "options": {
+            "A": "myVariable",
+            "B": "123Variable",
+            "C": "_myVariable",
+            "D": "my_variable"
+          },
+          "answer": "B",
+          "vi": "Tên biến nào KHÔNG hợp lệ trong hầu hết ngôn ngữ lập trình? — '123Variable' (không được bắt đầu bằng chữ số).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m7-q24",
+          "number": 24,
+          "question": "Which of the following is a type of sorting algorithm?",
+          "options": {
+            "A": "Binary search",
+            "B": "Quick sort",
+            "C": "Depth-first search",
+            "D": "Breadth-first search"
+          },
+          "answer": "B",
+          "vi": "Thuật toán nào là thuật toán sắp xếp? — Quick sort (Sắp xếp nhanh).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m7-q25",
+          "number": 25,
+          "question": "Which of the following is not a web browser?",
+          "options": {
+            "A": "Chrome",
+            "B": "Safari",
+            "C": "Firefox",
+            "D": "Photoshop"
+          },
+          "answer": "D",
+          "vi": "Phần mềm nào KHÔNG phải trình duyệt web? — Photoshop.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m7-q26",
+          "number": 26,
+          "question": "Which programming language is used for developing iOS apps?",
+          "options": {
+            "A": "Java",
+            "B": "C#",
+            "C": "Python",
+            "D": "Swift"
+          },
+          "answer": "D",
+          "vi": "Ngôn ngữ lập trình nào dùng để phát triển ứng dụng iOS? — Swift.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m7-q27",
+          "number": 27,
+          "question": "Which data structure is used for implementing a Last-In-First- Out (LIFO) behavior?",
+          "options": {
+            "A": "Queue",
+            "B": "Stack",
+            "C": "Tree",
+            "D": "Linked list"
+          },
+          "answer": "B",
+          "vi": "Cấu trúc dữ liệu nào hoạt động theo nguyên tắc LIFO (Vào sau ra trước)? — Stack (Ngăn xếp).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m7-q28",
+          "number": 28,
+          "question": "Which of the following is a type of database?",
+          "options": {
+            "A": "Relational database",
+            "B": "Object-oriented database",
+            "C": "NoSQL database",
+            "D": "All of the above"
+          },
+          "answer": "D",
+          "vi": "Loại cơ sở dữ liệu nào sau đây? — Tất cả các đáp án trên.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m7-q29",
+          "number": 29,
+          "question": "Which of the following is a type of web development framework?",
+          "options": {
+            "A": "Django",
+            "B": "React",
+            "C": "Angular",
+            "D": "All of the above"
+          },
+          "answer": "D",
+          "vi": "Framework phát triển web nào sau đây? — Tất cả các đáp án trên.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m7-q30",
+          "number": 30,
+          "question": "Which of the following is used for creating and managing virtual environments in Python?",
+          "options": {
+            "A": "pip",
+            "B": "venv",
+            "C": "virtualenv",
+            "D": "conda"
+          },
+          "answer": "B",
+          "vi": "Công cụ nào dùng tạo và quản lý môi trường ảo (virtual environment) trong Python? — venv.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m7-q31",
+          "number": 31,
+          "question": "Which of the following is a commonly used programming language for data analysis?",
+          "options": {
+            "A": "Java",
+            "B": "Python",
+            "C": "Ruby",
+            "D": "C++"
+          },
+          "answer": "B",
+          "vi": "Ngôn ngữ lập trình phổ biến dùng trong phân tích dữ liệu là gì? — Python.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m7-q32",
+          "number": 32,
+          "question": "The pseudocode is…",
+          "options": {
+            "A": "algorithm",
+            "B": "flowchart",
+            "C": "object code",
+            "D": "coding"
+          },
+          "answer": "A",
+          "vi": "Mã giả (pseudocode) là cách biểu diễn thuật toán ('algorithm').",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m7-q33",
+          "number": 33,
+          "question": "finding and solving errors in the source code is…",
+          "options": {
+            "A": "desk checking",
+            "B": "debugging",
+            "C": "decoding",
+            "D": "testing"
+          },
+          "answer": "B",
+          "vi": "Việc tìm và sửa lỗi trong mã nguồn là 'debugging' (gỡ lỗi).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m7-q34",
+          "number": 34,
+          "question": "The step by step procedure for solving a problem…",
+          "options": {
+            "A": "programming",
+            "B": "algorithm",
+            "C": "planning",
+            "D": "flowchart"
+          },
+          "answer": "B",
+          "vi": "Quy trình từng bước để giải quyết một bài toán gọi là 'algorithm' (thuật toán).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m7-q35",
+          "number": 35,
+          "question": "C (programming language) is known as",
+          "options": {
+            "A": "Low level programming language",
+            "B": "High level programming language",
+            "C": "Machine language",
+            "D": "None of the above"
+          },
+          "answer": "B",
+          "vi": "Ngôn ngữ lập trình C được biết đến là ngôn ngữ lập trình bậc cao ('High level programming language').",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m7-q36",
+          "number": 36,
+          "question": "Errors in a computer program are referred to as",
+          "options": {
+            "A": "Bugs",
+            "B": "Mistakes",
+            "C": "Item overlooked",
+            "D": "Crash"
+          },
+          "answer": "A",
+          "vi": "Lỗi trong chương trình máy tính được gọi là 'Bugs'.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m7-q37",
+          "number": 37,
+          "question": "A series of instructions that tells a computer what to do and how to do. It is called a …………",
+          "options": {
+            "A": "program",
+            "B": "command",
+            "C": "user response",
+            "D": "processor"
+          },
+          "answer": "A",
+          "vi": "Một chuỗi các chỉ thị bảo máy tính phải làm gì và làm thế nào gọi là 'program' (chương trình).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m7-q38",
+          "number": 38,
+          "question": "The word processing feature that catches most random typographical errors and misspellings is known as _____.",
+          "options": {
+            "A": "Grammar checker",
+            "B": "Spell checker",
+            "C": "Word checker",
+            "D": "None of these"
+          },
+          "answer": "B",
+          "vi": "Tính năng xử lý văn bản phát hiện lỗi đánh máy và chính tả gọi là 'Spell checker'.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m7-q39",
+          "number": 39,
+          "question": "Which of the following method of class String is used to obtain length of String object in Java?",
+          "options": {
+            "A": "length()",
+            "B": "Sizeof()",
+            "C": "lengthof()",
+            "D": "limitof()"
+          },
+          "answer": "A",
+          "vi": "Phương thức nào của lớp String trong Java dùng để lấy độ dài chuỗi? — length().",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m7-q40",
+          "number": 40,
+          "question": "What is multithreaded programming?",
+          "options": {
+            "A": "It’s a process in which two different processes run simultaneously",
+            "B": "It’s a process in which two or more parts of the same process run simultaneously",
+            "C": "It’s a process in which many different process are able to access the same information",
+            "D": "It’s a process in which a single process can access information from many sources"
+          },
+          "answer": "A",
+          "vi": "Lập trình đa luồng (multithreaded programming) là gì? — Quá trình hai tiến trình/luồng khác nhau chạy đồng thời.",
+          "lockOptionOrder": false
+        }
+      ],
+      "color": "#14b8a6",
+      "short": "M7",
+      "topics": [
+        "Programming Basics",
+        "OOP & Data Structures",
+        "ICT Recruitment"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Computers Tomorrow",
+      "titleVi": "Máy tính tương lai",
+      "sourceFile": "Module 8 Computers tomorrow.pdf",
+      "intro": "",
+      "questions": [
+        {
+          "id": "m8-q1",
+          "number": 1,
+          "question": "What defines a computer network?",
+          "options": {
+            "A": "A device that shows output on a monitor",
+            "B": "A group of connected computers and devices that share resources and communicate",
+            "C": "Software for creating documents and presentations",
+            "D": "The outer casing that protects internal computer parts"
+          },
+          "answer": "B",
+          "vi": "Mạng máy tính (computer network) là gì? — Nhóm các máy tính và thiết bị kết nối với nhau để chia sẻ tài nguyên và giao tiếp.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m8-q2",
+          "number": 2,
+          "question": "How can the Internet be best described as a global network?",
+          "options": {
+            "A": "A network that connects only local area networks (LANs)",
+            "B": "A random collection of independent computers",
+            "C": "A global network connecting various types of networks (LANs, MANs, WANs) through standardized protocols",
+            "D": "A single isolated network"
+          },
+          "answer": "C",
+          "vi": "Mô tả đúng nhất về Internet như một mạng toàn cầu? — Mạng toàn cầu kết nối nhiều loại mạng (LAN, MAN, WAN) qua các giao thức chuẩn.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m8-q3",
+          "number": 3,
+          "question": "Which of these is an example of Bluetooth technology?",
+          "options": {
+            "A": "A wide area network (WAN)",
+            "B": "A virtual private network (VPN)",
+            "C": "A local area network (LAN)",
+            "D": "A personal area network (PAN)"
+          },
+          "answer": "D",
+          "vi": "Công nghệ Bluetooth là ví dụ của loại mạng nào? — PAN (Personal Area Network - Mạng cá nhân).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m8-q4",
+          "number": 4,
+          "question": "When multiple computers function together as one system to clients, what is this called?",
+          "options": {
+            "A": "Mail system",
+            "B": "Networking system",
+            "C": "Computer network",
+            "D": "Distributed system"
+          },
+          "answer": "D",
+          "vi": "Khi nhiều máy tính hoạt động cùng nhau như một hệ thống duy nhất với người dùng, gọi là gì? — Distributed system (Hệ thống phân tán).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m8-q5",
+          "number": 5,
+          "question": "In the context of a computer network, what are nodes?",
+          "options": {
+            "A": "The computer responsible for routing data",
+            "B": "The computer where data is terminated",
+            "C": "The computer that initiates data transmission",
+            "D": "All of the above"
+          },
+          "answer": "D",
+          "vi": "Trong mạng máy tính, 'nodes' (nút mạng) là gì? — Tất cả các đáp án trên (máy tính, bộ định tuyến, thiết bị đầu cuối kết nối mạng).",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m8-q6",
+          "number": 6,
+          "question": "Which device forwards data packets between networks by using routing information in the packet?",
+          "options": {
+            "A": "Firewall",
+            "B": "Bridge",
+            "C": "Hub",
+            "D": "Router"
+          },
+          "answer": "D",
+          "vi": "Thiết bị nào chuyển tiếp các gói dữ liệu giữa các mạng dựa trên thông tin định tuyến? — Router (Bộ định tuyến).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m8-q7",
+          "number": 7,
+          "question": "How do two devices become part of a network?",
+          "options": {
+            "A": "When the process IDs (PIDs) of processes on both devices match",
+            "B": "When a process on one device can exchange information with a process on another device",
+            "C": "When one process is active and another is inactive",
+            "D": "When processes are running on both devices simultaneously"
+          },
+          "answer": "B",
+          "vi": "Hai thiết bị trở thành một phần của mạng khi nào? — Khi một tiến trình trên thiết bị này có thể trao đổi thông tin với tiến trình trên thiết bị kia.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m8-q8",
+          "number": 8,
+          "question": "Which software prevents the external access to a system?",
+          "options": {
+            "A": "Firewall",
+            "B": "Gateway",
+            "C": "Router",
+            "D": "Virus checker"
+          },
+          "answer": "A",
+          "vi": "Phần mềm nào ngăn chặn truy cập trái phép từ bên ngoài vào hệ thống? — Firewall (Tường lửa).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m8-q9",
+          "number": 9,
+          "question": "Which of the following best describes uploading information?",
+          "options": {
+            "A": "Sorting data on a disk drive.",
+            "B": "Sorting data on a hard drive.",
+            "C": "Receiving information from a host computer.",
+            "D": "Sending information to a host computer."
+          },
+          "answer": "D",
+          "vi": "Mô tả đúng nhất về 'uploading information'? — Gửi thông tin lên máy chủ (host computer).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m8-q10",
+          "number": 10,
+          "question": "Which network extends the private network across the public network?",
+          "options": {
+            "A": "Local area network",
+            "B": "Virtual private network",
+            "C": "Storage area Network",
+            "D": "Enterprise private network"
+          },
+          "answer": "B",
+          "vi": "Mạng nào mở rộng mạng riêng (private network) qua mạng công cộng? — VPN (Virtual Private Network - Mạng riêng ảo).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m8-q11",
+          "number": 11,
+          "question": "What is cloud computing?",
+          "options": {
+            "A": "A type of weather forecasting technology",
+            "B": "A method of storing data on physical servers",
+            "C": "A technology that provides on-demand access to computing resources over the internet",
+            "D": "A type of gaming console"
+          },
+          "answer": "C",
+          "vi": "Điện toán đám mây (Cloud computing) là gì? — Công nghệ cung cấp quyền truy cập theo nhu cầu tới tài nguyên tính toán qua Internet.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m8-q12",
+          "number": 12,
+          "question": "Which of the following is NOT a key characteristic of cloud computing?",
+          "options": {
+            "A": "On-demand self- service",
+            "B": "Broad network access",
+            "C": "Local data storage only",
+            "D": "Resource pooling"
+          },
+          "answer": "C",
+          "vi": "Điều nào KHÔNG phải đặc điểm chính của điện toán đám mây? — Chỉ lưu trữ dữ liệu cục bộ ('Local data storage only').",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m8-q13",
+          "number": 13,
+          "question": "What is the primary advantage of using cloud services for businesses?",
+          "options": {
+            "A": "Higher upfront costs",
+            "B": "Reduced scalability",
+            "C": "Cost-effectiveness and scalability",
+            "D": "Limited accessibility"
+          },
+          "answer": "C",
+          "vi": "Ưu điểm chính của dịch vụ đám mây đối với doanh nghiệp là gì? — Hiệu quả chi phí và khả năng mở rộng ('Cost-effectiveness and scalability').",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m8-q14",
+          "number": 14,
+          "question": "What is the primary function of a cloud data center?",
+          "options": {
+            "A": "Running physical servers",
+            "B": "Storing only local data",
+            "C": "Managing network routers",
+            "D": "Hosting and managing cloud services"
+          },
+          "answer": "D",
+          "vi": "Chức năng chính của trung tâm dữ liệu đám mây (cloud data center) là gì? — Lưu trữ và quản lý các dịch vụ đám mây.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m8-q15",
+          "number": 15,
+          "question": "What is the purpose of cloud data storage?",
+          "options": {
+            "A": "To store data only on local devices",
+            "B": "To make data inaccessible over the internet",
+            "C": "To provide scalable and remote data storage accessible over the internet",
+            "D": "To store data exclusively on physical servers"
+          },
+          "answer": "C",
+          "vi": "Mục đích của lưu trữ đám mây (cloud data storage) là gì? — Cung cấp lưu trữ từ xa có khả năng mở rộng, truy cập qua Internet.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m8-q16",
+          "number": 16,
+          "question": "What is the full form of “AI”?",
+          "options": {
+            "A": "Artificially Intelligent",
+            "B": "Artificial Intelligence",
+            "C": "Artificially Intelligence",
+            "D": "Advanced Intelligence"
+          },
+          "answer": "B",
+          "vi": "AI viết tắt của cụm từ nào? — Artificial Intelligence (Trí tuệ nhân tạo).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m8-q17",
+          "number": 17,
+          "question": "What is Artificial Intelligence?",
+          "options": {
+            "A": "Artificial Intelligence is a field that aims to make humans more intelligent",
+            "B": "Artificial Intelligence is a field that aims to improve the security",
+            "C": "Artificial Intelligence is a field that aims to develop intelligent machines",
+            "D": "Artificial Intelligence is a field that aims to mine the data"
+          },
+          "answer": "C",
+          "vi": "Trí tuệ nhân tạo (AI) là gì? — Lĩnh vực nhằm phát triển các cỗ máy thông minh.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m8-q18",
+          "number": 18,
+          "question": "Which of the following is the branch of Artificial Intelligence?",
+          "options": {
+            "A": "Machine Learning",
+            "B": "Cyber forensics",
+            "C": "Full-Stack Developer",
+            "D": "Network Design"
+          },
+          "answer": "A",
+          "vi": "Nhánh nào sau đây thuộc Trí tuệ nhân tạo? — Machine Learning (Học máy).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m8-q19",
+          "number": 19,
+          "question": "Which of the following is an application of Artificial Intelligence?",
+          "options": {
+            "A": "It helps to exploit vulnerabilities to secure the firm",
+            "B": "Language understanding and problem-solving (Text analytics and NLP)",
+            "C": "Easy to create a website",
+            "D": "It helps to deploy applications on the cloud"
+          },
+          "answer": "B",
+          "vi": "Ứng dụng nào thuộc Trí tuệ nhân tạo? — Hiểu ngôn ngữ và giải quyết vấn đề (Phân tích văn bản & NLP).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m8-q20",
+          "number": 20,
+          "question": "Which of the following is an advantage of artificial intelligence?",
+          "options": {
+            "A": "Reduces the time taken to solve the problem",
+            "B": "Helps in providing security",
+            "C": "Have the ability to think hence makes the work easier",
+            "D": "All of the above"
+          },
+          "answer": "D",
+          "vi": "Ưu điểm của trí tuệ nhân tạo là gì? — Tất cả các đáp án trên.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m8-q21",
+          "number": 21,
+          "question": "Which of the following is the main function of the CPU?",
+          "options": {
+            "A": "Storing data",
+            "B": "Executing instructions",
+            "C": "Input and output",
+            "D": "Networking"
+          },
+          "answer": "B",
+          "vi": "Chức năng chính của CPU là gì? — Thực thi các chỉ thị/lệnh ('Executing instructions').",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m8-q22",
+          "number": 22,
+          "question": "Which of the following is the primary storage device of a computer?",
+          "options": {
+            "A": "Hard disk",
+            "B": "RAM",
+            "C": "ROM",
+            "D": "CD-ROM"
+          },
+          "answer": "B",
+          "vi": "Thiết bị/bộ nhớ lưu trữ chính (primary storage) của máy tính là gì? — RAM.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m8-q23",
+          "number": 23,
+          "question": "Which of the following is a database software?",
+          "options": {
+            "A": "Microsoft Access",
+            "B": "MySQL",
+            "C": "Oracle",
+            "D": "All of the above"
+          },
+          "answer": "D",
+          "vi": "Phần mềm cơ sở dữ liệu là gì? — Tất cả các đáp án trên.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m8-q24",
+          "number": 24,
+          "question": "What is the difference between a virus and a worm?",
+          "options": {
+            "A": "A virus needs a host program to run, while a worm can run independently.",
+            "B": "A virus can only spread through removable media, while a worm can spread over a network.",
+            "C": "A virus is a self-replicating program, while a worm is not.",
+            "D": "All of the above."
+          },
+          "answer": "A",
+          "vi": "Sự khác biệt giữa virus và worm (sâu máy tính)? — Virus cần chương trình vật chủ để chạy, còn worm có thể tự chạy độc lập.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m8-q25",
+          "number": 25,
+          "question": "What is the difference between a firewall and an antivirus software?",
+          "options": {
+            "A": "A firewall protects a computer from unauthorized access, while an antivirus software protects a computer from malware.",
+            "B": "A firewall is a hardware device, while an antivirus software is a software program.",
+            "C": "A firewall is used to filter network traffic, while an antivirus software is used to scan files for malware.",
+            "D": "All of the above."
+          },
+          "answer": "A",
+          "vi": "Sự khác biệt giữa tường lửa (firewall) và phần mềm diệt virus? — Firewall chặn truy cập trái phép, còn antivirus bảo vệ khỏi phần mềm độc hại (malware).",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m8-q26",
+          "number": 26,
+          "question": "What is the difference between a web browser and an email client?",
+          "options": {
+            "A": "A web browser is used to access websites, while an email client is used to send and receive emails.",
+            "B": "A web browser is a software program, while an email client is a hardware device.",
+            "C": "A web browser is used to view web pages, while an email client is used to compose and read emails.",
+            "D": "All of the above."
+          },
+          "answer": "A",
+          "vi": "Sự khác biệt giữa trình duyệt web và ứng dụng email (email client)? — Trình duyệt web để truy cập website, email client để gửi và nhận email.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m8-q27",
+          "number": 27,
+          "question": "What is the difference between a file and a folder?",
+          "options": {
+            "A": "A file is a unit of data, while a folder is a container for files",
+            "B": "A file is a physical object, while a folder is a logical object.",
+            "C": "A file can only be opened by one program, while a folder can be opened by multiple programs.",
+            "D": "All of the above."
+          },
+          "answer": "A",
+          "vi": "Sự khác biệt giữa tệp (file) và thư mục (folder)? — File là đơn vị dữ liệu, còn folder là vật chứa các file.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m8-q28",
+          "number": 28,
+          "question": "Which of the following is a database management system?",
+          "options": {
+            "A": "MySQL",
+            "B": "Oracle",
+            "C": "Microsoft SQL Server",
+            "D": "All of the above"
+          },
+          "answer": "D",
+          "vi": "Hệ quản trị cơ sở dữ liệu (DBMS) nào sau đây? — Tất cả các đáp án trên.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m8-q29",
+          "number": 29,
+          "question": "Which of the following is a cloud computing service?",
+          "options": {
+            "A": "Amazon Web Services",
+            "B": "Microsoft Azure",
+            "C": "Google Cloud Platform",
+            "D": "All of the above"
+          },
+          "answer": "D",
+          "vi": "Dịch vụ điện toán đám mây nào sau đây? — Tất cả các đáp án trên.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m8-q30",
+          "number": 30,
+          "question": "Which of the following is a video streaming service?",
+          "options": {
+            "A": "Netflix",
+            "B": "Hulu",
+            "C": "Amazon Prime Video",
+            "D": "All of the above"
+          },
+          "answer": "D",
+          "vi": "Dịch vụ phát video trực tuyến (video streaming) nào sau đây? — Tất cả các đáp án trên.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m8-q31",
+          "number": 31,
+          "question": "Which of the following is a music streaming service?",
+          "options": {
+            "A": "Spotify",
+            "B": "Apple Music",
+            "C": "Amazon Music",
+            "D": "All of the above"
+          },
+          "answer": "D",
+          "vi": "Dịch vụ phát nhạc trực tuyến (music streaming) nào sau đây? — Tất cả các đáp án trên.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m8-q32",
+          "number": 32,
+          "question": "What is the difference between a web server and an application server?",
+          "options": {
+            "A": "A web server is a server that delivers web pages, while an application server is a server that runs applications.",
+            "B": "A web server is a hardware device, while an application server is a software program.",
+            "C": "A web server is a physical object, while an application server is a logical object.",
+            "D": "All of the above."
+          },
+          "answer": "A",
+          "vi": "Sự khác biệt giữa web server và application server? — Web server phân phối trang web, còn application server chạy các ứng dụng.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m8-q33",
+          "number": 33,
+          "question": "What is the difference between a router and a switch?",
+          "options": {
+            "A": "A router is a device that connects networks, while a switch is a device that connects devices on the same network.",
+            "B": "A router is a hardware device, while a switch is a software program.",
+            "C": "A router is a physical object, while a switch is a logical object.",
+            "D": "All of the above."
+          },
+          "answer": "A",
+          "vi": "Sự khác biệt giữa router và switch? — Router kết nối các mạng khác nhau, còn switch kết nối các thiết bị trong cùng một mạng.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m8-q34",
+          "number": 34,
+          "question": "What is the difference between a modem and a router?",
+          "options": {
+            "A": "A modem is a device that converts analog signals to digital signals and vice versa, while a router is a device that connects networks.",
+            "B": "A modem is a hardware device, while a router is a software program.",
+            "C": "A modem is a physical object, while a router is a logical object.",
+            "D": "All of the above."
+          },
+          "answer": "A",
+          "vi": "Sự khác biệt giữa modem và router? — Modem chuyển đổi tín hiệu tương tự ↔ số, còn router kết nối các mạng.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m8-q35",
+          "number": 35,
+          "question": "What is the difference between a Wi-Fi and a Bluetooth?",
+          "options": {
+            "A": "Wi-Fi is a wireless network that uses radio waves to transmit data, while Bluetooth is a wireless network that uses radio waves to transmit data over a short distance.",
+            "B": "Wi-Fi is a faster network than Bluetooth.",
+            "C": "Wi-Fi is a more secure network than Bluetooth.",
+            "D": "All of the above."
+          },
+          "answer": "A",
+          "vi": "Sự khác biệt giữa Wi-Fi và Bluetooth? — Cả hai đều dùng sóng vô tuyến, nhưng Bluetooth truyền dữ liệu ở khoảng cách ngắn.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m8-q36",
+          "number": 36,
+          "question": "What is the difference between a website and a web page?",
+          "options": {
+            "A": "A website is a collection of web pages, while a web page is a single document that is displayed on the web.",
+            "B": "A website is a software program, while a web page is a hardware device.",
+            "C": "A website is a physical object, while a web page is a logical object.",
+            "D": "All of the above."
+          },
+          "answer": "A",
+          "vi": "Sự khác biệt giữa website và web page? — Website là tập hợp nhiều trang web, còn web page là một tài liệu đơn lẻ hiển thị trên web.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m8-q37",
+          "number": 37,
+          "question": "What is the difference between a cloud computing service and a machine learning as a service?",
+          "options": {
+            "A": "A cloud computing service is a service that provides access to computing resources over the internet, while a machine learning as a service is a service that provides access to machine learning solutions over the internet.",
+            "B": "A cloud computing service is a software program, while a machine learning as a service is a hardware device.",
+            "C": "A cloud computing service is a physical object, while a machine learning as a service is a logical object.",
+            "D": "All of the above."
+          },
+          "answer": "A",
+          "vi": "Sự khác biệt giữa dịch vụ điện toán đám mây và MLaaS (Machine Learning as a Service)? — Cloud cung cấp tài nguyên tính toán chung; MLaaS cung cấp giải pháp học máy qua Internet.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m8-q38",
+          "number": 38,
+          "question": "What is the difference between a cloud computing service and a blockchain as a service?",
+          "options": {
+            "A": "A cloud computing service is a software program, while a blockchain as a service is a hardware device.",
+            "B": "A cloud computing service is a service that provides access to computing resources over the internet, while a blockchain as a service is a service that provides access to blockchain solutions over the internet.",
+            "C": "A cloud computing service is a physical object, while a blockchain as a service is a logical object.",
+            "D": "All of the above."
+          },
+          "answer": "B",
+          "vi": "Sự khác biệt giữa dịch vụ điện toán đám mây và BaaS (Blockchain as a Service)? — Cloud cung cấp tài nguyên tính toán; BaaS cung cấp giải pháp blockchain qua Internet.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m8-q39",
+          "number": 39,
+          "question": "What is the difference between a cloud computing service and a big data as a service?",
+          "options": {
+            "A": "A cloud computing service is a physical object, while a big data as a service is a logical object.",
+            "B": "A cloud computing service is a software program, while a big data as a service is a hardware device.",
+            "C": "A cloud computing service is a service that provides access to computing resources over the internet, while a big data as a service is a service that provides access to big data solutions over the internet.",
+            "D": "All of the above."
+          },
+          "answer": "C",
+          "vi": "Sự khác biệt giữa dịch vụ điện toán đám mây và BDaaS (Big Data as a Service)? — Cloud cung cấp tài nguyên tính toán; BDaaS cung cấp giải pháp dữ liệu lớn qua Internet.",
+          "lockOptionOrder": true
+        },
+        {
+          "id": "m8-q40",
+          "number": 40,
+          "question": "What is SQL?",
+          "options": {
+            "A": "SQL is a query language that is used to interact with relational databases.",
+            "B": "SQL is a query language that is used to create relational databases.",
+            "C": "SQL is a query language that is used to delete relational databases.",
+            "D": "All of the above."
+          },
+          "answer": "A",
+          "vi": "SQL là gì? — Ngôn ngữ truy vấn dùng để tương tác với cơ sở dữ liệu quan hệ.",
+          "lockOptionOrder": true
+        }
+      ],
+      "color": "#f43f5e",
+      "short": "M8",
+      "topics": [
+        "Networks & Routers",
+        "Cloud Computing",
+        "AI & Databases"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1-1",
+      "moduleId": 1,
+      "term": "Hardware",
+      "pos": "n.",
+      "vi": "Phần cứng",
+      "definition": "The physical, electronic, or mechanical parts that make up a computer system.",
+      "example": "Hardware includes the CPU, monitor, keyboard, and motherboard."
+    },
+    {
+      "id": "v1-2",
+      "moduleId": 1,
+      "term": "Software",
+      "pos": "n.",
+      "vi": "Phần mềm",
+      "definition": "Programmed instructions that tell the computer how to perform tasks.",
+      "example": "Operating systems and word processors are examples of software."
+    },
+    {
+      "id": "v1-3",
+      "moduleId": 1,
+      "term": "Peripheral",
+      "pos": "n.",
+      "vi": "Thiết bị ngoại vi",
+      "definition": "Physical units attached to a PC, such as printers, monitors, or external drives.",
+      "example": "A mouse and a scanner are common peripherals connected to the PC."
+    },
+    {
+      "id": "v1-4",
+      "moduleId": 1,
+      "term": "Central Processing Unit (CPU)",
+      "pos": "n.",
+      "vi": "Bộ xử lý trung tâm",
+      "definition": "The 'brain' of the computer that executes program instructions and coordinates other units.",
+      "example": "A faster CPU allows the computer to execute instructions more quickly."
+    },
+    {
+      "id": "v1-5",
+      "moduleId": 1,
+      "term": "RAM (Random Access Memory)",
+      "pos": "n.",
+      "vi": "Bộ nhớ truy cập ngẫu nhiên",
+      "definition": "Read-and-write memory that provides temporary storage for active instructions and data.",
+      "example": "Adding more RAM improves multitasking performance."
+    },
+    {
+      "id": "v1-6",
+      "moduleId": 1,
+      "term": "Visual Display Unit (VDU)",
+      "pos": "n.",
+      "vi": "Màn hình hiển thị",
+      "definition": "Another term for a computer monitor or screen.",
+      "example": "The Visual Display Unit shows the graphical output from the computer."
+    },
+    {
+      "id": "v1-7",
+      "moduleId": 1,
+      "term": "Word processor",
+      "pos": "n.",
+      "vi": "Trình xử lý văn bản",
+      "definition": "A software program used for creating, editing, and manipulating text.",
+      "example": "Students use a word processor to write essays and reports."
+    },
+    {
+      "id": "v1-8",
+      "moduleId": 1,
+      "term": "Byte",
+      "pos": "n.",
+      "vi": "Byte (8 bit)",
+      "definition": "A basic unit of digital data storage consisting of eight bits.",
+      "example": "One byte can represent a single ASCII character."
+    },
+    {
+      "id": "v1-9",
+      "moduleId": 1,
+      "term": "Digital generation",
+      "pos": "n. phr.",
+      "vi": "Thế hệ số",
+      "definition": "Young people who have grown up using personal computers, the internet, and mobile phones.",
+      "example": "The digital generation learns new apps effortlessly."
+    },
+    {
+      "id": "v1-10",
+      "moduleId": 1,
+      "term": "Built-in",
+      "pos": "adj.",
+      "vi": "Tích hợp sẵn",
+      "definition": "Included as an integrated part of a device rather than attached separately.",
+      "example": "Most smartphones come with a built-in camera and microphone."
+    },
+    {
+      "id": "v1-11",
+      "moduleId": 1,
+      "term": "Regulate",
+      "pos": "v.",
+      "vi": "Điều tiết / Kiểm soát",
+      "definition": "To control or supervise something by means of rules or systems.",
+      "example": "Airports use computers to regulate air traffic safely."
+    },
+    {
+      "id": "v1-12",
+      "moduleId": 1,
+      "term": "Access databases",
+      "pos": "v. phr.",
+      "vi": "Truy cập cơ sở dữ liệu",
+      "definition": "To connect to and retrieve information from structured collections of data.",
+      "example": "With Wi-Fi, researchers can access library databases from anywhere."
+    },
+    {
+      "id": "v1-13",
+      "moduleId": 1,
+      "term": "USB (Universal Serial Bus)",
+      "pos": "n.",
+      "vi": "Cổng/Chuẩn kết nối nối tiếp đa năng",
+      "definition": "A standard port and interface used to connect peripherals like flash drives to a computer.",
+      "example": "Plug the flash drive into the USB port on your laptop."
+    },
+    {
+      "id": "v1-14",
+      "moduleId": 1,
+      "term": "HDMI",
+      "pos": "n.",
+      "vi": "Giao diện đa phương tiện độ nét cao",
+      "definition": "High-Definition Multimedia Interface for transmitting audio and video signals.",
+      "example": "Use an HDMI cable to connect the camcorder or laptop to a projector."
+    },
+    {
+      "id": "v1-15",
+      "moduleId": 1,
+      "term": "EULA (End-User License Agreement)",
+      "pos": "n.",
+      "vi": "Thỏa thuận cấp phép người dùng cuối",
+      "definition": "A legal contract the user must accept before installing or using proprietary software.",
+      "example": "Read the EULA carefully before clicking 'I Agree'."
+    },
+    {
+      "id": "v2-1",
+      "moduleId": 2,
+      "term": "Input device",
+      "pos": "n.",
+      "vi": "Thiết bị đầu vào",
+      "definition": "A peripheral used primarily to enter data and commands into a computer.",
+      "example": "Keyboards, mice, and microphones are standard input devices."
+    },
+    {
+      "id": "v2-2",
+      "moduleId": 2,
+      "term": "Output device",
+      "pos": "n.",
+      "vi": "Thiết bị đầu ra",
+      "definition": "Hardware that conveys processed information from a computer to the user.",
+      "example": "A monitor, printer, speaker, and projector are output devices."
+    },
+    {
+      "id": "v2-3",
+      "moduleId": 2,
+      "term": "Mouse pointer",
+      "pos": "n.",
+      "vi": "Con trỏ chuột",
+      "definition": "A special icon (usually an arrow) indicating the current position of the mouse on screen.",
+      "example": "Move the mouse pointer over the button and click."
+    },
+    {
+      "id": "v2-4",
+      "moduleId": 2,
+      "term": "Light pen",
+      "pos": "n.",
+      "vi": "Bút quang",
+      "definition": "A pen-shaped device that senses light and is used to point at spots on a screen.",
+      "example": "Designers used a light pen to draw directly on early CRT displays."
+    },
+    {
+      "id": "v2-5",
+      "moduleId": 2,
+      "term": "Speech recognition",
+      "pos": "n.",
+      "vi": "Nhận dạng giọng nói",
+      "definition": "The ability of a computer to convert spoken words into usable text or commands.",
+      "example": "Voice assistants rely on accurate speech recognition."
+    },
+    {
+      "id": "v2-6",
+      "moduleId": 2,
+      "term": "Barcode reader",
+      "pos": "n.",
+      "vi": "Máy đọc mã vạch",
+      "definition": "A hardware peripheral designed to scan product barcodes into an inventory system.",
+      "example": "Cashiers use a barcode reader to scan items quickly."
+    },
+    {
+      "id": "v2-7",
+      "moduleId": 2,
+      "term": "Bus (Channel)",
+      "pos": "n.",
+      "vi": "Đường truyền dữ liệu (Bus)",
+      "definition": "Communication channels along which data travels inside a computer.",
+      "example": "Data moves from memory to the ALU along internal buses."
+    },
+    {
+      "id": "v2-8",
+      "moduleId": 2,
+      "term": "Run out of",
+      "pos": "v. phr.",
+      "vi": "Hết / Cạn kiệt",
+      "definition": "To use up all of a supply so that none remains.",
+      "example": "The office printer has run out of black ink."
+    },
+    {
+      "id": "v2-9",
+      "moduleId": 2,
+      "term": "Plug in / Unplug",
+      "pos": "v. phr.",
+      "vi": "Cắm điện / Rút phích cắm",
+      "definition": "To connect a device to an electrical socket, or disconnect it.",
+      "example": "Switch off the computer and unplug it from the wall socket."
+    },
+    {
+      "id": "v2-10",
+      "moduleId": 2,
+      "term": "Transistor",
+      "pos": "n.",
+      "vi": "Bóng bán dẫn",
+      "definition": "A tiny semiconductor switch; millions or billions of them make up modern chips.",
+      "example": "Modern processors contain billions of microscopic transistors."
+    },
+    {
+      "id": "v2-11",
+      "moduleId": 2,
+      "term": "Supercomputer",
+      "pos": "n.",
+      "vi": "Siêu máy tính",
+      "definition": "The fastest and most powerful type of computer, used for massive scientific calculations.",
+      "example": "Weather forecasting agencies rely on a supercomputer."
+    },
+    {
+      "id": "v2-12",
+      "moduleId": 2,
+      "term": "Resolution",
+      "pos": "n.",
+      "vi": "Độ phân giải",
+      "definition": "The number of pixels contained in a display, horizontally and vertically.",
+      "example": "A 4K display has a much higher resolution than Full HD."
+    },
+    {
+      "id": "v2-13",
+      "moduleId": 2,
+      "term": "Pixel",
+      "pos": "n.",
+      "vi": "Điểm ảnh",
+      "definition": "The smallest unit (colored dot) on a display screen or bitmapped image.",
+      "example": "Each pixel displays a specific combination of red, green, and blue."
+    },
+    {
+      "id": "v2-14",
+      "moduleId": 2,
+      "term": "LCD (Liquid Crystal Display)",
+      "pos": "n.",
+      "vi": "Màn hình tinh thể lỏng",
+      "definition": "Flat-panel display technology using liquid crystals modulated by light.",
+      "example": "Most modern monitors and TVs used LCD panels."
+    },
+    {
+      "id": "v2-15",
+      "moduleId": 2,
+      "term": "Drag",
+      "pos": "v.",
+      "vi": "Kéo (chuột)",
+      "definition": "To move an object on screen by holding down the mouse button and moving the mouse.",
+      "example": "Drag the corner of the rectangle to resize it."
+    },
+    {
+      "id": "v3-1",
+      "moduleId": 3,
+      "term": "Cache",
+      "pos": "n.",
+      "vi": "Bộ nhớ đệm (Cache)",
+      "definition": "The fastest and most expensive small memory managed by hardware for frequent data.",
+      "example": "L1 and L2 cache help the CPU access instructions instantly."
+    },
+    {
+      "id": "v3-2",
+      "moduleId": 3,
+      "term": "Main memory",
+      "pos": "n.",
+      "vi": "Bộ nhớ chính",
+      "definition": "Volatile memory (RAM) storing gigabytes of active data that is lost on power failure.",
+      "example": "Save your document often because main memory loses data if power fails."
+    },
+    {
+      "id": "v3-3",
+      "moduleId": 3,
+      "term": "Flash memory",
+      "pos": "n.",
+      "vi": "Bộ nhớ Flash",
+      "definition": "Non-volatile solid-state memory that retains data even without electrical power.",
+      "example": "USB drives and SSDs use flash memory chips."
+    },
+    {
+      "id": "v3-4",
+      "moduleId": 3,
+      "term": "Magnetic disk",
+      "pos": "n.",
+      "vi": "Đĩa từ",
+      "definition": "Storage medium using magnetization (such as HDDs) for long-term online data storage.",
+      "example": "Magnetic disks provide large capacity at low cost."
+    },
+    {
+      "id": "v3-5",
+      "moduleId": 3,
+      "term": "Optical storage",
+      "pos": "n.",
+      "vi": "Lưu trữ quang học",
+      "definition": "Technology that uses laser light to read and write data on discs like CDs and DVDs.",
+      "example": "DVD is a popular form of optical storage."
+    },
+    {
+      "id": "v3-6",
+      "moduleId": 3,
+      "term": "Sequential-access",
+      "pos": "adj.",
+      "vi": "Truy cập tuần tự",
+      "definition": "Reading or writing data in a fixed linear order, typical of magnetic tape storage.",
+      "example": "Tape drives use sequential-access rather than random access."
+    },
+    {
+      "id": "v3-7",
+      "moduleId": 3,
+      "term": "WORM (Write-Once, Read-Many)",
+      "pos": "n.",
+      "vi": "Ghi một lần, đọc nhiều lần",
+      "definition": "Discs whose data can be recorded once and never erased afterward.",
+      "example": "Archival records are often stored on WORM optical discs."
+    },
+    {
+      "id": "v3-8",
+      "moduleId": 3,
+      "term": "Storage Area Network (SAN)",
+      "pos": "n.",
+      "vi": "Mạng lưu trữ",
+      "definition": "Architecture connecting large arrays of disks to servers over a high-speed network.",
+      "example": "Enterprise data centers run on a Storage Area Network."
+    },
+    {
+      "id": "v3-9",
+      "moduleId": 3,
+      "term": "Access time",
+      "pos": "n.",
+      "vi": "Thời gian truy cập",
+      "definition": "The time from when a read/write request is issued until actual data transfer begins.",
+      "example": "SSDs have dramatically lower access time than mechanical HDDs."
+    },
+    {
+      "id": "v3-10",
+      "moduleId": 3,
+      "term": "Seek time",
+      "pos": "n.",
+      "vi": "Thời gian tìm kiếm (đầu đọc)",
+      "definition": "The time needed to reposition a hard drive's read/write arm over the target track.",
+      "example": "Shorter seek time means faster random disk reads."
+    },
+    {
+      "id": "v3-11",
+      "moduleId": 3,
+      "term": "Mean Time To Failure (MTTF)",
+      "pos": "n.",
+      "vi": "Thời gian trung bình đến khi hỏng",
+      "definition": "A standard measure of hardware or disk reliability.",
+      "example": "Enterprise drives are rated with a high MTTF."
+    },
+    {
+      "id": "v3-12",
+      "moduleId": 3,
+      "term": "Back up",
+      "pos": "v.",
+      "vi": "Sao lưu dữ liệu",
+      "definition": "To make a spare copy of data or software in case the original disk is damaged.",
+      "example": "Always back up important files before formatting a drive."
+    },
+    {
+      "id": "v3-13",
+      "moduleId": 3,
+      "term": "Capacity",
+      "pos": "n.",
+      "vi": "Dung lượng",
+      "definition": "The total amount of data a storage device can hold.",
+      "example": "This external SSD has a storage capacity of 1 TB."
+    },
+    {
+      "id": "v3-14",
+      "moduleId": 3,
+      "term": "Format (a disk)",
+      "pos": "v.",
+      "vi": "Định dạng (đĩa)",
+      "definition": "To prepare a new or existing disk with a file system before storing data.",
+      "example": "New disks need to be formatted before first use."
+    },
+    {
+      "id": "v3-15",
+      "moduleId": 3,
+      "term": "Solid-State Drive (SSD)",
+      "pos": "n.",
+      "vi": "Ổ cứng thể rắn",
+      "definition": "Modern storage using flash chips instead of spinning platters for faster data access.",
+      "example": "Upgrading from an HDD to an SSD makes booting much faster."
+    },
+    {
+      "id": "v4-1",
+      "moduleId": 4,
+      "term": "Formatting",
+      "pos": "n.",
+      "vi": "Định dạng (văn bản)",
+      "definition": "Changing the visual appearance of text such as font, size, color, and alignment.",
+      "example": "Use consistent formatting for all section headings."
+    },
+    {
+      "id": "v4-2",
+      "moduleId": 4,
+      "term": "Spell check",
+      "pos": "n.",
+      "vi": "Kiểm tra chính tả",
+      "definition": "A feature in word processors that finds and corrects spelling mistakes.",
+      "example": "Run spell check before submitting your assignment."
+    },
+    {
+      "id": "v4-3",
+      "moduleId": 4,
+      "term": "Table of contents",
+      "pos": "n.",
+      "vi": "Mục lục",
+      "definition": "An organized list of document sections and headings with page numbers.",
+      "example": "Word processors can generate an automatic table of contents."
+    },
+    {
+      "id": "v4-4",
+      "moduleId": 4,
+      "term": "Spreadsheet",
+      "pos": "n.",
+      "vi": "Bảng tính",
+      "definition": "Software for organizing numerical data in rows and columns and performing calculations.",
+      "example": "Accountants use spreadsheet software to build annual budgets."
+    },
+    {
+      "id": "v4-5",
+      "moduleId": 4,
+      "term": "Cell",
+      "pos": "n.",
+      "vi": "Ô (trong bảng tính)",
+      "definition": "The intersection of a row and a column where data or formulas are entered.",
+      "example": "Enter the unit price into cell B2."
+    },
+    {
+      "id": "v4-6",
+      "moduleId": 4,
+      "term": "Formula",
+      "pos": "n.",
+      "vi": "Công thức",
+      "definition": "An expression in a spreadsheet used to calculate values based on cell references.",
+      "example": "Start every Excel formula with an equals sign (=)."
+    },
+    {
+      "id": "v4-7",
+      "moduleId": 4,
+      "term": "Slide sorter",
+      "pos": "n.",
+      "vi": "Trình sắp xếp slide",
+      "definition": "A presentation view that displays slide thumbnails so you can reorder them easily.",
+      "example": "Switch to Slide Sorter view to reorganize your deck."
+    },
+    {
+      "id": "v4-8",
+      "moduleId": 4,
+      "term": "Speaker notes",
+      "pos": "n.",
+      "vi": "Ghi chú diễn giả",
+      "definition": "Additional cues or talking points visible to the presenter during a slide show.",
+      "example": "Put detailed statistics in speaker notes instead of crowding the slide."
+    },
+    {
+      "id": "v4-9",
+      "moduleId": 4,
+      "term": "Template",
+      "pos": "n.",
+      "vi": "Mẫu thiết kế sẵn",
+      "definition": "A predefined document layout that helps maintain consistent formatting.",
+      "example": "Choose a professional resume template to get started quickly."
+    },
+    {
+      "id": "v4-10",
+      "moduleId": 4,
+      "term": "Bibliography",
+      "pos": "n.",
+      "vi": "Danh mục tài liệu tham khảo",
+      "definition": "A list of books, articles, or websites cited in a document.",
+      "example": "Academic papers require a properly formatted bibliography."
+    },
+    {
+      "id": "v4-11",
+      "moduleId": 4,
+      "term": "Header and footer",
+      "pos": "n.",
+      "vi": "Đầu trang và chân trang",
+      "definition": "Top and bottom page regions used for titles, dates, and automatic page numbers.",
+      "example": "Insert page numbers into the document footer."
+    },
+    {
+      "id": "v4-12",
+      "moduleId": 4,
+      "term": "Database",
+      "pos": "n.",
+      "vi": "Cơ sở dữ liệu",
+      "definition": "Software that stores and manages large amounts of structured data for easy retrieval.",
+      "example": "Universities keep student records in a central database."
+    },
+    {
+      "id": "v4-13",
+      "moduleId": 4,
+      "term": "Field",
+      "pos": "n.",
+      "vi": "Trường dữ liệu",
+      "definition": "A single piece or category of information inside a database record.",
+      "example": "Each student record has fields for name, ID, and email."
+    },
+    {
+      "id": "v4-14",
+      "moduleId": 4,
+      "term": "Clipboard",
+      "pos": "n.",
+      "vi": "Bảng nhớ tạm",
+      "definition": "A temporary memory area storing data that was copied or cut.",
+      "example": "The copied paragraph stays on the clipboard until you paste it."
+    },
+    {
+      "id": "v4-15",
+      "moduleId": 4,
+      "term": "Font",
+      "pos": "n.",
+      "vi": "Phông chữ",
+      "definition": "A text design defined by three elements: typeface, type style, and type size.",
+      "example": "Select a clean sans-serif font for screen readability."
+    },
+    {
+      "id": "v5-1",
+      "moduleId": 5,
+      "term": "URL (Uniform Resource Locator)",
+      "pos": "n.",
+      "vi": "Địa chỉ trang web",
+      "definition": "The unique address or location of a resource/website on the Internet.",
+      "example": "Type the website URL into the browser's address bar."
+    },
+    {
+      "id": "v5-2",
+      "moduleId": 5,
+      "term": "FTP (File Transfer Protocol)",
+      "pos": "n.",
+      "vi": "Giao thức truyền tệp",
+      "definition": "A standard network protocol used to transfer files between client and server.",
+      "example": "Web developers used FTP to upload site files to the server."
+    },
+    {
+      "id": "v5-3",
+      "moduleId": 5,
+      "term": "Uploading",
+      "pos": "n.",
+      "vi": "Tải lên (máy chủ)",
+      "definition": "Sending files from a local computer to a remote server.",
+      "example": "Uploading the project archive took less than a minute."
+    },
+    {
+      "id": "v5-4",
+      "moduleId": 5,
+      "term": "ISP (Internet Service Provider)",
+      "pos": "n.",
+      "vi": "Nhà cung cấp dịch vụ Internet",
+      "definition": "A company that provides individuals and organizations access to the Internet.",
+      "example": "Your ISP assigns an IP address to your home router."
+    },
+    {
+      "id": "v5-5",
+      "moduleId": 5,
+      "term": "OTP (One-Time Password)",
+      "pos": "n.",
+      "vi": "Mật khẩu dùng một lần",
+      "definition": "A temporary code valid for only one login session or transaction.",
+      "example": "Enter the 6-digit OTP sent to your phone to confirm login."
+    },
+    {
+      "id": "v5-6",
+      "moduleId": 5,
+      "term": "IP (Internet Protocol)",
+      "pos": "n.",
+      "vi": "Giao thức Internet",
+      "definition": "The protocol and addressing scheme used to identify devices and route packets online.",
+      "example": "Every connected device needs an IP address to communicate."
+    },
+    {
+      "id": "v5-7",
+      "moduleId": 5,
+      "term": "TCP/IP",
+      "pos": "n.",
+      "vi": "Bộ giao thức TCP/IP",
+      "definition": "Transmission Control Protocol / Internet Protocol, the standard protocol suite of the Internet.",
+      "example": "TCP/IP breaks data into packets and guarantees reliable delivery."
+    },
+    {
+      "id": "v5-8",
+      "moduleId": 5,
+      "term": "Web browser",
+      "pos": "n.",
+      "vi": "Trình duyệt web",
+      "definition": "Software used to access the Internet, read HTML pages, and render them visually.",
+      "example": "Chrome, Firefox, and Safari are popular web browsers."
+    },
+    {
+      "id": "v5-9",
+      "moduleId": 5,
+      "term": "Cyber security",
+      "pos": "n.",
+      "vi": "An ninh mạng",
+      "definition": "Practices and technologies protecting internet-connected systems, networks, and data.",
+      "example": "Strong passwords and encryption are fundamentals of cyber security."
+    },
+    {
+      "id": "v5-10",
+      "moduleId": 5,
+      "term": "Cyber attack",
+      "pos": "n.",
+      "vi": "Cuộc tấn công mạng",
+      "definition": "An attempt to steal, spy on, damage, or destroy computer systems or networks.",
+      "example": "Phishing emails are one of the most common forms of cyber attack."
+    },
+    {
+      "id": "v5-11",
+      "moduleId": 5,
+      "term": "Server-side scripting",
+      "pos": "n.",
+      "vi": "Lập trình kịch bản phía máy chủ",
+      "definition": "Code (such as PHP) executed on the web server before sending HTML to the browser.",
+      "example": "PHP is widely used for server-side scripting in web apps."
+    },
+    {
+      "id": "v5-12",
+      "moduleId": 5,
+      "term": "Hotspot",
+      "pos": "n.",
+      "vi": "Điểm phát sóng Wi-Fi",
+      "definition": "A physical location covered by one or more wireless access points.",
+      "example": "Many cafes offer a free Wi-Fi hotspot for customers."
+    },
+    {
+      "id": "v5-13",
+      "moduleId": 5,
+      "term": "Hacker",
+      "pos": "n.",
+      "vi": "Tin tặc",
+      "definition": "Someone who obtains illegal or unauthorized access to computer systems or data.",
+      "example": "Security patches help prevent hackers from exploiting vulnerabilities."
+    },
+    {
+      "id": "v5-14",
+      "moduleId": 5,
+      "term": "Hack into",
+      "pos": "v. phr.",
+      "vi": "Xâm nhập trái phép vào",
+      "definition": "To break into a computer system or network without permission.",
+      "example": "Attackers tried to hack into the company database."
+    },
+    {
+      "id": "v5-15",
+      "moduleId": 5,
+      "term": "Compatible",
+      "pos": "adj.",
+      "vi": "Tương thích",
+      "definition": "Able to work together smoothly without conflicts or modification.",
+      "example": "Check whether the app is compatible with your operating system."
+    },
+    {
+      "id": "v6-1",
+      "moduleId": 6,
+      "term": "Software documentation",
+      "pos": "n.",
+      "vi": "Tài liệu phần mềm",
+      "definition": "Written text or manuals describing how software is designed, built, or used.",
+      "example": "Clear software documentation helps new developers onboard quickly."
+    },
+    {
+      "id": "v6-2",
+      "moduleId": 6,
+      "term": "Execute",
+      "pos": "v.",
+      "vi": "Thực thi / Khởi chạy",
+      "definition": "To start or run a program or instruction on a computer.",
+      "example": "Double-click the icon to execute the installer."
+    },
+    {
+      "id": "v6-3",
+      "moduleId": 6,
+      "term": "System software",
+      "pos": "n.",
+      "vi": "Phần mềm hệ thống",
+      "definition": "Programs (like the OS and utilities) that manage hardware and support application software.",
+      "example": "Windows and Linux are core examples of system software."
+    },
+    {
+      "id": "v6-4",
+      "moduleId": 6,
+      "term": "Utility software",
+      "pos": "n.",
+      "vi": "Phần mềm tiện ích",
+      "definition": "Programs built to perform maintenance and resource management tasks on a computer.",
+      "example": "Disk cleanup and antivirus tools are utility software."
+    },
+    {
+      "id": "v6-5",
+      "moduleId": 6,
+      "term": "Proprietary",
+      "pos": "adj.",
+      "vi": "Độc quyền / Đóng mã nguồn",
+      "definition": "Software or technology privately developed, owned, and restricted by license.",
+      "example": "Adobe Photoshop is proprietary commercial software."
+    },
+    {
+      "id": "v6-6",
+      "moduleId": 6,
+      "term": "Open source",
+      "pos": "adj.",
+      "vi": "Mã nguồn mở",
+      "definition": "Software whose source code is publicly available for anyone to inspect and modify.",
+      "example": "LibreOffice and Linux are famous open source projects."
+    },
+    {
+      "id": "v6-7",
+      "moduleId": 6,
+      "term": "Firmware",
+      "pos": "n.",
+      "vi": "Phần sụn",
+      "definition": "Low-level software programmed directly into hardware (e.g., EPROM) for basic control.",
+      "example": "Router updates often install new firmware for security fixes."
+    },
+    {
+      "id": "v6-8",
+      "moduleId": 6,
+      "term": "Bug",
+      "pos": "n.",
+      "vi": "Lỗi phần mềm",
+      "definition": "A defect or logical error in software that causes unexpected behavior or failure.",
+      "example": "QA engineers reported a critical bug in the checkout screen."
+    },
+    {
+      "id": "v6-9",
+      "moduleId": 6,
+      "term": "Logical error",
+      "pos": "n.",
+      "vi": "Lỗi logic",
+      "definition": "A mistake in an algorithm that produces incorrect output even though the code runs.",
+      "example": "Using '+' instead of '*' caused a logical error in the total price."
+    },
+    {
+      "id": "v6-10",
+      "moduleId": 6,
+      "term": "Testing",
+      "pos": "n.",
+      "vi": "Kiểm thử phần mềm",
+      "definition": "The process of finding errors, defects, or bugs in a software program.",
+      "example": "Automated testing runs before every release."
+    },
+    {
+      "id": "v6-11",
+      "moduleId": 6,
+      "term": "CAD (Computer-Aided Design)",
+      "pos": "n.",
+      "vi": "Thiết kế có sự hỗ trợ của máy tính",
+      "definition": "Software widely used by engineers and architects to create 2D/3D technical drawings.",
+      "example": "Mechanical engineers draft engine parts using CAD software."
+    },
+    {
+      "id": "v6-12",
+      "moduleId": 6,
+      "term": "Cropping",
+      "pos": "n.",
+      "vi": "Cắt ảnh",
+      "definition": "Cutting out unwanted outer areas of a photograph or graphic image.",
+      "example": "Cropping the photo removed the distracting background."
+    },
+    {
+      "id": "v6-13",
+      "moduleId": 6,
+      "term": "Video editing",
+      "pos": "n.",
+      "vi": "Biên tập video",
+      "definition": "The process of manipulating, trimming, and combining video clips and audio.",
+      "example": "Creators use video editing software to add transitions and subtitles."
+    },
+    {
+      "id": "v6-14",
+      "moduleId": 6,
+      "term": "Multimedia",
+      "pos": "n.",
+      "vi": "Đa phương tiện",
+      "definition": "Content combining text, sound, graphics, photos, animations, and video.",
+      "example": "Interactive e-learning courses rely heavily on multimedia."
+    },
+    {
+      "id": "v6-15",
+      "moduleId": 6,
+      "term": "GUI (Graphical User Interface)",
+      "pos": "n.",
+      "vi": "Giao diện người dùng đồ họa",
+      "definition": "A visual interface using windows, icons, and menus instead of text-only commands.",
+      "example": "A clean GUI makes software intuitive for beginners."
+    },
+    {
+      "id": "v7-1",
+      "moduleId": 7,
+      "term": "Applet",
+      "pos": "n.",
+      "vi": "Tiểu ứng dụng (Java Applet)",
+      "definition": "A small Java program that could be embedded in web pages for interactive features.",
+      "example": "Early interactive web simulations often ran as Java applets."
+    },
+    {
+      "id": "v7-2",
+      "moduleId": 7,
+      "term": "Source code",
+      "pos": "n.",
+      "vi": "Mã nguồn",
+      "definition": "Human-readable program instructions written in a programming language.",
+      "example": "Developers review source code before merging changes."
+    },
+    {
+      "id": "v7-3",
+      "moduleId": 7,
+      "term": "Compiler",
+      "pos": "n.",
+      "vi": "Trình biên dịch",
+      "definition": "Software that translates human-readable source code into machine code.",
+      "example": "The C compiler checks syntax and produces an executable binary."
+    },
+    {
+      "id": "v7-4",
+      "moduleId": 7,
+      "term": "Debugging",
+      "pos": "n.",
+      "vi": "Gỡ lỗi (Debug)",
+      "definition": "The process of locating and fixing errors or bugs in source code.",
+      "example": "Setting breakpoints makes debugging much easier."
+    },
+    {
+      "id": "v7-5",
+      "moduleId": 7,
+      "term": "Assembly language",
+      "pos": "n.",
+      "vi": "Hợp ngữ",
+      "definition": "A low-level programming language closely tied to a processor's machine instructions.",
+      "example": "Unlike Python, assembly language is a low-level language."
+    },
+    {
+      "id": "v7-6",
+      "moduleId": 7,
+      "term": "Variable",
+      "pos": "n.",
+      "vi": "Biến",
+      "definition": "A named storage location used to hold data that can change during execution.",
+      "example": "A variable name cannot begin with a number in most languages."
+    },
+    {
+      "id": "v7-7",
+      "moduleId": 7,
+      "term": "Integer",
+      "pos": "n.",
+      "vi": "Số nguyên",
+      "definition": "A fundamental data type used to store whole numbers without decimals.",
+      "example": "Use an integer type to count loop iterations."
+    },
+    {
+      "id": "v7-8",
+      "moduleId": 7,
+      "term": "Conditional statement",
+      "pos": "n.",
+      "vi": "Câu lệnh điều kiện",
+      "definition": "A statement (like if/else) that makes decisions based on boolean conditions.",
+      "example": "A conditional statement branches execution depending on user input."
+    },
+    {
+      "id": "v7-9",
+      "moduleId": 7,
+      "term": "Loop",
+      "pos": "n.",
+      "vi": "Vòng lặp",
+      "definition": "A block of code executed repeatedly until a certain condition is met.",
+      "example": "Use a for-loop to process every item in the array."
+    },
+    {
+      "id": "v7-10",
+      "moduleId": 7,
+      "term": "Object-Oriented Programming (OOP)",
+      "pos": "n.",
+      "vi": "Lập trình hướng đối tượng",
+      "definition": "A paradigm organizing code around objects, classes, encapsulation, and maintainability.",
+      "example": "Java and C# are classic object-oriented programming languages."
+    },
+    {
+      "id": "v7-11",
+      "moduleId": 7,
+      "term": "Stack",
+      "pos": "n.",
+      "vi": "Ngăn xếp (LIFO)",
+      "definition": "A linear data structure following Last-In-First-Out (LIFO) order.",
+      "example": "Function calls are tracked using a call stack."
+    },
+    {
+      "id": "v7-12",
+      "moduleId": 7,
+      "term": "Algorithm",
+      "pos": "n.",
+      "vi": "Thuật toán",
+      "definition": "A step-by-step finite procedure for solving a computational problem.",
+      "example": "Quick sort is a fast divide-and-conquer sorting algorithm."
+    },
+    {
+      "id": "v7-13",
+      "moduleId": 7,
+      "term": "Pseudocode",
+      "pos": "n.",
+      "vi": "Mã giả",
+      "definition": "An informal plain-language description of an algorithm's steps.",
+      "example": "Write pseudocode first to outline your algorithm logic."
+    },
+    {
+      "id": "v7-14",
+      "moduleId": 7,
+      "term": "Multithreaded programming",
+      "pos": "n.",
+      "vi": "Lập trình đa luồng",
+      "definition": "Writing software where multiple execution threads or processes run concurrently.",
+      "example": "Multithreaded programming keeps the UI responsive during downloads."
+    },
+    {
+      "id": "v7-15",
+      "moduleId": 7,
+      "term": "Recruitment",
+      "pos": "n.",
+      "vi": "Tuyển dụng",
+      "definition": "The process of finding, screening, and selecting qualified job candidates.",
+      "example": "Online recruitment portals help ICT graduates find developer jobs."
+    },
+    {
+      "id": "v8-1",
+      "moduleId": 8,
+      "term": "Computer network",
+      "pos": "n.",
+      "vi": "Mạng máy tính",
+      "definition": "A group of connected computers and devices that share resources and communicate.",
+      "example": "A local computer network lets everyone share one office printer."
+    },
+    {
+      "id": "v8-2",
+      "moduleId": 8,
+      "term": "PAN (Personal Area Network)",
+      "pos": "n.",
+      "vi": "Mạng cá nhân",
+      "definition": "A short-range network around an individual, such as Bluetooth earphones paired to a phone.",
+      "example": "Bluetooth creates a wireless Personal Area Network."
+    },
+    {
+      "id": "v8-3",
+      "moduleId": 8,
+      "term": "Distributed system",
+      "pos": "n.",
+      "vi": "Hệ thống phân tán",
+      "definition": "Multiple networked computers working together so they appear as one single system to users.",
+      "example": "Large cloud databases operate as a distributed system."
+    },
+    {
+      "id": "v8-4",
+      "moduleId": 8,
+      "term": "Router",
+      "pos": "n.",
+      "vi": "Bộ định tuyến",
+      "definition": "A networking device that forwards data packets between different networks.",
+      "example": "A router connects your home LAN to the Internet, whereas a switch connects local devices."
+    },
+    {
+      "id": "v8-5",
+      "moduleId": 8,
+      "term": "Switch",
+      "pos": "n.",
+      "vi": "Bộ chuyển mạch",
+      "definition": "A networking device that connects multiple devices within the same local network.",
+      "example": "Office Ethernet cables plug into a central network switch."
+    },
+    {
+      "id": "v8-6",
+      "moduleId": 8,
+      "term": "Firewall",
+      "pos": "n.",
+      "vi": "Tường lửa",
+      "definition": "Security software or hardware that blocks unauthorized external access to a system.",
+      "example": "A firewall filters incoming traffic while antivirus detects malware."
+    },
+    {
+      "id": "v8-7",
+      "moduleId": 8,
+      "term": "VPN (Virtual Private Network)",
+      "pos": "n.",
+      "vi": "Mạng riêng ảo",
+      "definition": "Technology that extends a private encrypted network across a public network.",
+      "example": "Remote employees connect to company servers through a VPN."
+    },
+    {
+      "id": "v8-8",
+      "moduleId": 8,
+      "term": "Cloud computing",
+      "pos": "n.",
+      "vi": "Điện toán đám mây",
+      "definition": "On-demand delivery of computing resources, storage, and services over the Internet.",
+      "example": "Cloud computing offers cost-effectiveness and instant scalability."
+    },
+    {
+      "id": "v8-9",
+      "moduleId": 8,
+      "term": "Scalability",
+      "pos": "n.",
+      "vi": "Khả năng mở rộng",
+      "definition": "The ability of a system or cloud service to handle growing workloads smoothly.",
+      "example": "High scalability lets startups handle sudden traffic spikes."
+    },
+    {
+      "id": "v8-10",
+      "moduleId": 8,
+      "term": "Artificial Intelligence (AI)",
+      "pos": "n.",
+      "vi": "Trí tuệ nhân tạo",
+      "definition": "A field of computer science aimed at building machines capable of intelligent tasks.",
+      "example": "Natural language processing is a key application of AI."
+    },
+    {
+      "id": "v8-11",
+      "moduleId": 8,
+      "term": "Machine Learning (ML)",
+      "pos": "n.",
+      "vi": "Học máy",
+      "definition": "A branch of AI where systems learn patterns and improve from data without explicit rules.",
+      "example": "Spam filters use Machine Learning to spot unwanted emails."
+    },
+    {
+      "id": "v8-12",
+      "moduleId": 8,
+      "term": "Worm",
+      "pos": "n.",
+      "vi": "Sâu máy tính",
+      "definition": "Self-replicating malware that can spread independently without needing a host program.",
+      "example": "Unlike a virus, a worm spreads across networks on its own."
+    },
+    {
+      "id": "v8-13",
+      "moduleId": 8,
+      "term": "Modem",
+      "pos": "n.",
+      "vi": "Bộ điều giải (Modem)",
+      "definition": "A device that converts analog signals to digital signals and vice versa for transmission.",
+      "example": "Your ISP modem converts line signals for your router."
+    },
+    {
+      "id": "v8-14",
+      "moduleId": 8,
+      "term": "DBMS (Database Management System)",
+      "pos": "n.",
+      "vi": "Hệ quản trị cơ sở dữ liệu",
+      "definition": "Software used to define, create, query, and administer databases.",
+      "example": "MySQL and PostgreSQL are widely used DBMS platforms."
+    },
+    {
+      "id": "v8-15",
+      "moduleId": 8,
+      "term": "SQL (Structured Query Language)",
+      "pos": "n.",
+      "vi": "Ngôn ngữ truy vấn có cấu trúc",
+      "definition": "The standard query language used to interact with relational databases.",
+      "example": "Use SQL SELECT statements to retrieve records from a table."
+    }
+  ]
+};

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#4f46e5" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>AVCN Master — Học Anh Văn Chuyên Ngành CNTT (8 Modules • 320 Câu)</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%234f46e5'/><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='800' font-size='28'>IT</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar (Desktop) -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true">IT</div>
+        <div class="brand-text">
+          <div class="brand-name">AVCN Master</div>
+          <div class="brand-sub">NTTU • 8 Modules • 320 Qs</div>
+        </div>
+      </div>
+
+      <nav class="nav-list" aria-label="Điều hướng chính">
+        <button class="nav-item active" data-view="dashboard">
+          <span class="nav-icon">🏠</span>
+          <span>Tổng quan</span>
+        </button>
+        <button class="nav-item" data-view="practice">
+          <span class="nav-icon">⚡</span>
+          <span>Luyện tập</span>
+        </button>
+        <button class="nav-item" data-view="exam">
+          <span class="nav-icon">⏱️</span>
+          <span>Thi thử</span>
+        </button>
+        <button class="nav-item" data-view="vocab">
+          <span class="nav-icon">🗂️</span>
+          <span>Từ vựng &amp; Flashcard</span>
+        </button>
+        <button class="nav-item" data-view="bank">
+          <span class="nav-icon">📚</span>
+          <span>Ngân hàng 320 câu</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="mini-stat-box">
+          <div class="mini-stat-row">
+            <span>Tiến độ chung</span>
+            <strong id="sidebar-mastery">0 / 320</strong>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="sidebar-progress-bar" style="width: 0%"></div>
+          </div>
+          <div class="mini-stat-sub" style="display:flex;justify-content:space-between;gap:6px;">
+            <span id="sidebar-mistakes-badge">0 câu cần ôn lại</span>
+            <span id="sidebar-streak-badge">🔥 0 ngày</span>
+          </div>
+        </div>
+
+        <div class="sidebar-controls">
+          <button class="btn-ghost btn-sm" id="btn-theme-toggle" title="Đổi giao diện Sáng/Tối">
+            <span id="theme-icon">🌙</span>
+            <span id="theme-label">Chế độ tối</span>
+          </button>
+          <button class="btn-ghost btn-sm" id="btn-backup-modal" title="Sao lưu hoặc đặt lại tiến độ">
+            <span>💾</span>
+            <span>Dữ liệu</span>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Area -->
+    <div class="main-wrap">
+      <!-- Top Mobile / Utility Bar -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="btn-icon mobile-menu-btn" id="btn-mobile-menu" aria-label="Mở menu">☰</button>
+          <div class="topbar-title" id="topbar-title">Tổng quan khóa học</div>
+        </div>
+        <div class="topbar-right">
+          <label class="speech-rate-control" title="Tốc độ đọc tiếng Anh">
+            <span>🔊</span>
+            <select id="speech-rate-select" aria-label="Tốc độ phát âm">
+              <option value="0.8">0.8x</option>
+              <option value="0.95" selected>1.0x</option>
+              <option value="1.15">1.15x</option>
+            </select>
+          </label>
+          <button class="btn-icon topbar-theme-btn" id="btn-theme-toggle-top" aria-label="Đổi giao diện">🌙</button>
+        </div>
+      </header>
+
+      <main class="content" id="main-content">
+        <!-- Views rendered dynamically by app.js -->
+      </main>
+    </div>
+  </div>
+
+  <!-- Mobile Drawer Overlay -->
+  <div class="drawer-backdrop hidden" id="drawer-backdrop"></div>
+
+  <!-- Backup / Data Modal -->
+  <div class="modal-backdrop hidden" id="backup-modal" role="dialog" aria-modal="true" aria-labelledby="backup-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="backup-modal-title">Quản lý tiến độ học tập</h3>
+        <button class="btn-icon" id="btn-close-backup" aria-label="Đóng">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="muted">Tiến độ làm bài, câu hay sai, câu đã đánh dấu và từ vựng đã thuộc được lưu tự động trên trình duyệt của bạn.</p>
+        <div class="backup-actions">
+          <button class="btn-primary" id="btn-export-json">⬇️ Tải xuống bản sao lưu (.json)</button>
+          <label class="btn-secondary file-upload-btn">
+            ⬆️ Khôi phục từ file (.json)
+            <input type="file" id="input-import-json" accept="application/json" hidden />
+          </label>
+          <button class="btn-danger-outline" id="btn-reset-progress">🗑️ Xóa toàn bộ tiến độ</button>
+        </div>
+        <div id="backup-feedback" class="backup-feedback"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-bottom-nav" aria-label="Điều hướng nhanh trên di động">
+    <button class="mb-nav-item active" data-view="dashboard">
+      <span>🏠</span><span>Tổng quan</span>
+    </button>
+    <button class="mb-nav-item" data-view="practice">
+      <span>⚡</span><span>Luyện tập</span>
+    </button>
+    <button class="mb-nav-item" data-view="exam">
+      <span>⏱️</span><span>Thi thử</span>
+    </button>
+    <button class="mb-nav-item" data-view="vocab">
+      <span>🗂️</span><span>Từ vựng</span>
+    </button>
+    <button class="mb-nav-item" data-view="bank">
+      <span>📚</span><span>320 Câu</span>
+    </button>
+  </nav>
+
+  <!-- Inline Term Quick-Lookup Modal -->
+  <div class="modal-backdrop hidden" id="term-modal" role="dialog" aria-modal="true" aria-labelledby="term-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <span class="chip" id="term-modal-mod">M1</span>
+          <h3 id="term-modal-title" style="display:inline;margin-left:6px;">Term</h3>
+          <span class="muted" id="term-modal-pos" style="font-family:var(--font-mono);font-size:12px;"></span>
+        </div>
+        <div style="display:flex;gap:6px;">
+          <button class="btn-icon" id="btn-term-speak" title="Phát âm">🔊</button>
+          <button class="btn-icon" id="btn-close-term" aria-label="Đóng">✕</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="fc-vi" id="term-modal-vi" style="font-size:20px;margin-bottom:6px;"></div>
+        <div class="fc-def" id="term-modal-def"></div>
+        <div class="fc-example" id="term-modal-ex"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast hidden" id="toast"></div>
+</body>
+</html>

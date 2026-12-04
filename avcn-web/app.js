@@ -135,6 +135,7 @@
   const state = {
     view: "dashboard", // dashboard | practice | exam | vocab | bank
     practice: {
+      mode: "quiz", // quiz | cram
       source: "m1",
       shuffleQ: false,
       shuffleOpts: false,
@@ -516,19 +517,23 @@
     const toolbar = `
       <div class="toolbar-card">
         <div class="toolbar-group">
+          <div class="subtab-bar">
+            <button class="subtab-btn ${p.mode === "quiz" ? "active" : ""}" data-practice-mode="quiz">📝 Trắc nghiệm</button>
+            <button class="subtab-btn ${p.mode === "cram" ? "active" : ""}" data-practice-mode="cram">🎯 Học thuộc nhanh</button>
+          </div>
           <select class="select-input" id="practice-source-select" aria-label="Chọn nguồn câu hỏi">
             ${DATA.modules.map((m) => `<option value="m${m.id}" ${p.source === `m${m.id}` ? "selected" : ""}>Module ${m.id}: ${esc(m.title)} (40)</option>`).join("")}
             <option value="all" ${p.source === "all" ? "selected" : ""}>Tất cả 8 Modules (320 câu)</option>
             <option value="mistakes" ${p.source === "mistakes" ? "selected" : ""}>⚠️ Câu làm sai (${mistakeCnt})</option>
             <option value="bookmarks" ${p.source === "bookmarks" ? "selected" : ""}>⭐ Đã đánh dấu (${bookmarkCnt})</option>
           </select>
-          <button class="btn-secondary btn-sm" id="btn-practice-restart">🔄 Làm lại từ đầu</button>
+          <button class="btn-secondary btn-sm" id="btn-practice-restart">🔄 Làm lại</button>
         </div>
         <div class="toolbar-group">
           <label class="toggle-pill"><input type="checkbox" id="chk-shuffle-q" ${p.shuffleQ ? "checked" : ""}/> Trộn câu</label>
-          <label class="toggle-pill"><input type="checkbox" id="chk-shuffle-o" ${p.shuffleOpts ? "checked" : ""}/> Trộn đáp án</label>
+          ${p.mode === "quiz" ? `<label class="toggle-pill"><input type="checkbox" id="chk-shuffle-o" ${p.shuffleOpts ? "checked" : ""}/> Trộn đáp án</label>` : ""}
           <label class="toggle-pill"><input type="checkbox" id="chk-always-vi" ${p.alwaysShowVi ? "checked" : ""}/> Luôn hiện dịch</label>
-          <label class="toggle-pill"><input type="checkbox" id="chk-auto-next" ${p.autoNext ? "checked" : ""}/> Tự qua câu</label>
+          ${p.mode === "quiz" ? `<label class="toggle-pill"><input type="checkbox" id="chk-auto-next" ${p.autoNext ? "checked" : ""}/> Tự qua câu</label>` : ""}
         </div>
       </div>
     `;
@@ -601,6 +606,28 @@
           </span>`
         : "";
 
+    const correctText = q.options[q.answer] || "";
+    const answerAreaHtml =
+      p.mode === "cram"
+        ? !item.revealed
+          ? `<button type="button" class="cram-reveal-btn" id="btn-cram-reveal">
+               👁️ Tự nhớ trong đầu rồi chạm để xem đáp án đúng
+             </button>`
+          : `<div>
+               <div class="cram-answer-card">
+                 <div>
+                   <div class="muted" style="font-size:12px;font-weight:700;">✅ ĐÁP ÁN ĐÚNG (${esc(q.answer)}):</div>
+                   <div class="cram-answer-text">${esc(correctText)}</div>
+                 </div>
+                 <button type="button" class="btn-icon" data-speak-text="${esc(correctText)}" title="Nghe phát âm đáp án">🔊</button>
+               </div>
+               <div class="cram-rate-row">
+                 <button type="button" class="btn-danger-outline" id="btn-cram-forgot">🔁 Chưa nhớ (Ôn lại)</button>
+                 <button type="button" class="btn-primary" id="btn-cram-knew">✓ Đã nhớ</button>
+               </div>
+             </div>`
+        : `<div class="options-list" style="margin-top:12px;">${optsHtml}</div>`;
+
     return `
       ${toolbar}
       <div class="quiz-card">
@@ -627,8 +654,8 @@
         ${showViBox && q.vi ? `<div class="vi-hint-box"><strong>🇻🇳 Gợi ý / Dịch nghĩa:</strong> ${esc(q.vi)}</div>` : ""}
         ${item.revealed && q.answerNote ? `<div class="answer-note-2025"><strong>⚠️ Cập nhật 2025:</strong> ${esc(q.answerNote)}</div>` : ""}
 
-        <div class="options-list" style="margin-top:12px;">
-          ${optsHtml}
+        <div style="margin-top:12px;">
+          ${answerAreaHtml}
         </div>
 
         ${
@@ -713,6 +740,43 @@
         }
       }, 950);
     }
+  }
+
+  function handleCramRate(knew) {
+    const p = state.practice;
+    const item = p.deck[p.index];
+    if (!item) return;
+
+    p.sessionTotal += 1;
+    if (knew) p.sessionCorrect += 1;
+
+    const prev = progress.answered[item.q.id] || { attempts: 0 };
+    progress.answered[item.q.id] = {
+      selected: knew ? item.q.answer : null,
+      correct: knew,
+      attempts: prev.attempts + 1,
+      lastAt: Date.now(),
+    };
+
+    if (!knew) {
+      progress.mistakes[item.q.id] = (progress.mistakes[item.q.id] || 0) + 1;
+      // Put a wrong marker on the dot navigator
+      item.selectedDisplayKey = "__FORGOT__";
+    } else {
+      delete progress.mistakes[item.q.id];
+      const corrOpt = item.optEntries.find((o) => o.isCorrect);
+      item.selectedDisplayKey = corrOpt ? corrOpt.displayKey : item.q.answer;
+    }
+
+    recordDailyActivity(1);
+    saveProgress();
+
+    if (p.index < p.deck.length - 1) {
+      p.index += 1;
+      p.showHint = p.alwaysShowVi;
+      p.editingNote = false;
+    }
+    render();
   }
 
   // =========================
@@ -1483,6 +1547,28 @@
     }
 
     // Practice interactions
+    const pModeBtn = e.target.closest("[data-practice-mode]");
+    if (pModeBtn) {
+      state.practice.mode = pModeBtn.dataset.practiceMode;
+      render();
+      return;
+    }
+    if (e.target.closest("#btn-cram-reveal")) {
+      const item = state.practice.deck[state.practice.index];
+      if (item) {
+        item.revealed = true;
+        render();
+      }
+      return;
+    }
+    if (e.target.closest("#btn-cram-forgot")) {
+      handleCramRate(false);
+      return;
+    }
+    if (e.target.closest("#btn-cram-knew")) {
+      handleCramRate(true);
+      return;
+    }
     const optBtn = e.target.closest("[data-opt-key]");
     if (optBtn) {
       handlePracticeAnswer(optBtn.dataset.optKey);
@@ -1960,9 +2046,24 @@
 
     if (state.view === "practice" && state.practice.deck.length > 0) {
       const k = e.key.toUpperCase();
+      if (state.practice.mode === "cram") {
+        const item = state.practice.deck[state.practice.index];
+        if (e.code === "Space") {
+          e.preventDefault();
+          if (item && !item.revealed) {
+            item.revealed = true;
+            render();
+          }
+          return;
+        }
+        if (item && item.revealed && (k === "1" || k === "2")) {
+          handleCramRate(k === "2");
+          return;
+        }
+      }
       const mapNum = { "1": "A", "2": "B", "3": "C", "4": "D" };
       const letter = mapNum[k] || (["A", "B", "C", "D"].includes(k) ? k : null);
-      if (letter) {
+      if (letter && state.practice.mode === "quiz") {
         const item = state.practice.deck[state.practice.index];
         if (item && !item.revealed && item.optEntries.some((o) => o.displayKey === letter)) {
           handlePracticeAnswer(letter);

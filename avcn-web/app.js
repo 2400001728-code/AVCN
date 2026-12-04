@@ -87,6 +87,8 @@
       bookmarks: {}, // qid -> true
       notes: {}, // qid -> string
       vocabMastered: {}, // vid -> true
+      phrasesMastered: {}, // pid -> true
+      puzzlesSolved: {}, // qid -> true
       matchBest: {}, // filterKey -> bestSeconds
       examHistory: [], // [{ date, title, score, total, seconds }]
     };
@@ -190,6 +192,26 @@
       showAnswers: true,
       showVi: true,
       editingNoteId: null,
+    },
+    translate: {
+      subtab: "frames", // frames | phrases | puzzle
+      phraseCat: "all", // all | question | verb | adj | grammar | unmastered
+      phraseSearch: "",
+      phraseQuiz: {
+        active: false,
+        items: [],
+        idx: 0,
+        chosenIdx: null,
+        score: 0,
+      },
+      puzzleModule: "all",
+      puzzleDir: "en2vi", // en2vi | vi2en
+      puzzleDeck: [],
+      puzzleIdx: 0,
+      revealedChunks: {},
+      shuffledTiles: [],
+      placedIndices: [],
+      puzzleStatus: "idle", // idle | solved | wrong
     },
     currentTermModal: null,
   };
@@ -322,6 +344,7 @@
 
   const VIEW_TITLES = {
     dashboard: "Tổng quan khóa học AVCN",
+    translate: "Tập dịch & Ghép câu (Chuẩn bị trước 8 Modules)",
     practice: "Luyện tập theo Module",
     exam: "Thi thử tính giờ",
     vocab: "Từ vựng, Flashcards & Nối từ",
@@ -410,11 +433,14 @@
           <h1 class="hero-title">Chinh phục Anh Văn Chuyên Ngành CNTT</h1>
           <p class="hero-desc">Trọn bộ 8 Modules (320 câu hỏi trắc nghiệm chuẩn đáp án, thuật ngữ IT bấm xem nghĩa ngay, phát âm tiếng Anh) cùng 120 Flashcard &amp; Game nối từ.</p>
           <div class="hero-actions">
-            <button class="hero-btn" data-action="start-practice" data-source="${mistakeCount > 0 ? "mistakes" : "m1"}">
-              ${mistakeCount > 0 ? `🔥 Ôn ngay ${mistakeCount} câu sai` : "⚡ Bắt đầu Module 1"}
+            <button class="hero-btn" data-action="go-translate">
+              🔤 Học dịch &amp; ghép câu trước
             </button>
-            <button class="hero-btn-ghost" data-action="go-exam">⏱️ Thi thử tổng hợp</button>
-            ${bookmarkCount > 0 ? `<button class="hero-btn-ghost" data-action="start-practice" data-source="bookmarks">⭐ Ôn ${bookmarkCount} câu đã lưu</button>` : ""}
+            <button class="hero-btn-ghost" data-action="start-practice" data-source="${mistakeCount > 0 ? "mistakes" : "m1"}">
+              ${mistakeCount > 0 ? `🔥 Ôn ngay ${mistakeCount} câu sai` : "⚡ Vào Module 1"}
+            </button>
+            <button class="hero-btn-ghost" data-action="go-exam">⏱️ Thi thử</button>
+            ${bookmarkCount > 0 ? `<button class="hero-btn-ghost" data-action="start-practice" data-source="bookmarks">⭐ Đã lưu (${bookmarkCount})</button>` : ""}
           </div>
         </div>
         <div class="hero-stats-grid">
@@ -1487,11 +1513,379 @@
   }
 
   // =========================
+  // VIEW 6: TRANSLATE & SENTENCE BUILDER
+  // =========================
+  function initPuzzleDeck() {
+    const t = state.translate;
+    const allPuzzles = DATA.sentencePuzzles || [];
+    t.puzzleDeck =
+      t.puzzleModule === "all"
+        ? allPuzzles.slice()
+        : allPuzzles.filter((p) => p.moduleId === Number(t.puzzleModule));
+    t.puzzleIdx = 0;
+    loadCurrentPuzzle();
+  }
+
+  function loadCurrentPuzzle() {
+    const t = state.translate;
+    const puzzle = t.puzzleDeck[t.puzzleIdx];
+    t.revealedChunks = {};
+    t.placedIndices = [];
+    t.puzzleStatus = "idle";
+    if (!puzzle) {
+      t.shuffledTiles = [];
+      return;
+    }
+    const targetTokens = t.puzzleDir === "en2vi" ? puzzle.viTokens : puzzle.chunks.map((c) => c.en);
+    const indexed = targetTokens.map((txt, idx) => ({ idx, txt }));
+    t.shuffledTiles = shuffleArray(indexed);
+  }
+
+  function startPhraseQuiz() {
+    const allPhrases = DATA.corePhrases || [];
+    const pool = shuffleArray(allPhrases).slice(0, Math.min(10, allPhrases.length));
+    const items = pool.map((p) => {
+      const distractors = shuffleArray(allPhrases.filter((x) => x.id !== p.id)).slice(0, 3);
+      const options = shuffleArray([
+        { text: p.vi, isCorrect: true },
+        ...distractors.map((d) => ({ text: d.vi, isCorrect: false })),
+      ]);
+      return { phrase: p, options };
+    });
+    state.translate.phraseQuiz = {
+      active: true,
+      items,
+      idx: 0,
+      chosenIdx: null,
+      score: 0,
+    };
+  }
+
+  function renderTranslate() {
+    const t = state.translate;
+    const frames = DATA.questionFrames || [];
+    const phrases = DATA.corePhrases || [];
+    const puzzles = DATA.sentencePuzzles || [];
+    const solvedCount = Object.keys(progress.puzzlesSolved || {}).length;
+    const phraseMasteredCount = Object.keys(progress.phrasesMastered || {}).length;
+
+    if (!t.puzzleDeck.length && puzzles.length) {
+      initPuzzleDeck();
+    }
+
+    const stepsHeader = `
+      <div class="steps-banner">
+        <button type="button" class="step-pill-card ${t.subtab === "frames" ? "active" : ""}" data-translate-subtab="frames">
+          <div style="font-weight:800;font-size:14px;">📐 Bước 1: ${frames.length} Mẫu câu hỏi tủ</div>
+          <div class="muted" style="font-size:12px;">Nắm cấu trúc lặp lại của >80% đề thi</div>
+        </button>
+        <button type="button" class="step-pill-card ${t.subtab === "phrases" ? "active" : ""}" data-translate-subtab="phrases">
+          <div style="font-weight:800;font-size:14px;">🧱 Bước 2: ${phrases.length} Cụm từ gốc (${phraseMasteredCount}/${phrases.length})</div>
+          <div class="muted" style="font-size:12px;">Động từ, từ nối &amp; test nhanh 10 câu</div>
+        </button>
+        <button type="button" class="step-pill-card ${t.subtab === "puzzle" ? "active" : ""}" data-translate-subtab="puzzle">
+          <div style="font-weight:800;font-size:14px;">🧩 Bước 3: Ghép câu dịch (${solvedCount}/${puzzles.length})</div>
+          <div class="muted" style="font-size:12px;">Thực hành tách cụm &amp; ghép câu thật</div>
+        </button>
+      </div>
+    `;
+
+    let bodyHtml = "";
+
+    if (t.subtab === "frames") {
+      bodyHtml = `
+        <div class="card" style="margin-bottom:14px;padding:14px 18px;">
+          <strong>💡 Mẹo đọc hiểu nhanh cho người mất gốc:</strong> Hầu hết các câu hỏi AVCN đều bắt đầu bằng 14 khung câu dưới đây. Chỉ cần thuộc nghĩa của phần khung là bạn đã hiểu câu đang hỏi cái gì!
+        </div>
+        <div class="frame-grid">
+          ${frames
+            .map(
+              (f, idx) => `
+              <div class="frame-card">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+                  <span class="chip">Mẫu #${idx + 1}</span>
+                  <button class="btn-icon" style="width:32px;height:32px;" data-speak-text="${esc(f.example)}" title="Nghe câu ví dụ">🔊</button>
+                </div>
+                <div class="frame-pattern">${esc(f.pattern)}</div>
+                <div class="frame-vi">🇻🇳 ${esc(f.vi)}</div>
+                <div class="chunk-strip">
+                  ${f.chunks
+                    .map(
+                      (c) => `
+                      <div class="chunk-pill">
+                        <span class="chunk-en">${esc(c.en)}</span>
+                        <span class="chunk-vi">${esc(c.vi)}</span>
+                      </div>
+                    `
+                    )
+                    .join("")}
+                </div>
+                <div class="vi-hint-box" style="margin:0;font-size:12.5px;">
+                  <strong>Mẹo:</strong> ${esc(f.tip)}
+                </div>
+                <div class="muted" style="font-size:12.5px;border-top:1px solid var(--border);padding-top:8px;">
+                  <strong>Ví dụ thật (M${f.moduleId}):</strong> "${esc(f.example)}"<br/>
+                  <span>→ ${esc(f.exampleVi)}</span>
+                </div>
+              </div>
+            `
+            )
+            .join("")}
+        </div>
+      `;
+    } else if (t.subtab === "phrases") {
+      if (t.phraseQuiz.active) {
+        const pq = t.phraseQuiz;
+        if (pq.idx >= pq.items.length) {
+          bodyHtml = `
+            <div class="card" style="max-width:640px;margin:0 auto;text-align:center;padding:30px 20px;">
+              <div style="font-size:42px;margin-bottom:8px;">🎯</div>
+              <h2 style="margin:0 0 8px;">Hoàn thành Test Cụm Từ: ${pq.score} / ${pq.items.length}</h2>
+              <p class="muted" style="margin:0 0 18px;">Chúc mừng bạn đã nắm thêm các cụm từ cốt lõi để đọc hiểu đề thi!</p>
+              <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
+                <button class="btn-primary" id="btn-start-phrase-quiz">🔄 Thi lại 10 cụm mới</button>
+                <button class="btn-secondary" id="btn-pq-exit">← Quay lại danh sách cụm từ</button>
+              </div>
+            </div>
+          `;
+        } else {
+          const cur = pq.items[pq.idx];
+          const revealed = pq.chosenIdx !== null;
+          bodyHtml = `
+            <div class="quiz-card" style="max-width:680px;">
+              <div class="quiz-meta">
+                <span class="quiz-qnum">Test cụm từ ${pq.idx + 1} / ${pq.items.length}</span>
+                <div style="display:flex;gap:6px;align-items:center;">
+                  <span class="muted" style="font-size:12.5px;">Đúng: <strong>${pq.score}</strong></span>
+                  <button class="btn-icon" data-speak-text="${esc(cur.phrase.en)}" title="Phát âm">🔊</button>
+                  <button class="btn-secondary btn-sm" id="btn-pq-exit">Thoát</button>
+                </div>
+              </div>
+              <div style="text-align:center;padding:12px 0 16px;">
+                <div class="muted" style="font-size:12.5px;margin-bottom:4px;">Cụm từ này trong đề AVCN nghĩa là gì?</div>
+                <div style="font-size:24px;font-weight:800;color:var(--primary);">${esc(cur.phrase.en)}</div>
+                <div class="muted" style="font-size:12.5px;font-style:italic;margin-top:6px;">"${esc(cur.phrase.example)}"</div>
+              </div>
+              <div class="options-list">
+                ${cur.options
+                  .map((o, i) => {
+                    let cls = "option-btn";
+                    if (revealed) {
+                      if (o.isCorrect) cls += " correct";
+                      else if (i === pq.chosenIdx) cls += " wrong";
+                    }
+                    return `<button class="${cls}" data-pq-opt="${i}" ${revealed ? "disabled" : ""}>
+                      <span class="option-main">
+                        <span class="option-letter">${["A", "B", "C", "D"][i]}</span>
+                        <span>${esc(o.text)}</span>
+                      </span>
+                    </button>`;
+                  })
+                  .join("")}
+              </div>
+              ${
+                revealed
+                  ? `<div class="quiz-footer" style="justify-content:flex-end;">
+                       <button class="btn-primary" id="btn-pq-next">${pq.idx < pq.items.length - 1 ? "Câu tiếp →" : "Xem kết quả →"}</button>
+                     </div>`
+                  : ""
+              }
+            </div>
+          `;
+        }
+      } else {
+        const kw = t.phraseSearch.trim().toLowerCase();
+        const filteredPhrases = phrases.filter((p) => {
+          if (t.phraseCat === "unmastered" && progress.phrasesMastered[p.id]) return false;
+          else if (t.phraseCat !== "all" && t.phraseCat !== "unmastered" && p.cat !== t.phraseCat) return false;
+          if (kw) {
+            const blob = `${p.en} ${p.vi} ${p.example}`.toLowerCase();
+            if (!blob.includes(kw)) return false;
+          }
+          return true;
+        });
+
+        bodyHtml = `
+          <div class="toolbar-card">
+            <div class="toolbar-group">
+              <select class="select-input" id="phrase-cat-filter">
+                <option value="all" ${t.phraseCat === "all" ? "selected" : ""}>Tất cả ${phrases.length} cụm từ</option>
+                <option value="question" ${t.phraseCat === "question" ? "selected" : ""}>❓ Cụm hỏi bài (15)</option>
+                <option value="verb" ${t.phraseCat === "verb" ? "selected" : ""}>⚡ Động từ cốt lõi (20)</option>
+                <option value="adj" ${t.phraseCat === "adj" ? "selected" : ""}>🏷️ Tính từ &amp; Mô tả (15)</option>
+                <option value="grammar" ${t.phraseCat === "grammar" ? "selected" : ""}>🔗 Từ nối &amp; Ngữ pháp (10)</option>
+                <option value="unmastered" ${t.phraseCat === "unmastered" ? "selected" : ""}>Chưa thuộc (${phrases.length - phraseMasteredCount})</option>
+              </select>
+              <input type="search" class="text-input" id="phrase-search-input" placeholder="Tìm cụm từ Anh / Việt..." value="${esc(t.phraseSearch)}" />
+            </div>
+            <div class="toolbar-group">
+              <button class="btn-primary btn-sm" id="btn-start-phrase-quiz">🎯 Test nhanh 10 cụm</button>
+            </div>
+          </div>
+
+          <div class="glossary-grid">
+            ${filteredPhrases
+              .map(
+                (p) => `
+                <div class="glossary-item">
+                  <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;">
+                    <div>
+                      <strong style="font-size:15.5px;">${esc(p.en)}</strong>
+                      <span class="muted" style="font-family:var(--font-mono);font-size:11.5px;"> ${esc(p.pos)}</span>
+                    </div>
+                    <div style="display:flex;gap:4px;">
+                      <button class="btn-icon" style="width:30px;height:30px;" data-speak-text="${esc(p.en)}">🔊</button>
+                      <button class="btn-icon" style="width:30px;height:30px;" data-toggle-phrase="${p.id}" title="Đánh dấu đã thuộc">${progress.phrasesMastered[p.id] ? "✅" : "⬜"}</button>
+                    </div>
+                  </div>
+                  <div style="color:var(--primary);font-weight:700;font-size:14px;">${esc(p.vi)}</div>
+                  <div class="muted" style="font-size:12.5px;font-style:italic;">"${esc(p.example)}"</div>
+                </div>
+              `
+              )
+              .join("")}
+          </div>
+        `;
+      }
+    } else {
+      // Subtab 3: Sentence Chunk Builder Puzzle
+      const puzzle = t.puzzleDeck[t.puzzleIdx];
+      const q = puzzle ? QUESTION_MAP[puzzle.qid] : null;
+      const targetTokens = puzzle
+        ? t.puzzleDir === "en2vi"
+          ? puzzle.viTokens
+          : puzzle.chunks.map((c) => c.en)
+        : [];
+      const placedText = t.placedIndices.map((tileIdx) => t.shuffledTiles[tileIdx]?.txt || "").join(" ");
+
+      bodyHtml = `
+        <div class="toolbar-card">
+          <div class="toolbar-group">
+            <select class="select-input" id="puzzle-mod-filter">
+              <option value="all" ${t.puzzleModule === "all" ? "selected" : ""}>Tất cả 8 Modules (40 câu)</option>
+              ${DATA.modules.map((m) => `<option value="${m.id}" ${t.puzzleModule === String(m.id) ? "selected" : ""}>Module ${m.id}: ${esc(m.title)} (5)</option>`).join("")}
+            </select>
+            <select class="select-input" id="puzzle-dir-select">
+              <option value="en2vi" ${t.puzzleDir === "en2vi" ? "selected" : ""}>🇬🇧 → 🇻🇳 Đọc tiếng Anh, ghép nghĩa Việt</option>
+              <option value="vi2en" ${t.puzzleDir === "vi2en" ? "selected" : ""}>🇻🇳 → 🇬🇧 Nhìn nghĩa Việt, ghép câu Anh</option>
+            </select>
+          </div>
+          <div class="toolbar-group">
+            <span class="muted" style="font-size:13px;">Đã ghép đúng: <strong>${solvedCount}/${puzzles.length}</strong></span>
+          </div>
+        </div>
+
+        ${
+          puzzle && q
+            ? `
+            <div class="puzzle-card">
+              <div class="quiz-meta">
+                <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                  <span class="mod-badge" style="background:${q.moduleColor}">${esc(q.moduleShort)}</span>
+                  <span class="quiz-qnum">Bài ghép ${t.puzzleIdx + 1} / ${t.puzzleDeck.length} (Câu #${q.number})</span>
+                  ${progress.puzzlesSolved[puzzle.qid] ? `<span class="chip" style="color:var(--success);border-color:var(--success)">✓ Đã ghép đúng</span>` : ""}
+                </div>
+                <button class="btn-icon" data-speak-text="${esc(q.question)}" title="Nghe cả câu tiếng Anh">🔊</button>
+              </div>
+
+              ${
+                t.puzzleDir === "en2vi"
+                  ? `
+                    <div class="muted" style="font-size:13px;">1️⃣ Bấm vào từng cụm tiếng Anh bên dưới nếu bạn chưa biết nghĩa (sẽ hiện gợi ý tiếng Việt):</div>
+                    <div class="puzzle-chunks-row">
+                      ${puzzle.chunks
+                        .map(
+                          (c, idx) => `
+                          <button type="button" class="puzzle-chunk-btn" data-reveal-chunk="${idx}">
+                            <span>${esc(c.en)}</span>
+                            ${t.revealedChunks[idx] ? `<span class="puzzle-chunk-hint">↳ ${esc(c.vi)}</span>` : `<span class="muted" style="font-size:11px;">chạm xem nghĩa</span>`}
+                          </button>
+                        `
+                        )
+                        .join("")}
+                    </div>
+                  `
+                  : `
+                    <div class="muted" style="font-size:13px;margin-bottom:6px;">1️⃣ Nghĩa tiếng Việt cần ghép lại thành câu tiếng Anh:</div>
+                    <div class="vi-hint-box" style="font-size:16px;font-weight:700;">🇻🇳 ${esc(puzzle.viTokens.join(" "))}</div>
+                  `
+              }
+
+              <div class="muted" style="font-size:13px;margin-bottom:6px;">2️⃣ Bấm các mảnh ghép bên dưới để xếp thành câu hoàn chỉnh (bấm mảnh đã xếp để bỏ ra):</div>
+
+              <div class="puzzle-dropzone ${t.puzzleStatus === "solved" ? "solved" : t.puzzleStatus === "wrong" ? "wrong" : ""}">
+                ${
+                  t.placedIndices.length === 0
+                    ? `<span class="muted" style="font-size:13.5px;padding:6px;">Chạm vào các thẻ từ bên dưới để ghép vào đây...</span>`
+                    : t.placedIndices
+                        .map(
+                          (tileIdx, pos) => `
+                          <button type="button" class="tile-btn placed" data-placed-pos="${pos}">${esc(t.shuffledTiles[tileIdx].txt)}</button>
+                        `
+                        )
+                        .join("")
+                }
+              </div>
+
+              <div class="puzzle-tray">
+                ${t.shuffledTiles
+                  .map((tile, tileIdx) => {
+                    const isUsed = t.placedIndices.includes(tileIdx);
+                    return isUsed
+                      ? ""
+                      : `<button type="button" class="tile-btn" data-tray-idx="${tileIdx}">${esc(tile.txt)}</button>`;
+                  })
+                  .join("")}
+              </div>
+
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                <button type="button" class="btn-secondary btn-sm" id="btn-puzzle-clear">↩️ Xóa hết</button>
+                <button type="button" class="btn-secondary btn-sm" id="btn-puzzle-show-ans">👁️ Xem đáp án ghép</button>
+                <button type="button" class="btn-primary btn-sm" id="btn-puzzle-check" ${t.placedIndices.length !== targetTokens.length ? "disabled" : ""}>✓ Kiểm tra câu ghép</button>
+              </div>
+
+              ${
+                t.puzzleStatus === "wrong"
+                  ? `<div class="answer-note-2025" style="border-color:var(--danger);background:var(--danger-soft);">
+                       Chưa đúng thứ tự! Thử bấm <strong>"chạm xem nghĩa"</strong> ở từng cụm phía trên hoặc đổi lại vị trí mảnh ghép nhé.
+                     </div>`
+                  : ""
+              }
+
+              ${
+                t.puzzleStatus === "solved"
+                  ? `<div class="cram-answer-card" style="margin-top:14px;flex-direction:column;align-items:flex-start;">
+                       <div><strong>🎉 Chính xác!</strong> ${esc(t.puzzleDir === "en2vi" ? placedText : q.question)}</div>
+                       <div style="font-size:13.5px;margin-top:4px;"><strong>✅ Đáp án trắc nghiệm của câu này:</strong> ${esc(q.answer)}. ${esc(q.options[q.answer])}</div>
+                       ${q.vi ? `<div class="muted" style="font-size:13px;margin-top:2px;">💡 ${esc(q.vi)}</div>` : ""}
+                     </div>`
+                  : ""
+              }
+
+              <div class="quiz-footer">
+                <button type="button" class="btn-secondary" id="btn-puzzle-prev" ${t.puzzleIdx === 0 ? "disabled" : ""}>← Câu trước</button>
+                <button type="button" class="btn-primary" id="btn-puzzle-next" ${t.puzzleIdx >= t.puzzleDeck.length - 1 ? "disabled" : ""}>Câu tiếp →</button>
+              </div>
+            </div>
+          `
+            : `<div class="card">Không tìm thấy bài ghép câu.</div>`
+        }
+      `;
+    }
+
+    return `
+      ${stepsHeader}
+      ${bodyHtml}
+    `;
+  }
+
+  // =========================
   // MASTER RENDER & EVENT WIRING
   // =========================
   function render() {
     const main = document.getElementById("main-content");
     if (state.view === "dashboard") main.innerHTML = renderDashboard();
+    else if (state.view === "translate") main.innerHTML = renderTranslate();
     else if (state.view === "practice") main.innerHTML = renderPractice();
     else if (state.view === "exam") main.innerHTML = renderExam();
     else if (state.view === "vocab") main.innerHTML = renderVocab();
@@ -1542,6 +1936,145 @@
       } else if (act === "go-exam") {
         state.exam.phase = "setup";
         navigate("exam");
+      } else if (act === "go-translate") {
+        navigate("translate");
+      }
+      return;
+    }
+
+    // Translate & Sentence Builder interactions
+    const trSubBtn = e.target.closest("[data-translate-subtab]");
+    if (trSubBtn) {
+      state.translate.subtab = trSubBtn.dataset.translateSubtab;
+      render();
+      return;
+    }
+    const togglePhraseBtn = e.target.closest("[data-toggle-phrase]");
+    if (togglePhraseBtn) {
+      const pid = togglePhraseBtn.dataset.togglePhrase;
+      if (progress.phrasesMastered[pid]) delete progress.phrasesMastered[pid];
+      else progress.phrasesMastered[pid] = true;
+      saveProgress();
+      render();
+      return;
+    }
+    if (e.target.closest("#btn-start-phrase-quiz")) {
+      startPhraseQuiz();
+      render();
+      return;
+    }
+    if (e.target.closest("#btn-pq-exit")) {
+      state.translate.phraseQuiz.active = false;
+      render();
+      return;
+    }
+    const pqOpt = e.target.closest("[data-pq-opt]");
+    if (pqOpt) {
+      const pq = state.translate.phraseQuiz;
+      const cur = pq.items[pq.idx];
+      if (cur && pq.chosenIdx === null) {
+        const chosen = Number(pqOpt.dataset.pqOpt);
+        pq.chosenIdx = chosen;
+        if (cur.options[chosen]?.isCorrect) {
+          pq.score += 1;
+          progress.phrasesMastered[cur.phrase.id] = true;
+          saveProgress();
+        }
+        render();
+      }
+      return;
+    }
+    if (e.target.closest("#btn-pq-next")) {
+      state.translate.phraseQuiz.idx += 1;
+      state.translate.phraseQuiz.chosenIdx = null;
+      render();
+      return;
+    }
+    const revChunkBtn = e.target.closest("[data-reveal-chunk]");
+    if (revChunkBtn) {
+      const cIdx = Number(revChunkBtn.dataset.revealChunk);
+      state.translate.revealedChunks[cIdx] = !state.translate.revealedChunks[cIdx];
+      const puzzle = state.translate.puzzleDeck[state.translate.puzzleIdx];
+      if (puzzle && state.translate.revealedChunks[cIdx]) {
+        speakText(puzzle.chunks[cIdx].en);
+      }
+      render();
+      return;
+    }
+    const trayBtn = e.target.closest("[data-tray-idx]");
+    if (trayBtn) {
+      const tileIdx = Number(trayBtn.dataset.trayIdx);
+      if (!state.translate.placedIndices.includes(tileIdx)) {
+        state.translate.placedIndices.push(tileIdx);
+        state.translate.puzzleStatus = "idle";
+        render();
+      }
+      return;
+    }
+    const placedBtn = e.target.closest("[data-placed-pos]");
+    if (placedBtn) {
+      const pos = Number(placedBtn.dataset.placedPos);
+      state.translate.placedIndices.splice(pos, 1);
+      state.translate.puzzleStatus = "idle";
+      render();
+      return;
+    }
+    if (e.target.closest("#btn-puzzle-clear")) {
+      state.translate.placedIndices = [];
+      state.translate.puzzleStatus = "idle";
+      render();
+      return;
+    }
+    if (e.target.closest("#btn-puzzle-show-ans")) {
+      const t = state.translate;
+      const puzzle = t.puzzleDeck[t.puzzleIdx];
+      if (puzzle) {
+        const targetLen = t.puzzleDir === "en2vi" ? puzzle.viTokens.length : puzzle.chunks.length;
+        const ordered = [];
+        for (let targetIdx = 0; targetIdx < targetLen; targetIdx++) {
+          const foundPos = t.shuffledTiles.findIndex((tile) => tile.idx === targetIdx);
+          if (foundPos !== -1) ordered.push(foundPos);
+        }
+        t.placedIndices = ordered;
+        t.puzzleStatus = "solved";
+        progress.puzzlesSolved[puzzle.qid] = true;
+        saveProgress();
+        render();
+      }
+      return;
+    }
+    if (e.target.closest("#btn-puzzle-check")) {
+      const t = state.translate;
+      const puzzle = t.puzzleDeck[t.puzzleIdx];
+      if (puzzle) {
+        const targetTokens = t.puzzleDir === "en2vi" ? puzzle.viTokens : puzzle.chunks.map((c) => c.en);
+        const built = t.placedIndices.map((tileIdx) => t.shuffledTiles[tileIdx].txt);
+        const isRight = built.length === targetTokens.length && built.every((val, i) => val === targetTokens[i]);
+        if (isRight) {
+          t.puzzleStatus = "solved";
+          progress.puzzlesSolved[puzzle.qid] = true;
+          recordDailyActivity(1);
+          saveProgress();
+        } else {
+          t.puzzleStatus = "wrong";
+        }
+        render();
+      }
+      return;
+    }
+    if (e.target.closest("#btn-puzzle-prev")) {
+      if (state.translate.puzzleIdx > 0) {
+        state.translate.puzzleIdx -= 1;
+        loadCurrentPuzzle();
+        render();
+      }
+      return;
+    }
+    if (e.target.closest("#btn-puzzle-next")) {
+      if (state.translate.puzzleIdx < state.translate.puzzleDeck.length - 1) {
+        state.translate.puzzleIdx += 1;
+        loadCurrentPuzzle();
+        render();
       }
       return;
     }
@@ -1910,6 +2443,17 @@
       rebuildVocabDeck(false);
       if (state.vocab.subtab === "match") startMatchGame();
       render();
+    } else if (id === "phrase-cat-filter") {
+      state.translate.phraseCat = e.target.value;
+      render();
+    } else if (id === "puzzle-mod-filter") {
+      state.translate.puzzleModule = e.target.value;
+      initPuzzleDeck();
+      render();
+    } else if (id === "puzzle-dir-select") {
+      state.translate.puzzleDir = e.target.value;
+      loadCurrentPuzzle();
+      render();
     } else if (id === "bank-mod-filter") {
       state.bank.moduleFilter = e.target.value;
       render();
@@ -1932,6 +2476,15 @@
       rebuildVocabDeck(false);
       render();
       const inp = document.getElementById("vocab-search-input");
+      if (inp) {
+        inp.focus();
+        inp.setSelectionRange(pos, pos);
+      }
+    } else if (e.target.id === "phrase-search-input") {
+      const pos = e.target.selectionStart;
+      state.translate.phraseSearch = e.target.value;
+      render();
+      const inp = document.getElementById("phrase-search-input");
       if (inp) {
         inp.focus();
         inp.setSelectionRange(pos, pos);

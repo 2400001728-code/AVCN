@@ -5692,5 +5692,1857 @@ window.AVCN_DATA = {
       "definition": "The standard query language used to interact with relational databases.",
       "example": "Use SQL SELECT statements to retrieve records from a table."
     }
+  ],
+  "questionFrames": [
+    {
+      "id": "f1",
+      "pattern": "Which of the following is [X]?",
+      "vi": "Cái nào sau đây là [X]?",
+      "tip": "Cụm 'Which of the following' xuất hiện hơn 45 lần trong bộ đề. Luôn đọc kỹ chữ cuối câu xem hỏi cái ĐÚNG hay có chữ NOT.",
+      "chunks": [
+        {
+          "en": "Which of the following",
+          "vi": "Cái nào sau đây"
+        },
+        {
+          "en": "is",
+          "vi": "là"
+        },
+        {
+          "en": "a physical storage media?",
+          "vi": "phương tiện lưu trữ vật lý?"
+        }
+      ],
+      "example": "Which of the following is a physical storage media?",
+      "exampleVi": "Cái nào sau đây là một phương tiện lưu trữ vật lý?",
+      "moduleId": 3
+    },
+    {
+      "id": "f2",
+      "pattern": "Which of the following is NOT [X]?",
+      "vi": "Cái nào sau đây KHÔNG phải là [X]?",
+      "tip": "Thấy chữ 'NOT' viết hoa/thường → tìm 1 đáp án NGOẠI LỆ (khác 3 đáp án còn lại).",
+      "chunks": [
+        {
+          "en": "Which of the following",
+          "vi": "Cái nào sau đây"
+        },
+        {
+          "en": "is NOT",
+          "vi": "KHÔNG phải là"
+        },
+        {
+          "en": "a high-level programming language?",
+          "vi": "ngôn ngữ lập trình bậc cao?"
+        }
+      ],
+      "example": "Which of the following is NOT a high-level programming language?",
+      "exampleVi": "Ngôn ngữ nào sau đây KHÔNG phải là ngôn ngữ lập trình bậc cao?",
+      "moduleId": 7
+    },
+    {
+      "id": "f3",
+      "pattern": "What is the best definition of '[X]'?",
+      "vi": "Định nghĩa đúng nhất của '[X]' là gì?",
+      "tip": "Gặp từ 'definition' (định nghĩa) → chọn câu giải thích đúng bản chất của từ trong ngoặc đơn.",
+      "chunks": [
+        {
+          "en": "What is",
+          "vi": "Là gì"
+        },
+        {
+          "en": "the best definition of",
+          "vi": "định nghĩa đúng nhất của"
+        },
+        {
+          "en": "'input device'?",
+          "vi": "'thiết bị đầu vào'?"
+        }
+      ],
+      "example": "What is the best definition of 'input device'?",
+      "exampleVi": "Định nghĩa đúng nhất của 'thiết bị đầu vào' là gì?",
+      "moduleId": 2
+    },
+    {
+      "id": "f4",
+      "pattern": "What is the difference between [X] and [Y]?",
+      "vi": "Sự khác biệt giữa [X] và [Y] là gì?",
+      "tip": "Gặp 'difference between X and Y' → đáp án thường có chữ 'while' (trong khi) để so sánh X với Y.",
+      "chunks": [
+        {
+          "en": "What is",
+          "vi": "Là gì"
+        },
+        {
+          "en": "the difference between",
+          "vi": "sự khác biệt giữa"
+        },
+        {
+          "en": "a virus and a worm?",
+          "vi": "virus và sâu máy tính?"
+        }
+      ],
+      "example": "What is the difference between a virus and a worm?",
+      "exampleVi": "Sự khác biệt giữa virus và worm là gì?",
+      "moduleId": 8
+    },
+    {
+      "id": "f5",
+      "pattern": "What is the primary function / main purpose of [X]?",
+      "vi": "Chức năng chính / Mục đích chính của [X] là gì?",
+      "tip": "Cụm 'primary function' hoặc 'main purpose' = công dụng quan trọng nhất của X. Đáp án hay bắt đầu bằng 'To + động từ' hoặc 'V-ing'.",
+      "chunks": [
+        {
+          "en": "What is",
+          "vi": "Là gì"
+        },
+        {
+          "en": "the primary function of",
+          "vi": "chức năng chính của"
+        },
+        {
+          "en": "word processing software?",
+          "vi": "phần mềm xử lý văn bản?"
+        }
+      ],
+      "example": "What is the primary function of word processing software?",
+      "exampleVi": "Chức năng chính của phần mềm xử lý văn bản là gì?",
+      "moduleId": 4
+    },
+    {
+      "id": "f6",
+      "pattern": "What does [ABC] stand for? / Full form of [ABC]?",
+      "vi": "[ABC] là viết tắt của cụm từ nào?",
+      "tip": "'stand for' và 'full form' đều hỏi tên đầy đủ của chữ viết tắt (PC, USB, LCD, WWW, FTP, ISP, OTP, GUI, AI...).",
+      "chunks": [
+        {
+          "en": "What does",
+          "vi": "Từ này"
+        },
+        {
+          "en": "FTP",
+          "vi": "FTP"
+        },
+        {
+          "en": "stand for?",
+          "vi": "là viết tắt của cụm từ nào?"
+        }
+      ],
+      "example": "What does FTP stand for?",
+      "exampleVi": "FTP là viết tắt của từ nào?",
+      "moduleId": 5
+    },
+    {
+      "id": "f7",
+      "pattern": "What is the term (used) for [mô tả]?",
+      "vi": "Thuật ngữ dùng để chỉ [mô tả] là gì?",
+      "tip": "'term' = thuật ngữ. Câu hỏi cho sẵn phần giải thích, bạn chọn đúng 1 từ/tên gọi chuyên ngành.",
+      "chunks": [
+        {
+          "en": "What is the term",
+          "vi": "Thuật ngữ nào"
+        },
+        {
+          "en": "used for",
+          "vi": "được dùng để chỉ"
+        },
+        {
+          "en": "a collection of eight bits?",
+          "vi": "tập hợp 8 bit?"
+        }
+      ],
+      "example": "What is a collection of eight bits called?",
+      "exampleVi": "Tập hợp gồm 8 bit được gọi là gì?",
+      "moduleId": 1
+    },
+    {
+      "id": "f8",
+      "pattern": "[Mô tả] is called / is referred to as _____.",
+      "vi": "[Mô tả] được gọi là _____.",
+      "tip": "'is called' hoặc 'is referred to as' đặt ở cuối câu luôn có nghĩa là 'được gọi là'.",
+      "chunks": [
+        {
+          "en": "The physical parts",
+          "vi": "Các bộ phận vật lý"
+        },
+        {
+          "en": "that make up a computer system",
+          "vi": "cấu thành hệ thống máy tính"
+        },
+        {
+          "en": "is called ____.",
+          "vi": "được gọi là ____."
+        }
+      ],
+      "example": "The physical parts that make up a computer system is called ____.",
+      "exampleVi": "Các bộ phận vật lý tạo nên hệ thống máy tính được gọi là ____.",
+      "moduleId": 1
+    },
+    {
+      "id": "f9",
+      "pattern": "The phrase '...' is the closest meaning to ____.",
+      "vi": "Cụm từ '...' có nghĩa gần nhất với ____.",
+      "tip": "Dạng câu hỏi tìm từ đồng nghĩa: đọc kỹ cụm trong ngoặc kép để chọn 1 từ ngắn gọn tương ứng.",
+      "chunks": [
+        {
+          "en": "The phrase 'make a copy of data'",
+          "vi": "Cụm từ 'tạo bản sao dữ liệu'"
+        },
+        {
+          "en": "is the closest meaning to",
+          "vi": "có nghĩa gần nhất với"
+        },
+        {
+          "en": "____.",
+          "vi": "____."
+        }
+      ],
+      "example": "The phrase 'make a copy of data or software in case the original disk is damaged' is the closest meaning to: ____.",
+      "exampleVi": "Cụm 'tạo bản sao dữ liệu phòng khi đĩa gốc hỏng' có nghĩa gần nhất với: ____.",
+      "moduleId": 3
+    },
+    {
+      "id": "f10",
+      "pattern": "Which [software/device] is best suited for / used for [X]?",
+      "vi": "[Phần mềm/Thiết bị] nào phù hợp nhất / được dùng để [X]?",
+      "tip": "'best suited for' = phù hợp nhất cho việc gì; 'used for' = dùng để làm gì.",
+      "chunks": [
+        {
+          "en": "Which software category",
+          "vi": "Loại phần mềm nào"
+        },
+        {
+          "en": "is best suited for",
+          "vi": "phù hợp nhất để"
+        },
+        {
+          "en": "creating a budget?",
+          "vi": "lập ngân sách?"
+        }
+      ],
+      "example": "Which software category is best suited for creating a budget with numerical calculations?",
+      "exampleVi": "Loại phần mềm nào phù hợp nhất để lập ngân sách có tính toán số liệu?",
+      "moduleId": 4
+    },
+    {
+      "id": "f11",
+      "pattern": "[X] allows a user / you to [làm gì đó].",
+      "vi": "[X] cho phép người dùng / bạn [làm gì đó].",
+      "tip": "Cấu trúc 'allows [ai] to [làm gì]' xuất hiện rất nhiều để mô tả công dụng của phần mềm/thiết bị.",
+      "chunks": [
+        {
+          "en": "Which feature",
+          "vi": "Tính năng nào"
+        },
+        {
+          "en": "allows you to",
+          "vi": "cho phép bạn"
+        },
+        {
+          "en": "change the appearance of text?",
+          "vi": "thay đổi giao diện chữ?"
+        }
+      ],
+      "example": "Which feature of word processing software allows you to change the appearance of text, such as font, size, and color?",
+      "exampleVi": "Tính năng nào của phần mềm soạn thảo cho phép bạn đổi hình thức chữ như font, cỡ, màu sắc?",
+      "moduleId": 4
+    },
+    {
+      "id": "f12",
+      "pattern": "Which of the following best describes [X]?",
+      "vi": "Câu nào sau đây mô tả đúng nhất về [X]?",
+      "tip": "'best describes' = mô tả đúng nhất. Thường chọn câu giải thích đầy đủ và chính xác nhất.",
+      "chunks": [
+        {
+          "en": "Which one of the following",
+          "vi": "Câu nào sau đây"
+        },
+        {
+          "en": "best describes",
+          "vi": "mô tả đúng nhất"
+        },
+        {
+          "en": "the term hardware?",
+          "vi": "thuật ngữ phần cứng?"
+        }
+      ],
+      "example": "Which one of the following best describes the term hardware?",
+      "exampleVi": "Câu nào sau đây mô tả đúng nhất thuật ngữ phần cứng?",
+      "moduleId": 1
+    },
+    {
+      "id": "f13",
+      "pattern": "[X] refers to ____.",
+      "vi": "[X] đề cập đến / chỉ cái gì ____.",
+      "tip": "'refers to' = đề cập đến / có nghĩa là. Dùng để hỏi định nghĩa của khái niệm X.",
+      "chunks": [
+        {
+          "en": "Software documentation",
+          "vi": "Tài liệu phần mềm"
+        },
+        {
+          "en": "refers to",
+          "vi": "đề cập đến"
+        },
+        {
+          "en": "…",
+          "vi": "cái gì?"
+        }
+      ],
+      "example": "Software documentation refers to…",
+      "exampleVi": "Tài liệu phần mềm đề cập đến điều gì…",
+      "moduleId": 6
+    },
+    {
+      "id": "f14",
+      "pattern": "What is the primary advantage of [X] over [Y]?",
+      "vi": "Ưu điểm chính của [X] so với [Y] là gì?",
+      "tip": "'advantage' = ưu điểm/lợi thế; 'over Y' = so với Y.",
+      "chunks": [
+        {
+          "en": "What is the primary advantage",
+          "vi": "Ưu điểm chính là gì"
+        },
+        {
+          "en": "of solid-state drives (SSDs)",
+          "vi": "của ổ SSD"
+        },
+        {
+          "en": "over traditional HDDs?",
+          "vi": "so với ổ HDD truyền thống?"
+        }
+      ],
+      "example": "What is the primary advantage of solid-state drives (SSDs) over traditional hard disk drives (HDDs)?",
+      "exampleVi": "Ưu điểm chính của ổ SSD so với ổ HDD truyền thống là gì?",
+      "moduleId": 3
+    }
+  ],
+  "corePhrases": [
+    {
+      "id": "p1",
+      "cat": "question",
+      "en": "Which of the following",
+      "pos": "cụm hỏi",
+      "vi": "Cái nào / Câu nào sau đây",
+      "example": "Which of the following is a programming language?"
+    },
+    {
+      "id": "p2",
+      "cat": "question",
+      "en": "Stand for",
+      "pos": "v. phr.",
+      "vi": "Viết tắt của (cụm từ nào)",
+      "example": "What does PC stand for?"
+    },
+    {
+      "id": "p3",
+      "cat": "question",
+      "en": "Full form of",
+      "pos": "n. phr.",
+      "vi": "Dạng đầy đủ (tên gốc viết tắt) của",
+      "example": "What is the full form of GUI?"
+    },
+    {
+      "id": "p4",
+      "cat": "question",
+      "en": "Best definition of",
+      "pos": "n. phr.",
+      "vi": "Định nghĩa đúng nhất của",
+      "example": "What is the best definition of 'mouse pointer'?"
+    },
+    {
+      "id": "p5",
+      "cat": "question",
+      "en": "Difference between ... and ...",
+      "pos": "n. phr.",
+      "vi": "Sự khác biệt giữa ... và ...",
+      "example": "What is the difference between a router and a switch?"
+    },
+    {
+      "id": "p6",
+      "cat": "question",
+      "en": "Primary function / Main purpose",
+      "pos": "n. phr.",
+      "vi": "Chức năng chính / Mục đích chính",
+      "example": "What is the primary function of spreadsheet software?"
+    },
+    {
+      "id": "p7",
+      "cat": "question",
+      "en": "Refers to",
+      "pos": "v. phr.",
+      "vi": "Đề cập đến / Chỉ về",
+      "example": "What does 'debugging' refer to in programming?"
+    },
+    {
+      "id": "p8",
+      "cat": "question",
+      "en": "Is referred to as / Is called",
+      "pos": "v. phr.",
+      "vi": "Được gọi là",
+      "example": "Tape storage is referred to as sequential-access storage."
+    },
+    {
+      "id": "p9",
+      "cat": "question",
+      "en": "Closest meaning to",
+      "pos": "phr.",
+      "vi": "Có nghĩa gần nhất với",
+      "example": "The word 'built-in' has the closest meaning to integrated."
+    },
+    {
+      "id": "p10",
+      "cat": "question",
+      "en": "Best describes",
+      "pos": "v. phr.",
+      "vi": "Mô tả đúng nhất",
+      "example": "Which one of the following best describes the term hardware?"
+    },
+    {
+      "id": "p11",
+      "cat": "question",
+      "en": "All of the above / All of the mentioned",
+      "pos": "phr.",
+      "vi": "Tất cả các đáp án nêu trên",
+      "example": "Which of the following is a physical storage media? -> All of the mentioned."
+    },
+    {
+      "id": "p12",
+      "cat": "question",
+      "en": "None of the above",
+      "pos": "phr.",
+      "vi": "Không có đáp án nào ở trên đúng",
+      "example": "Choose 'None of the above' if A, B, C are all wrong."
+    },
+    {
+      "id": "p13",
+      "cat": "question",
+      "en": "Primary advantage",
+      "pos": "n. phr.",
+      "vi": "Ưu điểm / Lợi thế chính",
+      "example": "What is the primary advantage of using cloud services?"
+    },
+    {
+      "id": "p14",
+      "cat": "question",
+      "en": "Term used for",
+      "pos": "n. phr.",
+      "vi": "Thuật ngữ dùng để chỉ",
+      "example": "What is the term used for small programs written in Java?"
+    },
+    {
+      "id": "p15",
+      "cat": "question",
+      "en": "Best suited for",
+      "pos": "adj. phr.",
+      "vi": "Phù hợp nhất cho việc",
+      "example": "Which software is best suited for analyzing numerical data?"
+    },
+    {
+      "id": "p16",
+      "cat": "verb",
+      "en": "Allow [someone] to [do]",
+      "pos": "v. phr.",
+      "vi": "Cho phép [ai] làm [gì]",
+      "example": "Cookies allow a website to store information on a user's machine."
+    },
+    {
+      "id": "p17",
+      "cat": "verb",
+      "en": "Attach to / Connect to",
+      "pos": "v. phr.",
+      "vi": "Gắn vào / Kết nối với",
+      "example": "What are physical units that are attached to the PC?"
+    },
+    {
+      "id": "p18",
+      "cat": "verb",
+      "en": "Convert ... into ...",
+      "pos": "v. phr.",
+      "vi": "Chuyển đổi ... thành ...",
+      "example": "Speech recognition converts spoken words into usable data."
+    },
+    {
+      "id": "p19",
+      "cat": "verb",
+      "en": "Execute",
+      "pos": "v.",
+      "vi": "Thực thi / Chạy (lệnh, chương trình)",
+      "example": "The CPU executes program instructions."
+    },
+    {
+      "id": "p20",
+      "cat": "verb",
+      "en": "Coordinate",
+      "pos": "v.",
+      "vi": "Điều phối / Phối hợp",
+      "example": "Its function is to coordinate the activities of all the other units."
+    },
+    {
+      "id": "p21",
+      "cat": "verb",
+      "en": "Transfer / Transmit",
+      "pos": "v.",
+      "vi": "Truyền tải / Chuyển (dữ liệu, tiền)",
+      "example": "Clients can pay bills and transfer money from home."
+    },
+    {
+      "id": "p22",
+      "cat": "verb",
+      "en": "Store / Retain",
+      "pos": "v.",
+      "vi": "Lưu trữ / Giữ lại (dữ liệu)",
+      "example": "Data is retained in flash memory even without power."
+    },
+    {
+      "id": "p23",
+      "cat": "verb",
+      "en": "Retrieve",
+      "pos": "v.",
+      "vi": "Truy xuất / Lấy lại dữ liệu",
+      "example": "Database software stores data for easy retrieval."
+    },
+    {
+      "id": "p24",
+      "cat": "verb",
+      "en": "Manage / Control",
+      "pos": "v.",
+      "vi": "Quản lý / Điều khiển",
+      "example": "An operating system manages hardware and memory."
+    },
+    {
+      "id": "p25",
+      "cat": "verb",
+      "en": "Perform tasks",
+      "pos": "v. phr.",
+      "vi": "Thực hiện các tác vụ / công việc",
+      "example": "Software is a set of programs used to perform different tasks."
+    },
+    {
+      "id": "p26",
+      "cat": "verb",
+      "en": "Prevent ... from ...",
+      "pos": "v. phr.",
+      "vi": "Ngăn chặn ... khỏi ...",
+      "example": "A firewall prevents unauthorized external access to a system."
+    },
+    {
+      "id": "p27",
+      "cat": "verb",
+      "en": "Plug in / Unplug",
+      "pos": "v. phr.",
+      "vi": "Cắm điện / Rút phích cắm",
+      "example": "The projector isn't working because it isn't plugged in."
+    },
+    {
+      "id": "p28",
+      "cat": "verb",
+      "en": "Run out of",
+      "pos": "v. phr.",
+      "vi": "Hết / Cạn kiệt (mực, pin...)",
+      "example": "The printer has run out of ink."
+    },
+    {
+      "id": "p29",
+      "cat": "verb",
+      "en": "Pull out",
+      "pos": "v. phr.",
+      "vi": "Rút ra (phích cắm)",
+      "example": "I turned off the photocopier and pulled out the plug."
+    },
+    {
+      "id": "p30",
+      "cat": "verb",
+      "en": "Alter / Modify / Enhance",
+      "pos": "v.",
+      "vi": "Thay đổi / Chỉnh sửa / Nâng cao",
+      "example": "Open source allows programmers to alter and change the code."
+    },
+    {
+      "id": "p31",
+      "cat": "verb",
+      "en": "Instruct",
+      "pos": "v.",
+      "vi": "Chỉ dẫn / Ra lệnh cho",
+      "example": "Software instructs the computer hardware what to do."
+    },
+    {
+      "id": "p32",
+      "cat": "verb",
+      "en": "Display / Render",
+      "pos": "v.",
+      "vi": "Hiển thị / Kết xuất (trang web, ảnh)",
+      "example": "A web browser reads an HTML page and renders it."
+    },
+    {
+      "id": "p33",
+      "cat": "verb",
+      "en": "Exchange",
+      "pos": "v.",
+      "vi": "Trao đổi (tin nhắn, dữ liệu)",
+      "example": "E-mail is a method of exchanging messages via electronic devices."
+    },
+    {
+      "id": "p34",
+      "cat": "verb",
+      "en": "Forward (packets)",
+      "pos": "v.",
+      "vi": "Chuyển tiếp (gói tin)",
+      "example": "A router forwards data packets between networks."
+    },
+    {
+      "id": "p35",
+      "cat": "verb",
+      "en": "Protect ... from ...",
+      "pos": "v. phr.",
+      "vi": "Bảo vệ ... khỏi ...",
+      "example": "Antivirus software protects a computer from malware."
+    },
+    {
+      "id": "p36",
+      "cat": "adj",
+      "en": "Physical",
+      "pos": "adj.",
+      "vi": "Vật lý (nhìn thấy, chạm vào được)",
+      "example": "Hardware includes the physical components of a computer system."
+    },
+    {
+      "id": "p37",
+      "cat": "adj",
+      "en": "Temporary / Temporarily",
+      "pos": "adj. / adv.",
+      "vi": "Tạm thời",
+      "example": "The clipboard temporarily stores copied or cut data."
+    },
+    {
+      "id": "p38",
+      "cat": "adj",
+      "en": "Essential",
+      "pos": "adj.",
+      "vi": "Thiết yếu / Rất quan trọng",
+      "example": "Computers have become an essential part of our lives."
+    },
+    {
+      "id": "p39",
+      "cat": "adj",
+      "en": "Influential",
+      "pos": "adj.",
+      "vi": "Có ảnh hưởng / Quan trọng nhất",
+      "example": "The CPU is the most influential component."
+    },
+    {
+      "id": "p40",
+      "cat": "adj",
+      "en": "Integrated / Built-in",
+      "pos": "adj.",
+      "vi": "Tích hợp sẵn bên trong",
+      "example": "Mobiles let you make video calls with a built-in camera."
+    },
+    {
+      "id": "p41",
+      "cat": "adj",
+      "en": "Portable",
+      "pos": "adj.",
+      "vi": "Di động / Nhỏ gọn mang theo được",
+      "example": "A flash drive is a portable storage device."
+    },
+    {
+      "id": "p42",
+      "cat": "adj",
+      "en": "Reliability",
+      "pos": "n.",
+      "vi": "Độ tin cậy / Độ bền",
+      "example": "Mean time to failure is a measure of reliability of a disk."
+    },
+    {
+      "id": "p43",
+      "cat": "adj",
+      "en": "Predefined",
+      "pos": "adj.",
+      "vi": "Được định nghĩa sẵn / Tạo sẵn",
+      "example": "A template is a predefined document format."
+    },
+    {
+      "id": "p44",
+      "cat": "adj",
+      "en": "Structured",
+      "pos": "adj.",
+      "vi": "Có cấu trúc / Có tổ chức",
+      "example": "Databases store large amounts of structured data."
+    },
+    {
+      "id": "p45",
+      "cat": "adj",
+      "en": "Unauthorized / Illegal",
+      "pos": "adj.",
+      "vi": "Trái phép / Bất hợp pháp",
+      "example": "A hacker obtains illegal or unauthorized access to data."
+    },
+    {
+      "id": "p46",
+      "cat": "adj",
+      "en": "Numerical",
+      "pos": "adj.",
+      "vi": "Thuộc về số / Dữ liệu số",
+      "example": "Spreadsheets manage numerical data and calculations."
+    },
+    {
+      "id": "p47",
+      "cat": "adj",
+      "en": "Visual",
+      "pos": "adj.",
+      "vi": "Trực quan (nhìn bằng mắt)",
+      "example": "Charts display data visually for better understanding."
+    },
+    {
+      "id": "p48",
+      "cat": "adj",
+      "en": "Simultaneously",
+      "pos": "adv.",
+      "vi": "Đồng thời / Cùng một lúc",
+      "example": "In multithreaded programming, processes run simultaneously."
+    },
+    {
+      "id": "p49",
+      "cat": "adj",
+      "en": "Independently",
+      "pos": "adv.",
+      "vi": "Một cách độc lập (tự chạy)",
+      "example": "A worm can run independently without a host program."
+    },
+    {
+      "id": "p50",
+      "cat": "adj",
+      "en": "Scalable / Scalability",
+      "pos": "adj. / n.",
+      "vi": "Có thể mở rộng / Khả năng mở rộng",
+      "example": "Cloud services offer cost-effectiveness and scalability."
+    },
+    {
+      "id": "p51",
+      "cat": "grammar",
+      "en": "Because",
+      "pos": "conj.",
+      "vi": "Bởi vì (chỉ nguyên nhân)",
+      "example": "I enjoy design software because it allows me to create visuals."
+    },
+    {
+      "id": "p52",
+      "cat": "grammar",
+      "en": "However",
+      "pos": "adv.",
+      "vi": "Tuy nhiên (chỉ sự tương phản)",
+      "example": "HDDs are cheap; however, SSDs are much faster."
+    },
+    {
+      "id": "p53",
+      "cat": "grammar",
+      "en": "While",
+      "pos": "conj.",
+      "vi": "Trong khi (dùng để đối chiếu A với B)",
+      "example": "A file is a unit of data, while a folder is a container for files."
+    },
+    {
+      "id": "p54",
+      "cat": "grammar",
+      "en": "Such as",
+      "pos": "phr.",
+      "vi": "Chẳng hạn như / Ví dụ như",
+      "example": "With sites such as Google and Wikipedia, you find info fast."
+    },
+    {
+      "id": "p55",
+      "cat": "grammar",
+      "en": "Without",
+      "pos": "prep.",
+      "vi": "Mà không có / Không cần",
+      "example": "Compatible means working together without modification."
+    },
+    {
+      "id": "p56",
+      "cat": "grammar",
+      "en": "In case",
+      "pos": "conj.",
+      "vi": "Phòng trường hợp / Đề phòng khi",
+      "example": "Back up data in case the original disk is damaged."
+    },
+    {
+      "id": "p57",
+      "cat": "grammar",
+      "en": "Consist of",
+      "pos": "v. phr.",
+      "vi": "Bao gồm / Gồm có",
+      "example": "A font consists of three elements: typeface, style, and size."
+    },
+    {
+      "id": "p58",
+      "cat": "grammar",
+      "en": "Commonly",
+      "pos": "adv.",
+      "vi": "Thường được / Phổ biến",
+      "example": "Python is a commonly used language for data analysis."
+    },
+    {
+      "id": "p59",
+      "cat": "grammar",
+      "en": "Compared to",
+      "pos": "phr.",
+      "vi": "So với",
+      "example": "What can interactive games do compared to regular games?"
+    },
+    {
+      "id": "p60",
+      "cat": "grammar",
+      "en": "Intersection of",
+      "pos": "n. phr.",
+      "vi": "Giao điểm của (hàng và cột)",
+      "example": "A cell is the intersection of a row and a column."
+    }
+  ],
+  "sentencePuzzles": [
+    {
+      "qid": "m1-q1",
+      "moduleId": 1,
+      "chunks": [
+        {
+          "en": "How can",
+          "vi": "Làm thế nào"
+        },
+        {
+          "en": "computer",
+          "vi": "máy tính"
+        },
+        {
+          "en": "become",
+          "vi": "trở nên"
+        },
+        {
+          "en": "miraculous?",
+          "vi": "kỳ diệu?"
+        }
+      ],
+      "viTokens": [
+        "Làm thế nào",
+        "máy tính",
+        "có thể trở nên",
+        "kỳ diệu?"
+      ]
+    },
+    {
+      "qid": "m1-q5",
+      "moduleId": 1,
+      "chunks": [
+        {
+          "en": "What are",
+          "vi": "Là gì"
+        },
+        {
+          "en": "physical units",
+          "vi": "các đơn vị vật lý"
+        },
+        {
+          "en": "that attached to",
+          "vi": "được gắn vào"
+        },
+        {
+          "en": "the PC?",
+          "vi": "máy tính (PC)?"
+        }
+      ],
+      "viTokens": [
+        "Các đơn vị vật lý",
+        "được gắn vào",
+        "máy tính (PC)",
+        "là gì?"
+      ]
+    },
+    {
+      "qid": "m1-q16",
+      "moduleId": 1,
+      "chunks": [
+        {
+          "en": "What is",
+          "vi": "Là gì"
+        },
+        {
+          "en": "a collection of",
+          "vi": "một tập hợp gồm"
+        },
+        {
+          "en": "eight bits",
+          "vi": "tám bit"
+        },
+        {
+          "en": "called?",
+          "vi": "được gọi là?"
+        }
+      ],
+      "viTokens": [
+        "Một tập hợp gồm",
+        "tám bit",
+        "được gọi là",
+        "gì?"
+      ]
+    },
+    {
+      "qid": "m1-q30",
+      "moduleId": 1,
+      "chunks": [
+        {
+          "en": "The main purpose of RAM",
+          "vi": "Mục đích chính của RAM"
+        },
+        {
+          "en": "is",
+          "vi": "là"
+        },
+        {
+          "en": "to provide",
+          "vi": "cung cấp"
+        },
+        {
+          "en": "a temporary storage area",
+          "vi": "vùng lưu trữ tạm thời"
+        }
+      ],
+      "viTokens": [
+        "Mục đích chính của RAM",
+        "là",
+        "cung cấp",
+        "vùng lưu trữ tạm thời."
+      ]
+    },
+    {
+      "qid": "m1-q37",
+      "moduleId": 1,
+      "chunks": [
+        {
+          "en": "Which one of the following",
+          "vi": "Cái nào sau đây"
+        },
+        {
+          "en": "is not",
+          "vi": "KHÔNG phải là"
+        },
+        {
+          "en": "an operating system?",
+          "vi": "một hệ điều hành?"
+        }
+      ],
+      "viTokens": [
+        "Cái nào sau đây",
+        "KHÔNG phải là",
+        "một hệ điều hành?"
+      ]
+    },
+    {
+      "qid": "m2-q3",
+      "moduleId": 2,
+      "chunks": [
+        {
+          "en": "What is",
+          "vi": "Là gì"
+        },
+        {
+          "en": "the best definition of",
+          "vi": "định nghĩa đúng nhất của"
+        },
+        {
+          "en": "'input device'?",
+          "vi": "'thiết bị đầu vào'?"
+        }
+      ],
+      "viTokens": [
+        "Định nghĩa đúng nhất của",
+        "'thiết bị đầu vào'",
+        "là gì?"
+      ]
+    },
+    {
+      "qid": "m2-q4",
+      "moduleId": 2,
+      "chunks": [
+        {
+          "en": "What is",
+          "vi": "Là gì"
+        },
+        {
+          "en": "the best definition of",
+          "vi": "định nghĩa đúng nhất của"
+        },
+        {
+          "en": "'speech recognition'?",
+          "vi": "'nhận dạng giọng nói'?"
+        }
+      ],
+      "viTokens": [
+        "Định nghĩa đúng nhất của",
+        "'nhận dạng giọng nói'",
+        "là gì?"
+      ]
+    },
+    {
+      "qid": "m2-q18",
+      "moduleId": 2,
+      "chunks": [
+        {
+          "en": "Switch off",
+          "vi": "Hãy tắt"
+        },
+        {
+          "en": "your computer,",
+          "vi": "máy tính của bạn,"
+        },
+        {
+          "en": "and unplug it",
+          "vi": "và rút phích cắm nó"
+        },
+        {
+          "en": "from the wall socket.",
+          "vi": "khỏi ổ điện trên tường."
+        }
+      ],
+      "viTokens": [
+        "Hãy tắt",
+        "máy tính của bạn,",
+        "và rút phích cắm nó",
+        "khỏi ổ điện trên tường."
+      ]
+    },
+    {
+      "qid": "m2-q26",
+      "moduleId": 2,
+      "chunks": [
+        {
+          "en": "Which of the following groups",
+          "vi": "Nhóm nào sau đây"
+        },
+        {
+          "en": "are only",
+          "vi": "chỉ gồm toàn"
+        },
+        {
+          "en": "input devices?",
+          "vi": "các thiết bị đầu vào?"
+        }
+      ],
+      "viTokens": [
+        "Nhóm nào sau đây",
+        "chỉ gồm toàn",
+        "các thiết bị đầu vào?"
+      ]
+    },
+    {
+      "qid": "m2-q38",
+      "moduleId": 2,
+      "chunks": [
+        {
+          "en": "What does LCD",
+          "vi": "Chữ LCD"
+        },
+        {
+          "en": "stand for",
+          "vi": "viết tắt của cụm từ nào"
+        },
+        {
+          "en": "in the term 'LCD TV'?",
+          "vi": "trong thuật ngữ 'LCD TV'?"
+        }
+      ],
+      "viTokens": [
+        "Chữ LCD",
+        "viết tắt của từ nào",
+        "trong thuật ngữ 'LCD TV'?"
+      ]
+    },
+    {
+      "qid": "m3-q2",
+      "moduleId": 3,
+      "chunks": [
+        {
+          "en": "The ____",
+          "vi": "Bộ nhớ ____"
+        },
+        {
+          "en": "is the fastest and most costly",
+          "vi": "là nhanh nhất và đắt nhất"
+        },
+        {
+          "en": "form of storage,",
+          "vi": "trong các dạng lưu trữ,"
+        },
+        {
+          "en": "which is relatively small.",
+          "vi": "có dung lượng tương đối nhỏ."
+        }
+      ],
+      "viTokens": [
+        "Bộ nhớ ____",
+        "là dạng lưu trữ",
+        "nhanh nhất và đắt nhất,",
+        "dung lượng tương đối nhỏ."
+      ]
+    },
+    {
+      "qid": "m3-q12",
+      "moduleId": 3,
+      "chunks": [
+        {
+          "en": "What is",
+          "vi": "Là gì"
+        },
+        {
+          "en": "the difference between",
+          "vi": "sự khác biệt giữa"
+        },
+        {
+          "en": "flash memory",
+          "vi": "bộ nhớ flash"
+        },
+        {
+          "en": "and main memory?",
+          "vi": "và bộ nhớ chính?"
+        }
+      ],
+      "viTokens": [
+        "Sự khác biệt giữa",
+        "bộ nhớ flash",
+        "và bộ nhớ chính",
+        "là gì?"
+      ]
+    },
+    {
+      "qid": "m3-q19",
+      "moduleId": 3,
+      "chunks": [
+        {
+          "en": "Which of the following",
+          "vi": "Cái nào sau đây"
+        },
+        {
+          "en": "is a measure of",
+          "vi": "là thước đo của"
+        },
+        {
+          "en": "reliability of a disk?",
+          "vi": "độ tin cậy của ổ đĩa?"
+        }
+      ],
+      "viTokens": [
+        "Cái nào sau đây",
+        "là thước đo",
+        "độ tin cậy của ổ đĩa?"
+      ]
+    },
+    {
+      "qid": "m3-q34",
+      "moduleId": 3,
+      "chunks": [
+        {
+          "en": "Which term",
+          "vi": "Thuật ngữ nào"
+        },
+        {
+          "en": "refers to",
+          "vi": "đề cập đến"
+        },
+        {
+          "en": "the amount of data",
+          "vi": "lượng dữ liệu"
+        },
+        {
+          "en": "a storage device can hold?",
+          "vi": "mà thiết bị lưu trữ chứa được?"
+        }
+      ],
+      "viTokens": [
+        "Thuật ngữ nào",
+        "chỉ lượng dữ liệu",
+        "mà thiết bị lưu trữ",
+        "có thể chứa?"
+      ]
+    },
+    {
+      "qid": "m3-q37",
+      "moduleId": 3,
+      "chunks": [
+        {
+          "en": "What is the primary advantage",
+          "vi": "Ưu điểm chính là gì"
+        },
+        {
+          "en": "of solid-state drives (SSDs)",
+          "vi": "của ổ đĩa thể rắn (SSD)"
+        },
+        {
+          "en": "over traditional HDDs?",
+          "vi": "so với ổ cứng HDD truyền thống?"
+        }
+      ],
+      "viTokens": [
+        "Ưu điểm chính của",
+        "ổ đĩa thể rắn (SSD)",
+        "so với ổ HDD truyền thống",
+        "là gì?"
+      ]
+    },
+    {
+      "qid": "m4-q1",
+      "moduleId": 4,
+      "chunks": [
+        {
+          "en": "What is",
+          "vi": "Là gì"
+        },
+        {
+          "en": "the primary function of",
+          "vi": "chức năng chính của"
+        },
+        {
+          "en": "word processing software?",
+          "vi": "phần mềm xử lý văn bản?"
+        }
+      ],
+      "viTokens": [
+        "Chức năng chính của",
+        "phần mềm xử lý văn bản",
+        "là gì?"
+      ]
+    },
+    {
+      "qid": "m4-q7",
+      "moduleId": 4,
+      "chunks": [
+        {
+          "en": "In spreadsheet software,",
+          "vi": "Trong phần mềm bảng tính,"
+        },
+        {
+          "en": "what do you call",
+          "vi": "bạn gọi cái gì là"
+        },
+        {
+          "en": "the intersection of",
+          "vi": "giao điểm của"
+        },
+        {
+          "en": "a row and a column?",
+          "vi": "một hàng và một cột?"
+        }
+      ],
+      "viTokens": [
+        "Trong phần mềm bảng tính,",
+        "giao điểm của",
+        "một hàng và một cột",
+        "được gọi là gì?"
+      ]
+    },
+    {
+      "qid": "m4-q15",
+      "moduleId": 4,
+      "chunks": [
+        {
+          "en": "What is",
+          "vi": "Là gì"
+        },
+        {
+          "en": "the purpose of",
+          "vi": "mục đích của"
+        },
+        {
+          "en": "speaker notes",
+          "vi": "ghi chú diễn giả"
+        },
+        {
+          "en": "in presentation software?",
+          "vi": "trong phần mềm trình chiếu?"
+        }
+      ],
+      "viTokens": [
+        "Mục đích của",
+        "ghi chú diễn giả",
+        "trong phần mềm trình chiếu",
+        "là gì?"
+      ]
+    },
+    {
+      "qid": "m4-q22",
+      "moduleId": 4,
+      "chunks": [
+        {
+          "en": "Which function",
+          "vi": "Hàm nào"
+        },
+        {
+          "en": "allows you to find",
+          "vi": "cho phép bạn tìm"
+        },
+        {
+          "en": "the highest value",
+          "vi": "giá trị lớn nhất"
+        },
+        {
+          "en": "in a range of cells?",
+          "vi": "trong một vùng các ô?"
+        }
+      ],
+      "viTokens": [
+        "Hàm nào",
+        "cho phép bạn tìm",
+        "giá trị lớn nhất",
+        "trong một vùng ô?"
+      ]
+    },
+    {
+      "qid": "m4-q35",
+      "moduleId": 4,
+      "chunks": [
+        {
+          "en": "What is",
+          "vi": "Là gì"
+        },
+        {
+          "en": "the purpose of",
+          "vi": "mục đích của"
+        },
+        {
+          "en": "the 'clipboard'",
+          "vi": "'bảng nhớ tạm'"
+        },
+        {
+          "en": "in a computing context?",
+          "vi": "trong ngữ cảnh máy tính?"
+        }
+      ],
+      "viTokens": [
+        "Mục đích của",
+        "'bảng nhớ tạm' (clipboard)",
+        "trong máy tính",
+        "là gì?"
+      ]
+    },
+    {
+      "qid": "m5-q6",
+      "moduleId": 5,
+      "chunks": [
+        {
+          "en": "Putting files",
+          "vi": "Đưa các tệp"
+        },
+        {
+          "en": "to the server",
+          "vi": "lên máy chủ"
+        },
+        {
+          "en": "from the computer",
+          "vi": "từ máy tính"
+        },
+        {
+          "en": "is?",
+          "vi": "gọi là gì?"
+        }
+      ],
+      "viTokens": [
+        "Việc đưa tệp",
+        "từ máy tính",
+        "lên máy chủ",
+        "gọi là gì?"
+      ]
+    },
+    {
+      "qid": "m5-q14",
+      "moduleId": 5,
+      "chunks": [
+        {
+          "en": "Why is",
+          "vi": "Tại sao"
+        },
+        {
+          "en": "the IP address",
+          "vi": "địa chỉ IP"
+        },
+        {
+          "en": "of a computer",
+          "vi": "của một máy tính"
+        },
+        {
+          "en": "required?",
+          "vi": "lại cần thiết (bắt buộc)?"
+        }
+      ],
+      "viTokens": [
+        "Tại sao",
+        "địa chỉ IP",
+        "của máy tính",
+        "lại cần thiết?"
+      ]
+    },
+    {
+      "qid": "m5-q19",
+      "moduleId": 5,
+      "chunks": [
+        {
+          "en": "Which of the following",
+          "vi": "Cái nào sau đây"
+        },
+        {
+          "en": "is defined as",
+          "vi": "được định nghĩa là"
+        },
+        {
+          "en": "an attempt to steal, spy, or damage",
+          "vi": "nỗ lực đánh cắp, theo dõi hoặc phá hoại"
+        },
+        {
+          "en": "computer systems?",
+          "vi": "hệ thống máy tính?"
+        }
+      ],
+      "viTokens": [
+        "Cái nào sau đây",
+        "được định nghĩa là",
+        "nỗ lực đánh cắp, theo dõi, phá hoại",
+        "hệ thống máy tính?"
+      ]
+    },
+    {
+      "qid": "m5-q28",
+      "moduleId": 5,
+      "chunks": [
+        {
+          "en": "Which of the following",
+          "vi": "Công cụ nào sau đây"
+        },
+        {
+          "en": "is used to read",
+          "vi": "dùng để đọc"
+        },
+        {
+          "en": "a HTML page",
+          "vi": "một trang HTML"
+        },
+        {
+          "en": "and render it?",
+          "vi": "và hiển thị nó?"
+        }
+      ],
+      "viTokens": [
+        "Công cụ nào sau đây",
+        "dùng để đọc",
+        "trang HTML",
+        "và hiển thị nó?"
+      ]
+    },
+    {
+      "qid": "m5-q38",
+      "moduleId": 5,
+      "chunks": [
+        {
+          "en": "Someone is trying to",
+          "vi": "Ai đó đang cố gắng"
+        },
+        {
+          "en": "illegally ____",
+          "vi": "____ trái phép"
+        },
+        {
+          "en": "your computer system",
+          "vi": "vào hệ thống máy tính của bạn"
+        },
+        {
+          "en": "to steal your data.",
+          "vi": "để đánh cắp dữ liệu."
+        }
+      ],
+      "viTokens": [
+        "Ai đó đang cố gắng",
+        "____ trái phép",
+        "vào hệ thống máy tính",
+        "để đánh cắp dữ liệu."
+      ]
+    },
+    {
+      "qid": "m6-q1",
+      "moduleId": 6,
+      "chunks": [
+        {
+          "en": "Software documentation",
+          "vi": "Tài liệu phần mềm"
+        },
+        {
+          "en": "refers to…",
+          "vi": "đề cập đến điều gì…"
+        }
+      ],
+      "viTokens": [
+        "Tài liệu phần mềm",
+        "(software documentation)",
+        "đề cập đến",
+        "điều gì?"
+      ]
+    },
+    {
+      "qid": "m6-q10",
+      "moduleId": 6,
+      "chunks": [
+        {
+          "en": "What is",
+          "vi": "Là gì"
+        },
+        {
+          "en": "the best definition of",
+          "vi": "định nghĩa đúng nhất của"
+        },
+        {
+          "en": "'open source'?",
+          "vi": "'mã nguồn mở'?"
+        }
+      ],
+      "viTokens": [
+        "Định nghĩa đúng nhất của",
+        "'open source' (mã nguồn mở)",
+        "là gì?"
+      ]
+    },
+    {
+      "qid": "m6-q23",
+      "moduleId": 6,
+      "chunks": [
+        {
+          "en": "The process of",
+          "vi": "Quá trình"
+        },
+        {
+          "en": "finding errors/bugs",
+          "vi": "tìm kiếm lỗi"
+        },
+        {
+          "en": "in the software program",
+          "vi": "trong chương trình phần mềm"
+        },
+        {
+          "en": "is called",
+          "vi": "được gọi là"
+        }
+      ],
+      "viTokens": [
+        "Quá trình",
+        "tìm kiếm lỗi",
+        "trong chương trình phần mềm",
+        "được gọi là gì?"
+      ]
+    },
+    {
+      "qid": "m6-q30",
+      "moduleId": 6,
+      "chunks": [
+        {
+          "en": "____ a photograph",
+          "vi": "____ một bức ảnh"
+        },
+        {
+          "en": "means",
+          "vi": "có nghĩa là"
+        },
+        {
+          "en": "cutting out the parts",
+          "vi": "cắt bỏ những phần"
+        },
+        {
+          "en": "you don't need.",
+          "vi": "mà bạn không cần."
+        }
+      ],
+      "viTokens": [
+        "____ một bức ảnh",
+        "có nghĩa là",
+        "cắt bỏ những phần",
+        "bạn không cần."
+      ]
+    },
+    {
+      "qid": "m6-q40",
+      "moduleId": 6,
+      "chunks": [
+        {
+          "en": "Which of the following",
+          "vi": "Phần mềm nào sau đây"
+        },
+        {
+          "en": "is an example of",
+          "vi": "là một ví dụ của"
+        },
+        {
+          "en": "open source software?",
+          "vi": "phần mềm mã nguồn mở?"
+        }
+      ],
+      "viTokens": [
+        "Phần mềm nào sau đây",
+        "là một ví dụ của",
+        "phần mềm mã nguồn mở?"
+      ]
+    },
+    {
+      "qid": "m7-q3",
+      "moduleId": 7,
+      "chunks": [
+        {
+          "en": "What software",
+          "vi": "Phần mềm nào"
+        },
+        {
+          "en": "is used to convert",
+          "vi": "được dùng để chuyển đổi"
+        },
+        {
+          "en": "source code",
+          "vi": "mã nguồn"
+        },
+        {
+          "en": "into machine code?",
+          "vi": "thành mã máy?"
+        }
+      ],
+      "viTokens": [
+        "Phần mềm nào",
+        "dùng để chuyển đổi",
+        "mã nguồn",
+        "thành mã máy?"
+      ]
+    },
+    {
+      "qid": "m7-q10",
+      "moduleId": 7,
+      "chunks": [
+        {
+          "en": "Which of the following",
+          "vi": "Ngôn ngữ nào sau đây"
+        },
+        {
+          "en": "is NOT",
+          "vi": "KHÔNG phải là"
+        },
+        {
+          "en": "a high-level",
+          "vi": "bậc cao"
+        },
+        {
+          "en": "programming language?",
+          "vi": "ngôn ngữ lập trình?"
+        }
+      ],
+      "viTokens": [
+        "Ngôn ngữ nào sau đây",
+        "KHÔNG phải là",
+        "ngôn ngữ lập trình",
+        "bậc cao?"
+      ]
+    },
+    {
+      "qid": "m7-q14",
+      "moduleId": 7,
+      "chunks": [
+        {
+          "en": "What is",
+          "vi": "Là gì"
+        },
+        {
+          "en": "the purpose of a loop",
+          "vi": "mục đích của vòng lặp"
+        },
+        {
+          "en": "in programming?",
+          "vi": "trong lập trình?"
+        }
+      ],
+      "viTokens": [
+        "Mục đích của vòng lặp",
+        "trong lập trình",
+        "là gì?"
+      ]
+    },
+    {
+      "qid": "m7-q27",
+      "moduleId": 7,
+      "chunks": [
+        {
+          "en": "Which data structure",
+          "vi": "Cấu trúc dữ liệu nào"
+        },
+        {
+          "en": "is used for implementing",
+          "vi": "dùng để triển khai"
+        },
+        {
+          "en": "a Last-In-First-Out (LIFO)",
+          "vi": "nguyên tắc Vào sau - Ra trước (LIFO)?"
+        }
+      ],
+      "viTokens": [
+        "Cấu trúc dữ liệu nào",
+        "dùng để triển khai",
+        "nguyên tắc LIFO (Vào sau ra trước)?"
+      ]
+    },
+    {
+      "qid": "m7-q34",
+      "moduleId": 7,
+      "chunks": [
+        {
+          "en": "The step by step",
+          "vi": "Quy trình từng bước"
+        },
+        {
+          "en": "procedure",
+          "vi": "thực hiện"
+        },
+        {
+          "en": "for solving a problem…",
+          "vi": "để giải quyết một bài toán…"
+        }
+      ],
+      "viTokens": [
+        "Quy trình từng bước",
+        "để giải quyết",
+        "một bài toán",
+        "được gọi là gì?"
+      ]
+    },
+    {
+      "qid": "m8-q6",
+      "moduleId": 8,
+      "chunks": [
+        {
+          "en": "Which device",
+          "vi": "Thiết bị nào"
+        },
+        {
+          "en": "forwards data packets",
+          "vi": "chuyển tiếp các gói dữ liệu"
+        },
+        {
+          "en": "between networks",
+          "vi": "giữa các mạng"
+        },
+        {
+          "en": "by using routing information?",
+          "vi": "dựa vào thông tin định tuyến?"
+        }
+      ],
+      "viTokens": [
+        "Thiết bị nào",
+        "chuyển tiếp gói dữ liệu",
+        "giữa các mạng",
+        "bằng thông tin định tuyến?"
+      ]
+    },
+    {
+      "qid": "m8-q8",
+      "moduleId": 8,
+      "chunks": [
+        {
+          "en": "Which software",
+          "vi": "Phần mềm nào"
+        },
+        {
+          "en": "prevents",
+          "vi": "ngăn chặn"
+        },
+        {
+          "en": "the external access",
+          "vi": "truy cập từ bên ngoài"
+        },
+        {
+          "en": "to a system?",
+          "vi": "vào hệ thống?"
+        }
+      ],
+      "viTokens": [
+        "Phần mềm nào",
+        "ngăn chặn",
+        "truy cập bên ngoài",
+        "vào hệ thống?"
+      ]
+    },
+    {
+      "qid": "m8-q12",
+      "moduleId": 8,
+      "chunks": [
+        {
+          "en": "Which of the following",
+          "vi": "Điều nào sau đây"
+        },
+        {
+          "en": "is NOT a key characteristic",
+          "vi": "KHÔNG phải đặc điểm chính"
+        },
+        {
+          "en": "of cloud computing?",
+          "vi": "của điện toán đám mây?"
+        }
+      ],
+      "viTokens": [
+        "Điều nào sau đây",
+        "KHÔNG phải đặc điểm chính",
+        "của điện toán đám mây?"
+      ]
+    },
+    {
+      "qid": "m8-q24",
+      "moduleId": 8,
+      "chunks": [
+        {
+          "en": "What is",
+          "vi": "Là gì"
+        },
+        {
+          "en": "the difference between",
+          "vi": "sự khác biệt giữa"
+        },
+        {
+          "en": "a virus",
+          "vi": "một virus"
+        },
+        {
+          "en": "and a worm?",
+          "vi": "và một sâu máy tính (worm)?"
+        }
+      ],
+      "viTokens": [
+        "Sự khác biệt giữa",
+        "virus",
+        "và sâu máy tính (worm)",
+        "là gì?"
+      ]
+    },
+    {
+      "qid": "m8-q33",
+      "moduleId": 8,
+      "chunks": [
+        {
+          "en": "What is",
+          "vi": "Là gì"
+        },
+        {
+          "en": "the difference between",
+          "vi": "sự khác biệt giữa"
+        },
+        {
+          "en": "a router",
+          "vi": "bộ định tuyến (router)"
+        },
+        {
+          "en": "and a switch?",
+          "vi": "và bộ chuyển mạch (switch)?"
+        }
+      ],
+      "viTokens": [
+        "Sự khác biệt giữa",
+        "router (bộ định tuyến)",
+        "và switch (bộ chuyển mạch)",
+        "là gì?"
+      ]
+    }
   ]
 };

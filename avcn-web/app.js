@@ -2723,10 +2723,178 @@
     { passive: true }
   );
 
+  // =========================
+  // LIVE REAL-TIME ONLINE COUNTER (MQTT over WSS)
+  // =========================
+  function initLivePresence() {
+    const pill = document.getElementById("online-pill");
+    const countEl = document.getElementById("online-count-text");
+    if (!pill || !countEl) return;
+
+    const TOPIC_PREFIX = "baone2204/avcn/presence/";
+    const TTL_MS = 65000;
+    const HEARTBEAT_MS = 20000;
+
+    let sessionId = "";
+    try {
+      sessionId = sessionStorage.getItem("avcn_presence_sid") || "";
+      if (!sessionId) {
+        sessionId = "u_" + Math.random().toString(36).slice(2, 10) + "_" + Date.now().toString(36);
+        sessionStorage.setItem("avcn_presence_sid", sessionId);
+      }
+    } catch {
+      sessionId = "u_" + Math.random().toString(36).slice(2, 10);
+    }
+
+    const myTopic = TOPIC_PREFIX + sessionId;
+    const onlinePeers = new Map();
+    let mqttClient = null;
+    let isConnected = false;
+
+    function setPillState(mode, text) {
+      pill.classList.remove("is-connecting", "is-offline");
+      if (mode === "connecting") pill.classList.add("is-connecting");
+      else if (mode === "offline") pill.classList.add("is-offline");
+      countEl.textContent = text;
+    }
+
+    function pruneAndRenderCount() {
+      if (!isConnected) return;
+      const now = Date.now();
+      for (const [sid, ts] of onlinePeers.entries()) {
+        if (now - ts > TTL_MS) onlinePeers.delete(sid);
+      }
+      onlinePeers.set(sessionId, now);
+      const count = Math.max(1, onlinePeers.size);
+      setPillState("online", `${count} đang online`);
+    }
+
+    pill.addEventListener("click", () => {
+      if (isConnected) {
+        showToast(`🟢 Hiện có ${Math.max(1, onlinePeers.size)} người đang mở web AVCN cùng lúc.`);
+      } else {
+        showToast("⚪ Bộ đếm online cần kết nối Internet (hoặc thử tải lại trang).");
+      }
+    });
+
+    function loadScript(src) {
+      return new Promise((resolve, reject) => {
+        if (window.mqtt) return resolve();
+        const s = document.createElement("script");
+        s.src = src;
+        s.async = true;
+        s.onload = () => (window.mqtt ? resolve() : reject(new Error("mqtt missing")));
+        s.onerror = reject;
+        document.head.appendChild(s);
+      });
+    }
+
+    function startClient() {
+      try {
+        mqttClient = window.mqtt.connect("wss://broker.emqx.io:8084/mqtt", {
+          clientId: "avcn_" + sessionId,
+          clean: true,
+          connectTimeout: 8000,
+          reconnectPeriod: 10000,
+          keepalive: 30,
+          will: {
+            topic: myTopic,
+            payload: "",
+            qos: 0,
+            retain: true,
+          },
+        });
+      } catch {
+        setPillState("offline", "Offline");
+        return;
+      }
+
+      const sendHeartbeat = () => {
+        if (!mqttClient || !mqttClient.connected) return;
+        mqttClient.publish(myTopic, JSON.stringify({ ts: Date.now() }), { qos: 0, retain: true });
+      };
+
+      mqttClient.on("connect", () => {
+        isConnected = true;
+        mqttClient.subscribe(TOPIC_PREFIX + "+", { qos: 0 }, () => {
+          sendHeartbeat();
+          pruneAndRenderCount();
+        });
+      });
+
+      mqttClient.on("message", (topic, payload) => {
+        if (!topic.startsWith(TOPIC_PREFIX)) return;
+        const sid = topic.slice(TOPIC_PREFIX.length);
+        const raw = payload ? payload.toString().trim() : "";
+        if (!raw) {
+          onlinePeers.delete(sid);
+          pruneAndRenderCount();
+          return;
+        }
+        try {
+          const data = JSON.parse(raw);
+          const ts = Number(data.ts);
+          const now = Date.now();
+          // Ignore stale retained messages older than TTL (allow up to 2 min future clock skew)
+          if (Number.isFinite(ts) && now - ts <= TTL_MS && ts - now <= 120000) {
+            onlinePeers.set(sid, Math.min(ts, now));
+          } else {
+            onlinePeers.delete(sid);
+          }
+        } catch {
+          onlinePeers.delete(sid);
+        }
+        pruneAndRenderCount();
+      });
+
+      mqttClient.on("offline", () => {
+        isConnected = false;
+        setPillState("offline", "Offline");
+      });
+
+      mqttClient.on("error", () => {
+        if (!isConnected) setPillState("offline", "Offline");
+      });
+
+      setInterval(() => {
+        sendHeartbeat();
+        pruneAndRenderCount();
+      }, HEARTBEAT_MS);
+
+      document.addEventListener("visibilitychange", () => {
+        if (document.visibilityState === "visible") sendHeartbeat();
+      });
+
+      const leaveCleanup = () => {
+        if (mqttClient && mqttClient.connected) {
+          try {
+            mqttClient.publish(myTopic, "", { qos: 0, retain: true });
+            mqttClient.end(true);
+          } catch {
+            // Ignore errors on unload
+          }
+        }
+      };
+      window.addEventListener("pagehide", leaveCleanup);
+      window.addEventListener("beforeunload", leaveCleanup);
+    }
+
+    if (navigator.onLine === false) {
+      setPillState("offline", "Offline");
+      return;
+    }
+
+    loadScript("https://unpkg.com/mqtt/dist/mqtt.min.js")
+      .catch(() => loadScript("https://cdn.jsdelivr.net/npm/mqtt/dist/mqtt.min.js"))
+      .then(startClient)
+      .catch(() => setPillState("offline", "Offline"));
+  }
+
   // Boot
   applyTheme();
   updateSidebarStats();
   initPracticeDeck("m1");
   rebuildVocabDeck(false);
   render();
+  initLivePresence();
 })();

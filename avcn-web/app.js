@@ -2731,7 +2731,7 @@
     const countEl = document.getElementById("online-count-text");
     if (!pill || !countEl) return;
 
-    const TOPIC_PREFIX = "baone2204/avcn/presence/";
+    const TOPIC_PREFIX = "2400001728-code/avcn/presence/";
     const TTL_MS = 65000;
     const HEARTBEAT_MS = 20000;
 

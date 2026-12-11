@@ -2595,7 +2595,8 @@
     if (e.key === "Escape") {
       termModal.classList.add("hidden");
       backupModal.classList.add("hidden");
-      document.getElementById("chat-modal")?.classList.add("hidden");
+      document.getElementById("chat-dock")?.classList.remove("expanded");
+      document.getElementById("btn-chat-toggle")?.setAttribute("aria-expanded", "false");
       return;
     }
     if (e.target.tagName === "INPUT" || e.target.tagName === "SELECT" || e.target.tagName === "TEXTAREA") {
@@ -2729,20 +2730,25 @@
   );
 
   // =========================
-  // LIVE REAL-TIME ONLINE COUNTER & STUDY CHAT (MQTT over WSS)
+  // LIVE REAL-TIME ONLINE COUNTER & EXPANDABLE CORNER CHAT (MQTT over WSS)
   // =========================
   function initLivePresenceAndChat() {
     const pill = document.getElementById("online-pill");
     const countEl = document.getElementById("online-count-text");
-    const chatModal = document.getElementById("chat-modal");
+    const chatDock = document.getElementById("chat-dock");
+    const chatToggleBtn = document.getElementById("btn-chat-toggle");
+    const chatDockCount = document.getElementById("chat-dock-count");
     const chatCloseBtn = document.getElementById("btn-close-chat");
     const chatStatusEl = document.getElementById("chat-modal-status");
     const chatNameInput = document.getElementById("chat-name-input");
     const chatMessagesEl = document.getElementById("chat-messages");
+    const chatFloatStream = document.getElementById("chat-float-stream");
     const chatForm = document.getElementById("chat-form");
     const chatTextInput = document.getElementById("chat-text-input");
     const unreadDot = document.getElementById("chat-unread-dot");
-    if (!pill || !countEl) return;
+    const dockUnreadDot = document.getElementById("dock-unread-dot");
+    const dockOnlineDot = document.getElementById("dock-online-dot");
+    if (!pill || !countEl || !chatDock) return;
 
     const TOPIC_PREFIX = "2400001728-code/avcn/presence/";
     const CHAT_TOPIC = "2400001728-code/avcn/chat/room1";
@@ -2779,7 +2785,6 @@
     const seenMsgIds = new Set();
     let mqttClient = null;
     let isConnected = false;
-    let brokerIndex = 0;
 
     try {
       const savedChat = JSON.parse(sessionStorage.getItem("avcn_chat_log") || "[]");
@@ -2795,11 +2800,40 @@
       // Ignore parse errors
     }
 
+    function isChatExpanded() {
+      return chatDock.classList.contains("expanded");
+    }
+
+    function setChatExpanded(open) {
+      chatDock.classList.toggle("expanded", open);
+      chatToggleBtn?.setAttribute("aria-expanded", open ? "true" : "false");
+      if (open) {
+        unreadDot?.classList.add("hidden");
+        dockUnreadDot?.classList.add("hidden");
+        renderChatMessages();
+        setTimeout(() => chatTextInput?.focus(), 120);
+      }
+    }
+
+    function spawnFloatBubble(msg) {
+      if (!chatFloatStream || isChatExpanded()) return;
+      const bubble = document.createElement("div");
+      bubble.className = "chat-float-bubble";
+      bubble.innerHTML = `<strong>${esc(msg.name || "SV")}:</strong> ${esc(msg.text)}`;
+      chatFloatStream.appendChild(bubble);
+      while (chatFloatStream.children.length > 4) {
+        chatFloatStream.removeChild(chatFloatStream.firstChild);
+      }
+      setTimeout(() => {
+        bubble.remove();
+      }, 4850);
+    }
+
     function renderChatMessages() {
       if (!chatMessagesEl) return;
       if (!chatLog.length) {
         chatMessagesEl.innerHTML =
-          '<div class="muted" style="text-align:center;font-size:13px;padding:20px 8px;">Chưa có tin nhắn nào. Hãy nhắn "Hi" để test cùng mọi người nhé!</div>';
+          '<div class="muted" style="text-align:center;font-size:12.5px;padding:16px 8px;">Chưa có tin nhắn. Nhắn thử "Hi" nhé!</div>';
         return;
       }
       chatMessagesEl.innerHTML = chatLog
@@ -2828,6 +2862,12 @@
       if (mode === "connecting") pill.classList.add("is-connecting");
       else if (mode === "offline") pill.classList.add("is-offline");
       countEl.textContent = text;
+      if (chatDockCount) {
+        chatDockCount.textContent = mode === "online" ? `(${text.replace(" online", "")})` : mode === "connecting" ? "(...)" : "(Off)";
+      }
+      if (dockOnlineDot) {
+        dockOnlineDot.style.color = mode === "online" ? "var(--success)" : mode === "connecting" ? "var(--warning)" : "var(--text-muted)";
+      }
       if (chatStatusEl) {
         chatStatusEl.textContent = mode === "online" ? text : mode === "connecting" ? "Đang kết nối..." : "Offline";
       }
@@ -2844,17 +2884,24 @@
       setPillState("online", `${count} online`);
     }
 
-    pill.addEventListener("click", () => {
-      if (!chatModal) return;
-      chatModal.classList.remove("hidden");
-      unreadDot?.classList.add("hidden");
-      renderChatMessages();
-      chatTextInput?.focus();
+    pill.addEventListener("click", (e) => {
+      e.stopPropagation();
+      setChatExpanded(!isChatExpanded());
+    });
+    chatToggleBtn?.addEventListener("click", (e) => {
+      e.stopPropagation();
+      setChatExpanded(true);
+    });
+    chatCloseBtn?.addEventListener("click", (e) => {
+      e.stopPropagation();
+      setChatExpanded(false);
     });
 
-    chatCloseBtn?.addEventListener("click", () => chatModal?.classList.add("hidden"));
-    chatModal?.addEventListener("click", (e) => {
-      if (e.target === chatModal) chatModal.classList.add("hidden");
+    // Click outside chat dock automatically collapses it back ("thọt lại")
+    document.addEventListener("click", (e) => {
+      if (!isChatExpanded()) return;
+      if (chatDock.contains(e.target) || pill.contains(e.target)) return;
+      setChatExpanded(false);
     });
 
     if (chatForm) {
@@ -2897,7 +2944,6 @@
         setPillState("offline", "Offline");
         return;
       }
-      brokerIndex = idx;
       const url = BROKERS[idx];
       let settled = false;
 
@@ -2955,8 +3001,12 @@
             if (chatLog.length > 60) chatLog.shift();
             try { sessionStorage.setItem("avcn_chat_log", JSON.stringify(chatLog)); } catch {}
             renderChatMessages();
-            if (chatModal && chatModal.classList.contains("hidden") && msg.sid !== sessionId) {
-              unreadDot?.classList.remove("hidden");
+            if (!isChatExpanded()) {
+              spawnFloatBubble(msg);
+              if (msg.sid !== sessionId) {
+                unreadDot?.classList.remove("hidden");
+                dockUnreadDot?.classList.remove("hidden");
+              }
             }
           } catch {
             // Ignore malformed chat payload

@@ -163,27 +163,40 @@
     </button>
   </nav>
 
-  <!-- Realtime Study Chat Modal -->
-  <div class="modal-backdrop hidden" id="chat-modal" role="dialog" aria-modal="true" aria-labelledby="chat-modal-title">
-    <div class="modal-card chat-modal-card">
-      <div class="modal-header">
-        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-          <h3 id="chat-modal-title">💬 Chat trực tuyến AVCN</h3>
-          <span class="chip" id="chat-modal-status">Đang kết nối...</span>
+  <!-- Floating Corner Realtime Chat Dock -->
+  <div class="chat-dock" id="chat-dock">
+    <div class="chat-float-stream" id="chat-float-stream" aria-live="polite"></div>
+
+    <div class="chat-widget" id="chat-widget">
+      <button type="button" class="chat-dock-toggle" id="btn-chat-toggle" aria-expanded="false" title="Mở / Thu gọn Chat trực tuyến">
+        <span class="chat-toggle-left">
+          <span class="online-dot" id="dock-online-dot"></span>
+          <span>💬 Chat</span>
+          <span class="chat-dock-count" id="chat-dock-count">...</span>
+        </span>
+        <span class="chat-unread-dot hidden" id="dock-unread-dot"></span>
+      </button>
+
+      <div class="chat-dock-body" id="chat-dock-body">
+        <div class="chat-dock-header">
+          <div style="display:flex;align-items:center;gap:6px;min-width:0;">
+            <strong style="font-size:13.5px;white-space:nowrap;">💬 Chat AVCN</strong>
+            <span class="chip" id="chat-modal-status" style="font-size:11px;">Đang kết nối...</span>
+          </div>
+          <button type="button" class="btn-icon" id="btn-close-chat" style="width:28px;height:28px;font-size:13px;" title="Thu gọn">⎯</button>
         </div>
-        <button class="btn-icon" id="btn-close-chat" aria-label="Đóng">✕</button>
+        <div class="chat-name-row">
+          <span class="muted" style="font-size:12px;">Tên:</span>
+          <input type="text" class="text-input" id="chat-name-input" maxlength="24" placeholder="VD: Gia Bảo" />
+        </div>
+        <div class="chat-messages" id="chat-messages">
+          <div class="muted" style="text-align:center;font-size:12.5px;padding:16px 8px;">Chưa có tin nhắn. Nhắn thử "Hi" nhé!</div>
+        </div>
+        <form class="chat-input-row" id="chat-form">
+          <input type="text" class="text-input" id="chat-text-input" maxlength="300" placeholder="Nhắn hỏi bài..." autocomplete="off" />
+          <button type="submit" class="btn-primary btn-sm" id="btn-chat-send">Gửi</button>
+        </form>
       </div>
-      <div class="chat-name-row">
-        <span class="muted" style="font-size:12.5px;">Tên của bạn:</span>
-        <input type="text" class="text-input" id="chat-name-input" maxlength="24" placeholder="VD: Gia Bảo" />
-      </div>
-      <div class="chat-messages" id="chat-messages">
-        <div class="muted" style="text-align:center;font-size:13px;padding:20px 8px;">Chưa có tin nhắn nào. Hãy nhắn "Hi" để test cùng mọi người nhé!</div>
-      </div>
-      <form class="chat-input-row" id="chat-form">
-        <input type="text" class="text-input" id="chat-text-input" maxlength="300" placeholder="Nhắn hỏi bài hoặc trao đổi đáp án..." autocomplete="off" />
-        <button type="submit" class="btn-primary btn-sm" id="btn-chat-send">Gửi</button>
-      </form>
     </div>
   </div>
 

@@ -11,9 +11,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
-  <script defer src="data.js"></script>
-  <script defer src="app.js"></script>
+  <link rel="stylesheet" href="styles.css?v=20261211b" />
+  <script defer src="data.js?v=20261211b"></script>
+  <script defer src="app.js?v=20261211b"></script>
 </head>
 <body>
   <div class="app-shell">
@@ -91,12 +91,9 @@
           <div class="topbar-title" id="topbar-title">Tổng quan khóa học</div>
         </div>
         <div class="topbar-right">
-          <button type="button" class="online-pill is-connecting" id="online-pill" title="Xem số người đang online &amp; mở Chat phòng học">
+          <button type="button" class="online-pill is-connecting" id="online-pill" title="Số người đang online trên web AVCN">
             <span class="online-dot" aria-hidden="true"></span>
             <span id="online-count-text">... online</span>
-            <span class="chat-pill-sep">•</span>
-            <span>💬 Chat</span>
-            <span class="chat-unread-dot hidden" id="chat-unread-dot"></span>
           </button>
           <label class="speech-rate-control" title="Tốc độ đọc tiếng Anh">
             <span>🔊</span>
@@ -162,43 +159,6 @@
       <span>📚</span><span>360 Câu</span>
     </button>
   </nav>
-
-  <!-- Floating Corner Realtime Chat Dock -->
-  <div class="chat-dock" id="chat-dock">
-    <div class="chat-float-stream" id="chat-float-stream" aria-live="polite"></div>
-
-    <div class="chat-widget" id="chat-widget">
-      <button type="button" class="chat-dock-toggle" id="btn-chat-toggle" aria-expanded="false" title="Mở / Thu gọn Chat trực tuyến">
-        <span class="chat-toggle-left">
-          <span class="online-dot" id="dock-online-dot"></span>
-          <span>💬 Chat</span>
-          <span class="chat-dock-count" id="chat-dock-count">...</span>
-        </span>
-        <span class="chat-unread-dot hidden" id="dock-unread-dot"></span>
-      </button>
-
-      <div class="chat-dock-body" id="chat-dock-body">
-        <div class="chat-dock-header">
-          <div style="display:flex;align-items:center;gap:6px;min-width:0;">
-            <strong style="font-size:13.5px;white-space:nowrap;">💬 Chat AVCN</strong>
-            <span class="chip" id="chat-modal-status" style="font-size:11px;">Đang kết nối...</span>
-          </div>
-          <button type="button" class="btn-icon" id="btn-close-chat" style="width:28px;height:28px;font-size:13px;" title="Thu gọn">⎯</button>
-        </div>
-        <div class="chat-name-row">
-          <span class="muted" style="font-size:12px;">Tên:</span>
-          <input type="text" class="text-input" id="chat-name-input" maxlength="24" placeholder="VD: Gia Bảo" />
-        </div>
-        <div class="chat-messages" id="chat-messages">
-          <div class="muted" style="text-align:center;font-size:12.5px;padding:16px 8px;">Chưa có tin nhắn. Nhắn thử "Hi" nhé!</div>
-        </div>
-        <form class="chat-input-row" id="chat-form">
-          <input type="text" class="text-input" id="chat-text-input" maxlength="300" placeholder="Nhắn hỏi bài..." autocomplete="off" />
-          <button type="submit" class="btn-primary btn-sm" id="btn-chat-send">Gửi</button>
-        </form>
-      </div>
-    </div>
-  </div>
 
   <!-- Inline Term Quick-Lookup Modal -->
   <div class="modal-backdrop hidden" id="term-modal" role="dialog" aria-modal="true" aria-labelledby="term-modal-title">

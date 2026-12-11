@@ -2595,8 +2595,6 @@
     if (e.key === "Escape") {
       termModal.classList.add("hidden");
       backupModal.classList.add("hidden");
-      document.getElementById("chat-dock")?.classList.remove("expanded");
-      document.getElementById("btn-chat-toggle")?.setAttribute("aria-expanded", "false");
       return;
     }
     if (e.target.tagName === "INPUT" || e.target.tagName === "SELECT" || e.target.tagName === "TEXTAREA") {
@@ -2730,28 +2728,14 @@
   );
 
   // =========================
-  // LIVE REAL-TIME ONLINE COUNTER & EXPANDABLE CORNER CHAT (MQTT over WSS)
+  // LIVE REAL-TIME ONLINE COUNTER (MQTT over WSS with fallback)
   // =========================
-  function initLivePresenceAndChat() {
+  function initLivePresence() {
     const pill = document.getElementById("online-pill");
     const countEl = document.getElementById("online-count-text");
-    const chatDock = document.getElementById("chat-dock");
-    const chatToggleBtn = document.getElementById("btn-chat-toggle");
-    const chatDockCount = document.getElementById("chat-dock-count");
-    const chatCloseBtn = document.getElementById("btn-close-chat");
-    const chatStatusEl = document.getElementById("chat-modal-status");
-    const chatNameInput = document.getElementById("chat-name-input");
-    const chatMessagesEl = document.getElementById("chat-messages");
-    const chatFloatStream = document.getElementById("chat-float-stream");
-    const chatForm = document.getElementById("chat-form");
-    const chatTextInput = document.getElementById("chat-text-input");
-    const unreadDot = document.getElementById("chat-unread-dot");
-    const dockUnreadDot = document.getElementById("dock-unread-dot");
-    const dockOnlineDot = document.getElementById("dock-online-dot");
-    if (!pill || !countEl || !chatDock) return;
+    if (!pill || !countEl) return;
 
     const TOPIC_PREFIX = "2400001728-code/avcn/presence/";
-    const CHAT_TOPIC = "2400001728-code/avcn/chat/room1";
     const TTL_MS = 65000;
     const HEARTBEAT_MS = 20000;
     const BROKERS = [
@@ -2770,107 +2754,16 @@
       sessionId = "u_" + Math.random().toString(36).slice(2, 10);
     }
 
-    const defaultNick = "SV-" + sessionId.slice(2, 6).toUpperCase();
-    if (chatNameInput) {
-      chatNameInput.value = progress.chatName || defaultNick;
-      chatNameInput.addEventListener("input", () => {
-        progress.chatName = chatNameInput.value.trim();
-        saveProgress();
-      });
-    }
-
     const myTopic = TOPIC_PREFIX + sessionId;
     const onlinePeers = new Map();
-    const chatLog = [];
-    const seenMsgIds = new Set();
     let mqttClient = null;
     let isConnected = false;
-
-    try {
-      const savedChat = JSON.parse(sessionStorage.getItem("avcn_chat_log") || "[]");
-      if (Array.isArray(savedChat)) {
-        savedChat.forEach((m) => {
-          if (m && m.id && !seenMsgIds.has(m.id)) {
-            seenMsgIds.add(m.id);
-            chatLog.push(m);
-          }
-        });
-      }
-    } catch {
-      // Ignore parse errors
-    }
-
-    function isChatExpanded() {
-      return chatDock.classList.contains("expanded");
-    }
-
-    function setChatExpanded(open) {
-      chatDock.classList.toggle("expanded", open);
-      chatToggleBtn?.setAttribute("aria-expanded", open ? "true" : "false");
-      if (open) {
-        unreadDot?.classList.add("hidden");
-        dockUnreadDot?.classList.add("hidden");
-        renderChatMessages();
-        setTimeout(() => chatTextInput?.focus(), 120);
-      }
-    }
-
-    function spawnFloatBubble(msg) {
-      if (!chatFloatStream || isChatExpanded()) return;
-      const bubble = document.createElement("div");
-      bubble.className = "chat-float-bubble";
-      bubble.innerHTML = `<strong>${esc(msg.name || "SV")}:</strong> ${esc(msg.text)}`;
-      chatFloatStream.appendChild(bubble);
-      while (chatFloatStream.children.length > 4) {
-        chatFloatStream.removeChild(chatFloatStream.firstChild);
-      }
-      setTimeout(() => {
-        bubble.remove();
-      }, 4850);
-    }
-
-    function renderChatMessages() {
-      if (!chatMessagesEl) return;
-      if (!chatLog.length) {
-        chatMessagesEl.innerHTML =
-          '<div class="muted" style="text-align:center;font-size:12.5px;padding:16px 8px;">Chưa có tin nhắn. Nhắn thử "Hi" nhé!</div>';
-        return;
-      }
-      chatMessagesEl.innerHTML = chatLog
-        .map((m) => {
-          const isMine = m.sid === sessionId;
-          const timeStr = new Date(m.ts || Date.now()).toLocaleTimeString("vi-VN", {
-            hour: "2-digit",
-            minute: "2-digit",
-          });
-          return `
-            <div class="chat-bubble ${isMine ? "mine" : ""}">
-              <div class="chat-meta">
-                <strong>${esc(m.name || "Sinh viên")}</strong>
-                <span>${esc(timeStr)}</span>
-              </div>
-              <div>${esc(m.text)}</div>
-            </div>
-          `;
-        })
-        .join("");
-      chatMessagesEl.scrollTop = chatMessagesEl.scrollHeight;
-    }
 
     function setPillState(mode, text) {
       pill.classList.remove("is-connecting", "is-offline");
       if (mode === "connecting") pill.classList.add("is-connecting");
       else if (mode === "offline") pill.classList.add("is-offline");
       countEl.textContent = text;
-      if (chatDockCount) {
-        chatDockCount.textContent = mode === "online" ? `(${text.replace(" online", "")})` : mode === "connecting" ? "(...)" : "(Off)";
-      }
-      if (dockOnlineDot) {
-        dockOnlineDot.style.color = mode === "online" ? "var(--success)" : mode === "connecting" ? "var(--warning)" : "var(--text-muted)";
-      }
-      if (chatStatusEl) {
-        chatStatusEl.textContent = mode === "online" ? text : mode === "connecting" ? "Đang kết nối..." : "Offline";
-      }
     }
 
     function pruneAndRenderCount() {
@@ -2881,50 +2774,16 @@
       }
       onlinePeers.set(sessionId, now);
       const count = Math.max(1, onlinePeers.size);
-      setPillState("online", `${count} online`);
+      setPillState("online", `${count} đang online`);
     }
 
-    pill.addEventListener("click", (e) => {
-      e.stopPropagation();
-      setChatExpanded(!isChatExpanded());
+    pill.addEventListener("click", () => {
+      if (isConnected) {
+        showToast(`🟢 Hiện có ${Math.max(1, onlinePeers.size)} người đang mở web AVCN cùng lúc.`);
+      } else {
+        showToast("⚪ Bộ đếm online cần kết nối Internet (hoặc thử tải lại trang).");
+      }
     });
-    chatToggleBtn?.addEventListener("click", (e) => {
-      e.stopPropagation();
-      setChatExpanded(true);
-    });
-    chatCloseBtn?.addEventListener("click", (e) => {
-      e.stopPropagation();
-      setChatExpanded(false);
-    });
-
-    // Click outside chat dock automatically collapses it back ("thọt lại")
-    document.addEventListener("click", (e) => {
-      if (!isChatExpanded()) return;
-      if (chatDock.contains(e.target) || pill.contains(e.target)) return;
-      setChatExpanded(false);
-    });
-
-    if (chatForm) {
-      chatForm.addEventListener("submit", (e) => {
-        e.preventDefault();
-        const text = chatTextInput?.value.trim();
-        if (!text) return;
-        if (!mqttClient || !mqttClient.connected) {
-          showToast("⚪ Chưa kết nối được phòng chat (kiểm tra mạng hoặc thử lại).");
-          return;
-        }
-        const nick = (chatNameInput?.value.trim() || progress.chatName || defaultNick).slice(0, 24);
-        const msgObj = {
-          id: sessionId + "_" + Date.now().toString(36) + "_" + Math.random().toString(36).slice(2, 5),
-          sid: sessionId,
-          name: nick,
-          text,
-          ts: Date.now(),
-        };
-        mqttClient.publish(CHAT_TOPIC, JSON.stringify(msgObj), { qos: 0, retain: false });
-        if (chatTextInput) chatTextInput.value = "";
-      });
-    }
 
     function loadScript(src) {
       return new Promise((resolve, reject) => {
@@ -2983,39 +2842,16 @@
         settled = true;
         clearTimeout(fallbackTimer);
         isConnected = true;
-        mqttClient.subscribe([TOPIC_PREFIX + "+", CHAT_TOPIC], { qos: 0 }, () => {
+        mqttClient.subscribe(TOPIC_PREFIX + "+", { qos: 0 }, () => {
           sendHeartbeat();
           pruneAndRenderCount();
         });
       });
 
       mqttClient.on("message", (topic, payload) => {
-        const raw = payload ? payload.toString().trim() : "";
-        if (topic === CHAT_TOPIC) {
-          if (!raw) return;
-          try {
-            const msg = JSON.parse(raw);
-            if (!msg || !msg.id || !msg.text || seenMsgIds.has(msg.id)) return;
-            seenMsgIds.add(msg.id);
-            chatLog.push(msg);
-            if (chatLog.length > 60) chatLog.shift();
-            try { sessionStorage.setItem("avcn_chat_log", JSON.stringify(chatLog)); } catch {}
-            renderChatMessages();
-            if (!isChatExpanded()) {
-              spawnFloatBubble(msg);
-              if (msg.sid !== sessionId) {
-                unreadDot?.classList.remove("hidden");
-                dockUnreadDot?.classList.remove("hidden");
-              }
-            }
-          } catch {
-            // Ignore malformed chat payload
-          }
-          return;
-        }
-
         if (!topic.startsWith(TOPIC_PREFIX)) return;
         const sid = topic.slice(TOPIC_PREFIX.length);
+        const raw = payload ? payload.toString().trim() : "";
         if (!raw) {
           onlinePeers.delete(sid);
           pruneAndRenderCount();
@@ -3058,8 +2894,8 @@
         pruneAndRenderCount();
       }, HEARTBEAT_MS);
 
-      if (!initLivePresenceAndChat._boundEvents) {
-        initLivePresenceAndChat._boundEvents = true;
+      if (!initLivePresence._boundEvents) {
+        initLivePresence._boundEvents = true;
         document.addEventListener("visibilitychange", () => {
           if (document.visibilityState === "visible" && mqttClient?.connected) {
             mqttClient.publish(myTopic, JSON.stringify({ ts: Date.now() }), { qos: 0, retain: true });
@@ -3078,8 +2914,6 @@
       }
     }
 
-    renderChatMessages();
-
     if (navigator.onLine === false) {
       setPillState("offline", "Offline");
       return;
@@ -3097,5 +2931,5 @@
   initPracticeDeck("m1");
   rebuildVocabDeck(false);
   render();
-  initLivePresenceAndChat();
+  initLivePresence();
 })();

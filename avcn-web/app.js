@@ -80,6 +80,7 @@
     return {
       theme: "light",
       speechRate: 0.95,
+      chatName: "",
       dailyGoal: 20,
       dailyCounts: {}, // YYYY-MM-DD -> count
       answered: {}, // qid -> { selected, correct, attempts, lastAt }
@@ -152,7 +153,7 @@
     },
     exam: {
       phase: "setup",
-      selectedModules: [1, 2, 3, 4, 5, 6, 7, 8],
+      selectedModules: DATA.modules.map((m) => m.id),
       questionCount: 40,
       timeMinutes: 25,
       shuffleOpts: true,
@@ -344,11 +345,11 @@
 
   const VIEW_TITLES = {
     dashboard: "Tổng quan khóa học AVCN",
-    translate: "Tập dịch & Ghép câu (Chuẩn bị trước 8 Modules)",
+    translate: "Tập dịch & Ghép câu (Chuẩn bị trước 9 Modules)",
     practice: "Luyện tập theo Module",
     exam: "Thi thử tính giờ",
     vocab: "Từ vựng, Flashcards & Nối từ",
-    bank: "Ngân hàng 320 câu hỏi",
+    bank: `Ngân hàng ${ALL_QUESTIONS.length} câu hỏi`,
   };
 
   function navigate(view) {
@@ -431,13 +432,16 @@
         <div>
           <div class="hero-badge">🎓 ${esc(DATA.course.author)} • NTTU</div>
           <h1 class="hero-title">Chinh phục Anh Văn Chuyên Ngành CNTT</h1>
-          <p class="hero-desc">Trọn bộ 8 Modules (320 câu hỏi trắc nghiệm chuẩn đáp án, thuật ngữ IT bấm xem nghĩa ngay, phát âm tiếng Anh) cùng 120 Flashcard &amp; Game nối từ.</p>
+          <p class="hero-desc">Trọn bộ ${DATA.modules.length} Modules (${ALL_QUESTIONS.length} câu hỏi gồm 8 học phần gốc + Đề Giữa Kỳ form mới, bấm từ xem nghĩa ngay, phát âm tiếng Anh) cùng ${DATA.vocab.length} Flashcard &amp; Game nối từ.</p>
           <div class="hero-actions">
-            <button class="hero-btn" data-action="go-translate">
-              🔤 Học dịch &amp; ghép câu trước
+            <button class="hero-btn" data-action="start-practice" data-source="m9">
+              🔥 Ôn Đề Giữa Kỳ (Form mới)
+            </button>
+            <button class="hero-btn-ghost" data-action="go-translate">
+              🔤 Tập dịch &amp; ghép câu
             </button>
             <button class="hero-btn-ghost" data-action="start-practice" data-source="${mistakeCount > 0 ? "mistakes" : "m1"}">
-              ${mistakeCount > 0 ? `🔥 Ôn ngay ${mistakeCount} câu sai` : "⚡ Vào Module 1"}
+              ${mistakeCount > 0 ? `⚠️ Ôn ${mistakeCount} câu sai` : "⚡ Module 1"}
             </button>
             <button class="hero-btn-ghost" data-action="go-exam">⏱️ Thi thử</button>
             ${bookmarkCount > 0 ? `<button class="hero-btn-ghost" data-action="start-practice" data-source="bookmarks">⭐ Đã lưu (${bookmarkCount})</button>` : ""}
@@ -445,7 +449,7 @@
         </div>
         <div class="hero-stats-grid">
           <div class="hero-stat-pill">
-            <div class="hero-stat-val">${masteredCount}<span style="font-size:14px;opacity:.75">/320</span></div>
+            <div class="hero-stat-val">${masteredCount}<span style="font-size:14px;opacity:.75">/${ALL_QUESTIONS.length}</span></div>
             <div class="hero-stat-lbl">Câu đã nắm vững</div>
           </div>
           <div class="hero-stat-pill">
@@ -457,7 +461,7 @@
             <div class="hero-stat-lbl">Câu cần ôn lại</div>
           </div>
           <div class="hero-stat-pill">
-            <div class="hero-stat-val">${vocabMasteredCount}<span style="font-size:14px;opacity:.75">/120</span></div>
+            <div class="hero-stat-val">${vocabMasteredCount}<span style="font-size:14px;opacity:.75">/${DATA.vocab.length}</span></div>
             <div class="hero-stat-lbl">Từ vựng đã thuộc</div>
           </div>
         </div>
@@ -486,7 +490,7 @@
       </section>
 
       <div class="section-header">
-        <h2>8 Học phần (Modules)</h2>
+        <h2>${DATA.modules.length} Học phần (Modules 1–8 + Đề Giữa Kỳ)</h2>
         <span class="muted" style="font-size:13px">Chọn một module để luyện trắc nghiệm, thi thử 40 câu hoặc học từ vựng</span>
       </div>
 
@@ -549,7 +553,7 @@
           </div>
           <select class="select-input" id="practice-source-select" aria-label="Chọn nguồn câu hỏi">
             ${DATA.modules.map((m) => `<option value="m${m.id}" ${p.source === `m${m.id}` ? "selected" : ""}>Module ${m.id}: ${esc(m.title)} (40)</option>`).join("")}
-            <option value="all" ${p.source === "all" ? "selected" : ""}>Tất cả 8 Modules (320 câu)</option>
+            <option value="all" ${p.source === "all" ? "selected" : ""}>Tất cả ${DATA.modules.length} Modules (${ALL_QUESTIONS.length} câu)</option>
             <option value="mistakes" ${p.source === "mistakes" ? "selected" : ""}>⚠️ Câu làm sai (${mistakeCnt})</option>
             <option value="bookmarks" ${p.source === "bookmarks" ? "selected" : ""}>⭐ Đã đánh dấu (${bookmarkCnt})</option>
           </select>
@@ -1395,14 +1399,14 @@
             <button class="subtab-btn ${v.subtab === "glossary" ? "active" : ""}" data-vocab-subtab="glossary">📖 Từ điển (${v.deck.length})</button>
           </div>
           <select class="select-input" id="vocab-module-filter">
-            <option value="all" ${v.moduleFilter === "all" ? "selected" : ""}>Tất cả 120 thuật ngữ</option>
+            <option value="all" ${v.moduleFilter === "all" ? "selected" : ""}>Tất cả ${DATA.vocab.length} thuật ngữ</option>
             <option value="unmastered" ${v.moduleFilter === "unmastered" ? "selected" : ""}>Chưa thuộc (${DATA.vocab.length - masteredTotal})</option>
             ${DATA.modules.map((m) => `<option value="${m.id}" ${v.moduleFilter === String(m.id) ? "selected" : ""}>Module ${m.id}: ${esc(m.title)}</option>`).join("")}
           </select>
           ${v.subtab !== "match" ? `<input type="search" class="text-input" id="vocab-search-input" placeholder="Tìm thuật ngữ Anh / Việt..." value="${esc(v.search)}" />` : ""}
         </div>
         <div class="toolbar-group">
-          <span class="muted" style="font-size:13px;">Đã thuộc: <strong>${masteredTotal}/120</strong></span>
+          <span class="muted" style="font-size:13px;">Đã thuộc: <strong>${masteredTotal}/${DATA.vocab.length}</strong></span>
           ${v.subtab === "flashcard" ? `<button class="btn-secondary btn-sm" id="btn-fc-shuffle">🔀 Trộn thẻ</button>` : ""}
         </div>
       </div>
@@ -1433,9 +1437,9 @@
     return `
       <div class="toolbar-card">
         <div class="toolbar-group" style="flex:1;">
-          <input type="search" class="text-input" id="bank-search-input" style="min-width:220px;flex:1;max-width:340px;" placeholder="Tìm trong 320 câu, dịch Việt, ghi chú..." value="${esc(b.search)}" />
+          <input type="search" class="text-input" id="bank-search-input" style="min-width:220px;flex:1;max-width:340px;" placeholder="Tìm trong ${ALL_QUESTIONS.length} câu, dịch Việt, ghi chú..." value="${esc(b.search)}" />
           <select class="select-input" id="bank-mod-filter">
-            <option value="all" ${b.moduleFilter === "all" ? "selected" : ""}>Tất cả 8 Modules</option>
+            <option value="all" ${b.moduleFilter === "all" ? "selected" : ""}>Tất cả ${DATA.modules.length} Modules</option>
             ${DATA.modules.map((m) => `<option value="${m.id}" ${b.moduleFilter === String(m.id) ? "selected" : ""}>M${m.id}: ${esc(m.title)}</option>`).join("")}
           </select>
           <select class="select-input" id="bank-status-filter">
@@ -1762,7 +1766,7 @@
         <div class="toolbar-card">
           <div class="toolbar-group">
             <select class="select-input" id="puzzle-mod-filter">
-              <option value="all" ${t.puzzleModule === "all" ? "selected" : ""}>Tất cả 8 Modules (40 câu)</option>
+              <option value="all" ${t.puzzleModule === "all" ? "selected" : ""}>Tất cả ${DATA.modules.length} Modules (${puzzles.length} câu)</option>
               ${DATA.modules.map((m) => `<option value="${m.id}" ${t.puzzleModule === String(m.id) ? "selected" : ""}>Module ${m.id}: ${esc(m.title)} (5)</option>`).join("")}
             </select>
             <select class="select-input" id="puzzle-dir-select">
@@ -2196,7 +2200,7 @@
 
     // Exam interactions
     if (e.target.closest("#btn-exam-select-all")) {
-      state.exam.selectedModules = [1, 2, 3, 4, 5, 6, 7, 8];
+      state.exam.selectedModules = DATA.modules.map((m) => m.id);
       render();
       return;
     }
@@ -2591,6 +2595,7 @@
     if (e.key === "Escape") {
       termModal.classList.add("hidden");
       backupModal.classList.add("hidden");
+      document.getElementById("chat-modal")?.classList.add("hidden");
       return;
     }
     if (e.target.tagName === "INPUT" || e.target.tagName === "SELECT" || e.target.tagName === "TEXTAREA") {
@@ -2724,16 +2729,29 @@
   );
 
   // =========================
-  // LIVE REAL-TIME ONLINE COUNTER (MQTT over WSS)
+  // LIVE REAL-TIME ONLINE COUNTER & STUDY CHAT (MQTT over WSS)
   // =========================
-  function initLivePresence() {
+  function initLivePresenceAndChat() {
     const pill = document.getElementById("online-pill");
     const countEl = document.getElementById("online-count-text");
+    const chatModal = document.getElementById("chat-modal");
+    const chatCloseBtn = document.getElementById("btn-close-chat");
+    const chatStatusEl = document.getElementById("chat-modal-status");
+    const chatNameInput = document.getElementById("chat-name-input");
+    const chatMessagesEl = document.getElementById("chat-messages");
+    const chatForm = document.getElementById("chat-form");
+    const chatTextInput = document.getElementById("chat-text-input");
+    const unreadDot = document.getElementById("chat-unread-dot");
     if (!pill || !countEl) return;
 
     const TOPIC_PREFIX = "2400001728-code/avcn/presence/";
+    const CHAT_TOPIC = "2400001728-code/avcn/chat/room1";
     const TTL_MS = 65000;
     const HEARTBEAT_MS = 20000;
+    const BROKERS = [
+      "wss://broker.emqx.io:8084/mqtt",
+      "wss://broker.hivemq.com:8884/mqtt",
+    ];
 
     let sessionId = "";
     try {
@@ -2746,16 +2764,73 @@
       sessionId = "u_" + Math.random().toString(36).slice(2, 10);
     }
 
+    const defaultNick = "SV-" + sessionId.slice(2, 6).toUpperCase();
+    if (chatNameInput) {
+      chatNameInput.value = progress.chatName || defaultNick;
+      chatNameInput.addEventListener("input", () => {
+        progress.chatName = chatNameInput.value.trim();
+        saveProgress();
+      });
+    }
+
     const myTopic = TOPIC_PREFIX + sessionId;
     const onlinePeers = new Map();
+    const chatLog = [];
+    const seenMsgIds = new Set();
     let mqttClient = null;
     let isConnected = false;
+    let brokerIndex = 0;
+
+    try {
+      const savedChat = JSON.parse(sessionStorage.getItem("avcn_chat_log") || "[]");
+      if (Array.isArray(savedChat)) {
+        savedChat.forEach((m) => {
+          if (m && m.id && !seenMsgIds.has(m.id)) {
+            seenMsgIds.add(m.id);
+            chatLog.push(m);
+          }
+        });
+      }
+    } catch {
+      // Ignore parse errors
+    }
+
+    function renderChatMessages() {
+      if (!chatMessagesEl) return;
+      if (!chatLog.length) {
+        chatMessagesEl.innerHTML =
+          '<div class="muted" style="text-align:center;font-size:13px;padding:20px 8px;">Chưa có tin nhắn nào. Hãy nhắn "Hi" để test cùng mọi người nhé!</div>';
+        return;
+      }
+      chatMessagesEl.innerHTML = chatLog
+        .map((m) => {
+          const isMine = m.sid === sessionId;
+          const timeStr = new Date(m.ts || Date.now()).toLocaleTimeString("vi-VN", {
+            hour: "2-digit",
+            minute: "2-digit",
+          });
+          return `
+            <div class="chat-bubble ${isMine ? "mine" : ""}">
+              <div class="chat-meta">
+                <strong>${esc(m.name || "Sinh viên")}</strong>
+                <span>${esc(timeStr)}</span>
+              </div>
+              <div>${esc(m.text)}</div>
+            </div>
+          `;
+        })
+        .join("");
+      chatMessagesEl.scrollTop = chatMessagesEl.scrollHeight;
+    }
 
     function setPillState(mode, text) {
       pill.classList.remove("is-connecting", "is-offline");
       if (mode === "connecting") pill.classList.add("is-connecting");
       else if (mode === "offline") pill.classList.add("is-offline");
       countEl.textContent = text;
+      if (chatStatusEl) {
+        chatStatusEl.textContent = mode === "online" ? text : mode === "connecting" ? "Đang kết nối..." : "Offline";
+      }
     }
 
     function pruneAndRenderCount() {
@@ -2766,16 +2841,43 @@
       }
       onlinePeers.set(sessionId, now);
       const count = Math.max(1, onlinePeers.size);
-      setPillState("online", `${count} đang online`);
+      setPillState("online", `${count} online`);
     }
 
     pill.addEventListener("click", () => {
-      if (isConnected) {
-        showToast(`🟢 Hiện có ${Math.max(1, onlinePeers.size)} người đang mở web AVCN cùng lúc.`);
-      } else {
-        showToast("⚪ Bộ đếm online cần kết nối Internet (hoặc thử tải lại trang).");
-      }
+      if (!chatModal) return;
+      chatModal.classList.remove("hidden");
+      unreadDot?.classList.add("hidden");
+      renderChatMessages();
+      chatTextInput?.focus();
     });
+
+    chatCloseBtn?.addEventListener("click", () => chatModal?.classList.add("hidden"));
+    chatModal?.addEventListener("click", (e) => {
+      if (e.target === chatModal) chatModal.classList.add("hidden");
+    });
+
+    if (chatForm) {
+      chatForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const text = chatTextInput?.value.trim();
+        if (!text) return;
+        if (!mqttClient || !mqttClient.connected) {
+          showToast("⚪ Chưa kết nối được phòng chat (kiểm tra mạng hoặc thử lại).");
+          return;
+        }
+        const nick = (chatNameInput?.value.trim() || progress.chatName || defaultNick).slice(0, 24);
+        const msgObj = {
+          id: sessionId + "_" + Date.now().toString(36) + "_" + Math.random().toString(36).slice(2, 5),
+          sid: sessionId,
+          name: nick,
+          text,
+          ts: Date.now(),
+        };
+        mqttClient.publish(CHAT_TOPIC, JSON.stringify(msgObj), { qos: 0, retain: false });
+        if (chatTextInput) chatTextInput.value = "";
+      });
+    }
 
     function loadScript(src) {
       return new Promise((resolve, reject) => {
@@ -2789,12 +2891,21 @@
       });
     }
 
-    function startClient() {
+    let heartbeatTimer = null;
+    function connectToBroker(idx) {
+      if (idx >= BROKERS.length) {
+        setPillState("offline", "Offline");
+        return;
+      }
+      brokerIndex = idx;
+      const url = BROKERS[idx];
+      let settled = false;
+
       try {
-        mqttClient = window.mqtt.connect("wss://broker.emqx.io:8084/mqtt", {
+        mqttClient = window.mqtt.connect(url, {
           clientId: "avcn_" + sessionId,
           clean: true,
-          connectTimeout: 8000,
+          connectTimeout: 6000,
           reconnectPeriod: 10000,
           keepalive: 30,
           will: {
@@ -2805,9 +2916,17 @@
           },
         });
       } catch {
-        setPillState("offline", "Offline");
+        connectToBroker(idx + 1);
         return;
       }
+
+      const fallbackTimer = setTimeout(() => {
+        if (!settled && !isConnected) {
+          settled = true;
+          try { mqttClient.end(true); } catch {}
+          connectToBroker(idx + 1);
+        }
+      }, 6500);
 
       const sendHeartbeat = () => {
         if (!mqttClient || !mqttClient.connected) return;
@@ -2815,17 +2934,38 @@
       };
 
       mqttClient.on("connect", () => {
+        settled = true;
+        clearTimeout(fallbackTimer);
         isConnected = true;
-        mqttClient.subscribe(TOPIC_PREFIX + "+", { qos: 0 }, () => {
+        mqttClient.subscribe([TOPIC_PREFIX + "+", CHAT_TOPIC], { qos: 0 }, () => {
           sendHeartbeat();
           pruneAndRenderCount();
         });
       });
 
       mqttClient.on("message", (topic, payload) => {
+        const raw = payload ? payload.toString().trim() : "";
+        if (topic === CHAT_TOPIC) {
+          if (!raw) return;
+          try {
+            const msg = JSON.parse(raw);
+            if (!msg || !msg.id || !msg.text || seenMsgIds.has(msg.id)) return;
+            seenMsgIds.add(msg.id);
+            chatLog.push(msg);
+            if (chatLog.length > 60) chatLog.shift();
+            try { sessionStorage.setItem("avcn_chat_log", JSON.stringify(chatLog)); } catch {}
+            renderChatMessages();
+            if (chatModal && chatModal.classList.contains("hidden") && msg.sid !== sessionId) {
+              unreadDot?.classList.remove("hidden");
+            }
+          } catch {
+            // Ignore malformed chat payload
+          }
+          return;
+        }
+
         if (!topic.startsWith(TOPIC_PREFIX)) return;
         const sid = topic.slice(TOPIC_PREFIX.length);
-        const raw = payload ? payload.toString().trim() : "";
         if (!raw) {
           onlinePeers.delete(sid);
           pruneAndRenderCount();
@@ -2835,7 +2975,6 @@
           const data = JSON.parse(raw);
           const ts = Number(data.ts);
           const now = Date.now();
-          // Ignore stale retained messages older than TTL (allow up to 2 min future clock skew)
           if (Number.isFinite(ts) && now - ts <= TTL_MS && ts - now <= 120000) {
             onlinePeers.set(sid, Math.min(ts, now));
           } else {
@@ -2853,40 +2992,52 @@
       });
 
       mqttClient.on("error", () => {
-        if (!isConnected) setPillState("offline", "Offline");
+        if (!settled && !isConnected) {
+          settled = true;
+          clearTimeout(fallbackTimer);
+          try { mqttClient.end(true); } catch {}
+          connectToBroker(idx + 1);
+        } else if (!isConnected) {
+          setPillState("offline", "Offline");
+        }
       });
 
-      setInterval(() => {
+      clearInterval(heartbeatTimer);
+      heartbeatTimer = setInterval(() => {
         sendHeartbeat();
         pruneAndRenderCount();
       }, HEARTBEAT_MS);
 
-      document.addEventListener("visibilitychange", () => {
-        if (document.visibilityState === "visible") sendHeartbeat();
-      });
-
-      const leaveCleanup = () => {
-        if (mqttClient && mqttClient.connected) {
-          try {
-            mqttClient.publish(myTopic, "", { qos: 0, retain: true });
-            mqttClient.end(true);
-          } catch {
-            // Ignore errors on unload
+      if (!initLivePresenceAndChat._boundEvents) {
+        initLivePresenceAndChat._boundEvents = true;
+        document.addEventListener("visibilitychange", () => {
+          if (document.visibilityState === "visible" && mqttClient?.connected) {
+            mqttClient.publish(myTopic, JSON.stringify({ ts: Date.now() }), { qos: 0, retain: true });
           }
-        }
-      };
-      window.addEventListener("pagehide", leaveCleanup);
-      window.addEventListener("beforeunload", leaveCleanup);
+        });
+        const leaveCleanup = () => {
+          if (mqttClient && mqttClient.connected) {
+            try {
+              mqttClient.publish(myTopic, "", { qos: 0, retain: true });
+              mqttClient.end(true);
+            } catch {}
+          }
+        };
+        window.addEventListener("pagehide", leaveCleanup);
+        window.addEventListener("beforeunload", leaveCleanup);
+      }
     }
+
+    renderChatMessages();
 
     if (navigator.onLine === false) {
       setPillState("offline", "Offline");
       return;
     }
 
-    loadScript("https://unpkg.com/mqtt/dist/mqtt.min.js")
-      .catch(() => loadScript("https://cdn.jsdelivr.net/npm/mqtt/dist/mqtt.min.js"))
-      .then(startClient)
+    loadScript("https://cdn.jsdelivr.net/npm/mqtt/dist/mqtt.min.js")
+      .catch(() => loadScript("https://unpkg.com/mqtt/dist/mqtt.min.js"))
+      .then(() => connectToBroker(0))
       .catch(() => setPillState("offline", "Offline"));
   }
 
@@ -2896,5 +3047,5 @@
   initPracticeDeck("m1");
   rebuildVocabDeck(false);
   render();
-  initLivePresence();
+  initLivePresenceAndChat();
 })();

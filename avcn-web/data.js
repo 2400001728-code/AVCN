@@ -1,12 +1,12 @@
-// Auto-generated from Module 1-8 PDFs & Answer for MCQs 1-8 Excel files
+// Auto-generated from Module 1-8 PDFs & Answer for MCQs 1-8 Excel files + Module 9 Exam Form
 window.AVCN_DATA = {
   "course": {
     "title": "Anh Văn Chuyên Ngành CNTT (AVCN)",
     "subtitle": "Faculty of Information Technology — Nguyen Tat Thanh University",
     "author": "Dr. Cao Van Kien",
-    "totalModules": 8,
-    "totalQuestions": 320,
-    "totalVocab": 120
+    "totalModules": 9,
+    "totalQuestions": 360,
+    "totalVocab": 135
   },
   "modules": [
     {
@@ -4609,6 +4609,582 @@ window.AVCN_DATA = {
         "Cloud Computing",
         "AI & Databases"
       ]
+    },
+    {
+      "id": 9,
+      "title": "Midterm Exam Form (New)",
+      "titleVi": "Đề Thi Giữa Kỳ (Form Mới & Mở Rộng)",
+      "sourceFile": "BM-RDT-05 Exam Sample",
+      "intro": "40 multiple-choice questions modeled after the BM-RDT-05 midterm exam: paraphrased core concepts, multimedia graphics, programming, IoT, Edge computing, AR/VR, and quantum/nano computing.",
+      "color": "#f97316",
+      "short": "M9",
+      "topics": [
+        "Paraphrased M1-M7",
+        "Graphics & Layers",
+        "IoT, Edge, AR/VR & Quantum"
+      ],
+      "questions": [
+        {
+          "id": "m9-q1",
+          "number": 1,
+          "question": "Which technique learns patterns from example data to make predictions on new data?",
+          "options": {
+            "A": "Cloud computing",
+            "B": "Machine learning",
+            "C": "Data backup",
+            "D": "File compression"
+          },
+          "answer": "B",
+          "vi": "Kỹ thuật nào học các quy luật từ dữ liệu mẫu để đưa ra dự đoán trên dữ liệu mới? — Machine learning (Học máy).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q2",
+          "number": 2,
+          "question": "What does PC stand for?",
+          "options": {
+            "A": "Powerful Computer",
+            "B": "Personal Counter",
+            "C": "Personal Computer",
+            "D": "Pocket Computer"
+          },
+          "answer": "C",
+          "vi": "PC viết tắt của cụm từ nào? — Personal Computer (Máy tính cá nhân).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q3",
+          "number": 3,
+          "question": "What does VDU stand for?",
+          "options": {
+            "A": "Virtual Data Utility",
+            "B": "Video Download Unit",
+            "C": "Visual Display Unit",
+            "D": "Voice Detection Unit"
+          },
+          "answer": "C",
+          "vi": "VDU viết tắt của cụm từ nào? — Visual Display Unit (Màn hình hiển thị).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q4",
+          "number": 4,
+          "question": "After a computer processes input data, the meaningful result it produces is called ______.",
+          "options": {
+            "A": "hardware",
+            "B": "output",
+            "C": "software",
+            "D": "peripheral"
+          },
+          "answer": "B",
+          "vi": "Sau khi máy tính xử lý dữ liệu đầu vào, kết quả có ý nghĩa mà nó tạo ra được gọi là output (đầu ra).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q5",
+          "number": 5,
+          "question": "Raw facts and figures entered into a computer are called ...................",
+          "options": {
+            "A": "Hardware",
+            "B": "Software",
+            "C": "Data",
+            "D": "Output"
+          },
+          "answer": "C",
+          "vi": "Các dữ kiện và con số thô được nhập vào máy tính gọi là Data (dữ liệu).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q6",
+          "number": 6,
+          "question": "A word processor helps users perform a specific task. What type of software is it?",
+          "options": {
+            "A": "Device driver",
+            "B": "Operating system",
+            "C": "Application software",
+            "D": "Firmware"
+          },
+          "answer": "C",
+          "vi": "Trình xử lý văn bản giúp người dùng thực hiện tác vụ cụ thể thuộc loại Application software (phần mềm ứng dụng).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q7",
+          "number": 7,
+          "question": "Which term describes data or commands provided to a computer before it processes them?",
+          "options": {
+            "A": "Input",
+            "B": "Output",
+            "C": "Monitor",
+            "D": "Storage"
+          },
+          "answer": "A",
+          "vi": "Thuật ngữ nào mô tả dữ liệu hoặc lệnh được đưa vào máy tính trước khi xử lý? — Input (đầu vào).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q8",
+          "number": 8,
+          "question": "What collective term refers to the physical components of a computer system?",
+          "options": {
+            "A": "Software",
+            "B": "Hardware",
+            "C": "Firmware",
+            "D": "Data"
+          },
+          "answer": "B",
+          "vi": "Thuật ngữ chung chỉ các thành phần vật lý của hệ thống máy tính là Hardware (phần cứng).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q9",
+          "number": 9,
+          "question": "What is the specific term for devices such as keyboards, mice, and printers connected to a computer?",
+          "options": {
+            "A": "Operating systems",
+            "B": "Device drivers",
+            "C": "File formats",
+            "D": "Peripherals"
+          },
+          "answer": "D",
+          "vi": "Thuật ngữ riêng chỉ các thiết bị như bàn phím, chuột, máy in gắn vào máy tính là Peripherals (thiết bị ngoại vi).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q10",
+          "number": 10,
+          "question": "What is the main reason a modern computer can perform billions of calculations per second?",
+          "options": {
+            "A": "The size of the monitor",
+            "B": "The speed and architecture of its processor",
+            "C": "The number of peripheral devices connected",
+            "D": "The version of the operating system"
+          },
+          "answer": "B",
+          "vi": "Lý do chính giúp máy tính hiện đại thực hiện hàng tỷ phép tính mỗi giây là tốc độ và kiến trúc của bộ vi xử lý (CPU).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q11",
+          "number": 11,
+          "question": "Which category does a barcode reader belong to?",
+          "options": {
+            "A": "Output device",
+            "B": "Pointing device",
+            "C": "Input device",
+            "D": "Storage device"
+          },
+          "answer": "C",
+          "vi": "Máy đọc mã vạch thuộc nhóm nào? — Input device (thiết bị đầu vào).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q12",
+          "number": 12,
+          "question": "What does it mean to right-click on a computer mouse?",
+          "options": {
+            "A": "To move the cursor rapidly across the screen",
+            "B": "To press the right-side mouse button",
+            "C": "To double-press the left mouse button",
+            "D": "To unplug the mouse from the USB port"
+          },
+          "answer": "B",
+          "vi": "Nhấp chuột phải (right-click) có nghĩa là nhấn nút bên phải của chuột.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q13",
+          "number": 13,
+          "question": "Which image-editing operation removes the outer parts of a photograph to change its framing?",
+          "options": {
+            "A": "Resizing",
+            "B": "Rotating",
+            "C": "Cropping",
+            "D": "Sharpening"
+          },
+          "answer": "C",
+          "vi": "Thao tác chỉnh sửa ảnh nào loại bỏ phần viền ngoài để đổi khung hình? — Cropping (cắt ảnh).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q14",
+          "number": 14,
+          "question": "Which file format is commonly used to store compressed digital audio?",
+          "options": {
+            "A": "SVG",
+            "B": "PNG",
+            "C": "MP3",
+            "D": "TIFF"
+          },
+          "answer": "C",
+          "vi": "Định dạng tệp nào thường dùng để lưu âm thanh kỹ thuật số đã nén? — MP3.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q15",
+          "number": 15,
+          "question": "Which technique creates motion by setting an object's position at specific moments and letting the software calculate the frames between them?",
+          "options": {
+            "A": "Cropping",
+            "B": "Flattening",
+            "C": "Color correction",
+            "D": "Keyframe animation"
+          },
+          "answer": "D",
+          "vi": "Kỹ thuật tạo chuyển động bằng cách đặt vị trí đối tượng ở các thời điểm mốc rồi phần mềm tự tính các khung hình ở giữa gọi là Keyframe animation.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q16",
+          "number": 16,
+          "question": "Which control adjusts an image layer's transparency so that the layer underneath becomes visible?",
+          "options": {
+            "A": "Contrast",
+            "B": "Opacity",
+            "C": "Saturation",
+            "D": "Sharpness"
+          },
+          "answer": "B",
+          "vi": "Tùy chọn nào điều chỉnh độ trong suốt của lớp ảnh để lớp bên dưới hiện lên? — Opacity (độ mờ đục).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q17",
+          "number": 17,
+          "question": "Which procedure generally reduces the file size of a high-resolution JPEG photo without changing its pixel dimensions?",
+          "options": {
+            "A": "Adding unused metadata",
+            "B": "Increasing the canvas size",
+            "C": "Applying a stronger JPEG compression setting",
+            "D": "Renaming the file"
+          },
+          "answer": "C",
+          "vi": "Cách nào giảm dung lượng ảnh JPEG độ phân giải cao mà không thay đổi kích thước pixel? — Áp dụng mức nén JPEG mạnh hơn.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q18",
+          "number": 18,
+          "question": "A designer wants to edit a caption without changing the photograph beneath it. Which feature should the designer use?",
+          "options": {
+            "A": "Color balance",
+            "B": "A flat background image",
+            "C": "Image compression",
+            "D": "Separate layers"
+          },
+          "answer": "D",
+          "vi": "Nhà thiết kế muốn sửa chú thích mà không làm thay đổi bức ảnh bên dưới nên dùng tính năng Separate layers (các lớp tách biệt).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q19",
+          "number": 19,
+          "question": "Which type of image is composed of individual pixels?",
+          "options": {
+            "A": "Raster image",
+            "B": "Vector image",
+            "C": "Audio waveform",
+            "D": "3D mesh"
+          },
+          "answer": "A",
+          "vi": "Loại ảnh nào được cấu tạo từ các điểm ảnh (pixel) riêng lẻ? — Raster image (ảnh bitmap/raster).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q20",
+          "number": 20,
+          "question": "A designer needs to enlarge a logo for a poster while preserving sharp edges. Which format is suitable for storing the logo as scalable shapes?",
+          "options": {
+            "A": "JPEG",
+            "B": "BMP",
+            "C": "PNG",
+            "D": "SVG"
+          },
+          "answer": "D",
+          "vi": "Để phóng to logo làm áp phích mà vẫn giữ cạnh sắc nét dưới dạng hình vector co giãn được, nên dùng định dạng SVG.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q21",
+          "number": 21,
+          "question": "Which tool is used primarily to trim video clips and arrange them in sequence on a timeline?",
+          "options": {
+            "A": "Video editor",
+            "B": "Photo viewer",
+            "C": "Spreadsheet program",
+            "D": "Audio player"
+          },
+          "answer": "A",
+          "vi": "Công cụ nào chủ yếu dùng để cắt đoạn video và sắp xếp chúng theo thứ tự trên dòng thời gian (timeline)? — Video editor.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q22",
+          "number": 22,
+          "question": "What does a programming language primarily allow a programmer to do?",
+          "options": {
+            "A": "Increase the physical memory installed on a computer.",
+            "B": "Assign network addresses to connected devices.",
+            "C": "Express instructions that a computer can execute.",
+            "D": "Replace the processor in a computer."
+          },
+          "answer": "C",
+          "vi": "Ngôn ngữ lập trình chủ yếu cho phép lập trình viên diễn đạt các chỉ thị mà máy tính có thể thực thi.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q23",
+          "number": 23,
+          "question": "What is programming?",
+          "options": {
+            "A": "The process of designing computer hardware",
+            "B": "The process of writing instructions for a computer to perform tasks",
+            "C": "The process of repairing computer software",
+            "D": "The process of analyzing computer algorithms"
+          },
+          "answer": "B",
+          "vi": "Lập trình (programming) là quá trình viết các chỉ thị cho máy tính thực hiện nhiệm vụ.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q24",
+          "number": 24,
+          "question": "What does debugging involve?",
+          "options": {
+            "A": "Adding new features to a program.",
+            "B": "Writing user guides for a program.",
+            "C": "Finding, diagnosing, and fixing errors in code.",
+            "D": "Choosing a license for a program."
+          },
+          "answer": "C",
+          "vi": "Gỡ lỗi (debugging) bao gồm việc tìm kiếm, chẩn đoán và sửa lỗi trong mã nguồn.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q25",
+          "number": 25,
+          "question": "A wearable device analyzes sensor readings locally to give immediate feedback without sending raw readings to a remote server. Which approach does it use?",
+          "options": {
+            "A": "Batch processing in a remote data center",
+            "B": "Off-site data backup",
+            "C": "Remote desktop access",
+            "D": "Edge computing"
+          },
+          "answer": "D",
+          "vi": "Thiết bị đeo phân tích dữ liệu cảm biến ngay tại chỗ để phản hồi tức thì mà không gửi dữ liệu về máy chủ từ xa dùng phương pháp Edge computing (điện toán biên).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q26",
+          "number": 26,
+          "question": "Which technology overlays computer-generated labels onto a live view of a physical object?",
+          "options": {
+            "A": "Augmented reality",
+            "B": "Virtual reality",
+            "C": "Disk virtualization",
+            "D": "Video compression"
+          },
+          "answer": "A",
+          "vi": "Công nghệ nào phủ các nhãn/thông tin do máy tính tạo lên hình ảnh trực tiếp của vật thể thật? — Augmented reality (Thực tế tăng cường - AR).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q27",
+          "number": 27,
+          "question": "A smart greenhouse measures soil moisture and turns on a pump when the soil is too dry. Which part detects the moisture level?",
+          "options": {
+            "A": "The pump",
+            "B": "The water pipe",
+            "C": "The soil moisture sensor",
+            "D": "The power cable"
+          },
+          "answer": "C",
+          "vi": "Trong nhà kính thông minh, bộ phận nào đo và phát hiện độ ẩm đất? — The soil moisture sensor (cảm biến độ ẩm đất).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q28",
+          "number": 28,
+          "question": "In a robot arm, which component converts a control signal into physical movement?",
+          "options": {
+            "A": "Temperature sensor",
+            "B": "Actuator",
+            "C": "Camera",
+            "D": "Memory chip"
+          },
+          "answer": "B",
+          "vi": "Trong cánh tay robot, thành phần nào chuyển đổi tín hiệu điều khiển thành chuyển động vật lý? — Actuator (bộ chấp hành / cơ cấu chấp hành).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q29",
+          "number": 29,
+          "question": "Which technology uses a headset to place a trainee inside a fully simulated factory?",
+          "options": {
+            "A": "Augmented reality",
+            "B": "Computer-aided drafting",
+            "C": "Optical character recognition",
+            "D": "Virtual reality"
+          },
+          "answer": "D",
+          "vi": "Công nghệ dùng kính đeo đưa người học vào bên trong nhà máy mô phỏng hoàn toàn là Virtual reality (Thực tế ảo - VR).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q30",
+          "number": 30,
+          "question": "Which term describes technology that manipulates matter at the scale of atoms and molecules to build tiny materials or devices?",
+          "options": {
+            "A": "Nanotechnology",
+            "B": "Cryptography",
+            "C": "Telecommunications",
+            "D": "Desktop publishing"
+          },
+          "answer": "A",
+          "vi": "Thuật ngữ mô tả công nghệ thao tác vật chất ở quy mô nguyên tử và phân tử là Nanotechnology (Công nghệ nano).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q31",
+          "number": 31,
+          "question": "Which term describes physical objects such as sensors and appliances that connect to a network and exchange data?",
+          "options": {
+            "A": "Internet of Things",
+            "B": "Virtual private network",
+            "C": "Desktop publishing",
+            "D": "Optical storage"
+          },
+          "answer": "A",
+          "vi": "Thuật ngữ mô tả các vật thể vật lý như cảm biến và thiết bị gia dụng kết nối mạng và trao đổi dữ liệu là Internet of Things (IoT).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q32",
+          "number": 32,
+          "question": "Which term refers to the basic unit of information in a quantum computer?",
+          "options": {
+            "A": "Byte",
+            "B": "Pixel",
+            "C": "Qubit",
+            "D": "Packet"
+          },
+          "answer": "C",
+          "vi": "Đơn vị thông tin cơ bản trong máy tính lượng tử gọi là Qubit (quantum bit).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q33",
+          "number": 33,
+          "question": "A smart-home system uses a motion sensor to switch off lights automatically after a room is empty for several minutes. Which application does this illustrate?",
+          "options": {
+            "A": "Data compression",
+            "B": "Virtual reality",
+            "C": "Optical character recognition",
+            "D": "Home automation"
+          },
+          "answer": "D",
+          "vi": "Hệ thống dùng cảm biến chuyển động tự động tắt đèn khi phòng trống minh họa cho Home automation (tự động hóa nhà thông minh).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q34",
+          "number": 34,
+          "question": "Which term describes computing systems designed to mimic aspects of how the brain processes information, such as signaling between neurons?",
+          "options": {
+            "A": "Batch processing",
+            "B": "Neuromorphic (brain-inspired) computing",
+            "C": "Optical character recognition",
+            "D": "Desktop publishing"
+          },
+          "answer": "B",
+          "vi": "Hệ thống tính toán thiết kế mô phỏng cách não bộ xử lý thông tin giữa các nơ-ron gọi là Neuromorphic / Brain-inspired computing (điện toán mô phỏng thần kinh).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q35",
+          "number": 35,
+          "question": "Why does active work disappear from RAM when a computer unexpectedly loses electrical power?",
+          "options": {
+            "A": "RAM is volatile temporary memory",
+            "B": "RAM is read-only optical storage",
+            "C": "RAM permanently writes data to magnetic tape",
+            "D": "RAM uses laser beams to store bits"
+          },
+          "answer": "A",
+          "vi": "Dữ liệu đang làm việc biến mất khỏi RAM khi mất điện đột ngột vì RAM là bộ nhớ tạm thời khả biến (volatile memory).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q36",
+          "number": 36,
+          "question": "Which component translates source code written by a programmer into machine code before the program runs?",
+          "options": {
+            "A": "Spreadsheet",
+            "B": "Compiler",
+            "C": "Router",
+            "D": "Scanner"
+          },
+          "answer": "B",
+          "vi": "Thành phần nào dịch mã nguồn do lập trình viên viết sang mã máy trước khi chương trình chạy? — Compiler (trình biên dịch).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q37",
+          "number": 37,
+          "question": "An employee works from a cafe and uses an encrypted tunnel over public Wi-Fi to access the company's private network safely. Which technology is used?",
+          "options": {
+            "A": "Virtual private network (VPN)",
+            "B": "Personal area network (PAN)",
+            "C": "Optical disk jukebox",
+            "D": "Word processor"
+          },
+          "answer": "A",
+          "vi": "Nhân viên dùng đường hầm mã hóa qua Wi-Fi công cộng để truy cập an toàn vào mạng nội bộ công ty đang sử dụng VPN (Mạng riêng ảo).",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q38",
+          "number": 38,
+          "question": "Which statement accurately contrasts a router with a network switch?",
+          "options": {
+            "A": "A router connects different networks, while a switch connects devices within the same local network.",
+            "B": "A router stores backups on magnetic tape, while a switch prints documents.",
+            "C": "A router edits raster images, while a switch compiles Java code.",
+            "D": "A router is an input device, while a switch is a database language."
+          },
+          "answer": "A",
+          "vi": "Router kết nối các mạng khác nhau, trong khi switch kết nối các thiết bị trong cùng một mạng cục bộ.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q39",
+          "number": 39,
+          "question": "Which key difference distinguishes a computer worm from a traditional computer virus?",
+          "options": {
+            "A": "A worm can replicate and spread independently, whereas a virus needs a host program to run.",
+            "B": "A worm only affects hardware monitors, whereas a virus only affects printers.",
+            "C": "A worm improves SSD speed, whereas a virus expands RAM capacity.",
+            "D": "A worm is open-source software, whereas a virus is a spreadsheet formula."
+          },
+          "answer": "A",
+          "vi": "Điểm khác biệt chính: Worm (sâu máy tính) tự nhân bản và chạy độc lập, còn virus cần một chương trình vật chủ để chạy.",
+          "lockOptionOrder": false
+        },
+        {
+          "id": "m9-q40",
+          "number": 40,
+          "question": "Which characteristic differentiates open-source software from proprietary software?",
+          "options": {
+            "A": "Open-source software can only run without an operating system.",
+            "B": "Open-source software distributes its source code so developers can inspect and modify it.",
+            "C": "Proprietary software always forbids saving files to an SSD.",
+            "D": "Proprietary software cannot use a graphical user interface."
+          },
+          "answer": "B",
+          "vi": "Phần mềm mã nguồn mở (open-source) công khai mã nguồn để lập trình viên có thể xem và chỉnh sửa, khác với phần mềm độc quyền (proprietary).",
+          "lockOptionOrder": false
+        }
+      ]
     }
   ],
   "vocab": [
@@ -5691,6 +6267,141 @@ window.AVCN_DATA = {
       "vi": "Ngôn ngữ truy vấn có cấu trúc",
       "definition": "The standard query language used to interact with relational databases.",
       "example": "Use SQL SELECT statements to retrieve records from a table."
+    },
+    {
+      "id": "v9-1",
+      "moduleId": 9,
+      "term": "Edge computing",
+      "pos": "n. phr.",
+      "vi": "Điện toán biên (xử lý tại chỗ)",
+      "definition": "Processing sensor data locally on a device rather than sending raw data to a distant server.",
+      "example": "Wearables use edge computing to give instant health feedback."
+    },
+    {
+      "id": "v9-2",
+      "moduleId": 9,
+      "term": "Augmented Reality (AR)",
+      "pos": "n.",
+      "vi": "Thực tế tăng cường",
+      "definition": "Technology that overlays computer-generated labels or graphics onto a live view of the real world.",
+      "example": "AR apps overlay repair instructions onto real machine parts."
+    },
+    {
+      "id": "v9-3",
+      "moduleId": 9,
+      "term": "Virtual Reality (VR)",
+      "pos": "n.",
+      "vi": "Thực tế ảo",
+      "definition": "Technology using a headset to immerse a user in a completely simulated 3D environment.",
+      "example": "Trainees wear a VR headset to practice inside a simulated factory."
+    },
+    {
+      "id": "v9-4",
+      "moduleId": 9,
+      "term": "Sensor",
+      "pos": "n.",
+      "vi": "Cảm biến",
+      "definition": "A device that detects and measures physical properties such as moisture, motion, or temperature.",
+      "example": "A soil moisture sensor detects when crops need watering."
+    },
+    {
+      "id": "v9-5",
+      "moduleId": 9,
+      "term": "Actuator",
+      "pos": "n.",
+      "vi": "Bộ chấp hành (cơ cấu tạo chuyển động)",
+      "definition": "A hardware component that converts a control signal into physical movement.",
+      "example": "Actuators move the joints of a robotic arm."
+    },
+    {
+      "id": "v9-6",
+      "moduleId": 9,
+      "term": "Nanotechnology",
+      "pos": "n.",
+      "vi": "Công nghệ nano",
+      "definition": "Technology that manipulates matter at the scale of atoms and molecules.",
+      "example": "Nanotechnology enables ultra-small medical sensors and materials."
+    },
+    {
+      "id": "v9-7",
+      "moduleId": 9,
+      "term": "Internet of Things (IoT)",
+      "pos": "n.",
+      "vi": "Internet vạn vật",
+      "definition": "A network of physical objects like sensors and appliances that connect and exchange data.",
+      "example": "Smart thermostats and lights are common IoT devices."
+    },
+    {
+      "id": "v9-8",
+      "moduleId": 9,
+      "term": "Qubit",
+      "pos": "n.",
+      "vi": "Bit lượng tử",
+      "definition": "The basic unit of information in a quantum computer.",
+      "example": "Unlike a classical bit, a qubit can represent a superposition of 0 and 1."
+    },
+    {
+      "id": "v9-9",
+      "moduleId": 9,
+      "term": "Home automation",
+      "pos": "n. phr.",
+      "vi": "Tự động hóa nhà thông minh",
+      "definition": "Using sensors and networked controls to automate lighting, climate, and security at home.",
+      "example": "Motion-activated lights are a classic home automation feature."
+    },
+    {
+      "id": "v9-10",
+      "moduleId": 9,
+      "term": "Neuromorphic computing",
+      "pos": "n. phr.",
+      "vi": "Điện toán mô phỏng thần kinh",
+      "definition": "Computing systems designed to mimic how biological brains process signals between neurons.",
+      "example": "Neuromorphic chips imitate neuron signaling for low-power AI."
+    },
+    {
+      "id": "v9-11",
+      "moduleId": 9,
+      "term": "Raster image",
+      "pos": "n.",
+      "vi": "Ảnh điểm ảnh (Bitmap)",
+      "definition": "A digital image composed of a grid of individual colored pixels.",
+      "example": "Photographs saved as JPEG or PNG are raster images."
+    },
+    {
+      "id": "v9-12",
+      "moduleId": 9,
+      "term": "SVG (Scalable Vector Graphics)",
+      "pos": "n.",
+      "vi": "Đồ họa vector co giãn",
+      "definition": "A vector image format storing shapes mathematically so logos stay sharp at any size.",
+      "example": "Use SVG when enlarging a company logo for a poster."
+    },
+    {
+      "id": "v9-13",
+      "moduleId": 9,
+      "term": "Opacity",
+      "pos": "n.",
+      "vi": "Độ mờ đục / Trong suốt",
+      "definition": "A control adjusting how transparent an image layer is so layers underneath show through.",
+      "example": "Lower the layer opacity to blend the watermark subtly."
+    },
+    {
+      "id": "v9-14",
+      "moduleId": 9,
+      "term": "Separate layers",
+      "pos": "n. phr.",
+      "vi": "Các lớp tách biệt",
+      "definition": "An editing feature keeping text or elements isolated from the background photo.",
+      "example": "Put captions on separate layers so you can edit text anytime."
+    },
+    {
+      "id": "v9-15",
+      "moduleId": 9,
+      "term": "Keyframe animation",
+      "pos": "n. phr.",
+      "vi": "Hoạt hình khung hình chính",
+      "definition": "Creating motion by setting positions at key moments while software interpolates frames between them.",
+      "example": "Keyframe animation makes moving objects across the screen smooth."
     }
   ],
   "questionFrames": [
@@ -7542,6 +8253,136 @@ window.AVCN_DATA = {
         "router (bộ định tuyến)",
         "và switch (bộ chuyển mạch)",
         "là gì?"
+      ]
+    },
+    {
+      "qid": "m9-q25",
+      "moduleId": 9,
+      "chunks": [
+        {
+          "en": "A wearable device",
+          "vi": "Một thiết bị đeo"
+        },
+        {
+          "en": "analyzes sensor readings locally",
+          "vi": "phân tích dữ liệu cảm biến tại chỗ"
+        },
+        {
+          "en": "without sending to a remote server.",
+          "vi": "mà không gửi về máy chủ từ xa."
+        },
+        {
+          "en": "Which approach does it use?",
+          "vi": "Nó dùng cách tiếp cận nào?"
+        }
+      ],
+      "viTokens": [
+        "Thiết bị đeo",
+        "phân tích dữ liệu cảm biến tại chỗ",
+        "không gửi về máy chủ xa",
+        "dùng phương pháp nào?"
+      ]
+    },
+    {
+      "qid": "m9-q26",
+      "moduleId": 9,
+      "chunks": [
+        {
+          "en": "Which technology",
+          "vi": "Công nghệ nào"
+        },
+        {
+          "en": "overlays computer-generated labels",
+          "vi": "phủ các nhãn do máy tính tạo"
+        },
+        {
+          "en": "onto a live view",
+          "vi": "lên hình ảnh trực tiếp"
+        },
+        {
+          "en": "of a physical object?",
+          "vi": "của vật thể thật?"
+        }
+      ],
+      "viTokens": [
+        "Công nghệ nào",
+        "phủ nhãn ảo do máy tính tạo",
+        "lên hình ảnh trực tiếp",
+        "của vật thể thật?"
+      ]
+    },
+    {
+      "qid": "m9-q28",
+      "moduleId": 9,
+      "chunks": [
+        {
+          "en": "In a robot arm,",
+          "vi": "Trong cánh tay robot,"
+        },
+        {
+          "en": "which component",
+          "vi": "thành phần nào"
+        },
+        {
+          "en": "converts a control signal",
+          "vi": "chuyển đổi tín hiệu điều khiển"
+        },
+        {
+          "en": "into physical movement?",
+          "vi": "thành chuyển động vật lý?"
+        }
+      ],
+      "viTokens": [
+        "Trong cánh tay robot,",
+        "thành phần nào",
+        "chuyển tín hiệu điều khiển",
+        "thành chuyển động vật lý?"
+      ]
+    },
+    {
+      "qid": "m9-q30",
+      "moduleId": 9,
+      "chunks": [
+        {
+          "en": "Which term describes technology",
+          "vi": "Thuật ngữ nào mô tả công nghệ"
+        },
+        {
+          "en": "that manipulates matter",
+          "vi": "thao tác vật chất"
+        },
+        {
+          "en": "at the scale of atoms and molecules?",
+          "vi": "ở quy mô nguyên tử và phân tử?"
+        }
+      ],
+      "viTokens": [
+        "Thuật ngữ nào mô tả công nghệ",
+        "thao tác vật chất",
+        "ở quy mô nguyên tử và phân tử?"
+      ]
+    },
+    {
+      "qid": "m9-q32",
+      "moduleId": 9,
+      "chunks": [
+        {
+          "en": "Which term refers to",
+          "vi": "Thuật ngữ nào chỉ"
+        },
+        {
+          "en": "the basic unit of information",
+          "vi": "đơn vị thông tin cơ bản"
+        },
+        {
+          "en": "in a quantum computer?",
+          "vi": "trong máy tính lượng tử?"
+        }
+      ],
+      "viTokens": [
+        "Thuật ngữ nào chỉ",
+        "đơn vị thông tin cơ bản",
+        "trong máy tính lượng tử?"
       ]
     }
   ]

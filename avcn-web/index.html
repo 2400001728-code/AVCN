@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#4f46e5" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <title>AVCN Master — Học Anh Văn Chuyên Ngành CNTT (8 Modules • 320 Câu)</title>
+  <title>AVCN Master — Học Anh Văn Chuyên Ngành CNTT (9 Modules • 360 Câu)</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%234f46e5'/><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='800' font-size='28'>IT</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -23,7 +23,7 @@
         <div class="brand-logo" aria-hidden="true">IT</div>
         <div class="brand-text">
           <div class="brand-name">AVCN Master</div>
-          <div class="brand-sub">NTTU • 8 Modules • 320 Qs</div>
+          <div class="brand-sub">NTTU • 9 Modules • 360 Qs</div>
         </div>
       </div>
 
@@ -50,7 +50,7 @@
         </button>
         <button class="nav-item" data-view="bank">
           <span class="nav-icon">📚</span>
-          <span>Ngân hàng 320 câu</span>
+          <span>Ngân hàng 360 câu</span>
         </button>
       </nav>
 
@@ -58,7 +58,7 @@
         <div class="mini-stat-box">
           <div class="mini-stat-row">
             <span>Tiến độ chung</span>
-            <strong id="sidebar-mastery">0 / 320</strong>
+            <strong id="sidebar-mastery">0 / 360</strong>
           </div>
           <div class="progress-track">
             <div class="progress-fill" id="sidebar-progress-bar" style="width: 0%"></div>
@@ -91,9 +91,12 @@
           <div class="topbar-title" id="topbar-title">Tổng quan khóa học</div>
         </div>
         <div class="topbar-right">
-          <button type="button" class="online-pill is-connecting" id="online-pill" title="Số người đang online trên web AVCN">
+          <button type="button" class="online-pill is-connecting" id="online-pill" title="Xem số người đang online &amp; mở Chat phòng học">
             <span class="online-dot" aria-hidden="true"></span>
             <span id="online-count-text">... online</span>
+            <span class="chat-pill-sep">•</span>
+            <span>💬 Chat</span>
+            <span class="chat-unread-dot hidden" id="chat-unread-dot"></span>
           </button>
           <label class="speech-rate-control" title="Tốc độ đọc tiếng Anh">
             <span>🔊</span>
@@ -156,9 +159,33 @@
       <span>🗂️</span><span>Từ vựng</span>
     </button>
     <button class="mb-nav-item" data-view="bank">
-      <span>📚</span><span>320 Câu</span>
+      <span>📚</span><span>360 Câu</span>
     </button>
   </nav>
+
+  <!-- Realtime Study Chat Modal -->
+  <div class="modal-backdrop hidden" id="chat-modal" role="dialog" aria-modal="true" aria-labelledby="chat-modal-title">
+    <div class="modal-card chat-modal-card">
+      <div class="modal-header">
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+          <h3 id="chat-modal-title">💬 Chat trực tuyến AVCN</h3>
+          <span class="chip" id="chat-modal-status">Đang kết nối...</span>
+        </div>
+        <button class="btn-icon" id="btn-close-chat" aria-label="Đóng">✕</button>
+      </div>
+      <div class="chat-name-row">
+        <span class="muted" style="font-size:12.5px;">Tên của bạn:</span>
+        <input type="text" class="text-input" id="chat-name-input" maxlength="24" placeholder="VD: Gia Bảo" />
+      </div>
+      <div class="chat-messages" id="chat-messages">
+        <div class="muted" style="text-align:center;font-size:13px;padding:20px 8px;">Chưa có tin nhắn nào. Hãy nhắn "Hi" để test cùng mọi người nhé!</div>
+      </div>
+      <form class="chat-input-row" id="chat-form">
+        <input type="text" class="text-input" id="chat-text-input" maxlength="300" placeholder="Nhắn hỏi bài hoặc trao đổi đáp án..." autocomplete="off" />
+        <button type="submit" class="btn-primary btn-sm" id="btn-chat-send">Gửi</button>
+      </form>
+    </div>
+  </div>
 
   <!-- Inline Term Quick-Lookup Modal -->
   <div class="modal-backdrop hidden" id="term-modal" role="dialog" aria-modal="true" aria-labelledby="term-modal-title">

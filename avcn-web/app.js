@@ -144,6 +144,8 @@
       shuffleOpts: false,
       alwaysShowVi: false,
       autoNext: false,
+      wordByWord: false,
+      selectedWord: null,
       deck: [],
       index: 0,
       showHint: false,
@@ -192,6 +194,7 @@
       search: "",
       showAnswers: true,
       showVi: true,
+      wordByWord: false,
       editingNoteId: null,
     },
     translate: {
@@ -227,7 +230,30 @@
       .replace(/'/g, "&#39;");
   }
 
-  // Safely render text with clickable inline IT terms (escaped segment by segment)
+  const WORD_DICT = DATA.wordDict || {};
+
+  function lookupWordVi(word) {
+    const low = String(word ?? "").toLowerCase();
+    return WORD_DICT[low] || WORD_DICT[low.replace(/'s$/, "")] || "";
+  }
+
+  function wrapPlainWords(segment) {
+    return segment
+      .split(/([A-Za-z]+(?:'[A-Za-z]+)?)/g)
+      .map((part) => {
+        if (!part) return "";
+        if (/^[A-Za-z]+(?:'[A-Za-z]+)?$/.test(part)) {
+          const vi = lookupWordVi(part);
+          if (vi) {
+            return `<button type="button" class="word-token" data-word="${esc(part)}" title="${esc(vi)}">${esc(part)}</button>`;
+          }
+        }
+        return esc(part);
+      })
+      .join("");
+  }
+
+  // Safely render text with clickable IT terms AND individual English words
   function renderWithInlineTerms(text, moduleId) {
     const raw = String(text ?? "");
     let result = "";
@@ -239,12 +265,33 @@
       const candidates = TERM_LOOKUP_BY_LOWER[matchedStr.toLowerCase()];
       if (!candidates || !candidates.length) continue;
       const vid = candidates.find((id) => VOCAB_MAP[id]?.moduleId === moduleId) || candidates[0];
-      result += esc(raw.slice(lastIndex, match.index));
+      result += wrapPlainWords(raw.slice(lastIndex, match.index));
       result += `<button type="button" class="inline-term" data-term-id="${vid}" title="Bấm để xem nghĩa thuật ngữ IT">${esc(matchedStr)}</button>`;
       lastIndex = match.index + matchedStr.length;
     }
-    result += esc(raw.slice(lastIndex));
+    result += wrapPlainWords(raw.slice(lastIndex));
     return result;
+  }
+
+  function renderWordByWord(text, insideButton) {
+    const raw = String(text ?? "");
+    const parts = raw.match(/[A-Za-z]+(?:'[A-Za-z]+)?|\s+|[^A-Za-z\s]+/g) || [];
+    const tag = insideButton ? "span" : "button";
+    const extraAttr = insideButton ? "" : ' type="button"';
+    return `<div class="wbw-wrap">${parts
+      .map((part) => {
+        if (/^\s+$/.test(part)) return "";
+        if (/^[A-Za-z]+(?:'[A-Za-z]+)?$/.test(part)) {
+          const vi = lookupWordVi(part) || "—";
+          const speakAttr = insideButton ? "" : ` data-speak-text="${esc(part)}" title="Bấm để nghe phát âm '${esc(part)}'"`;
+          return `<${tag}${extraAttr} class="wbw-token"${speakAttr}>
+            <span class="wbw-en">${esc(part)}</span>
+            <span class="wbw-vi">${esc(vi)}</span>
+          </${tag}>`;
+        }
+        return `<span class="wbw-punct">${esc(part)}</span>`;
+      })
+      .join("")}</div>`;
   }
 
   function shuffleArray(arr) {
@@ -531,6 +578,7 @@
     state.practice.index = 0;
     state.practice.showHint = state.practice.alwaysShowVi;
     state.practice.editingNote = false;
+    state.practice.selectedWord = null;
     state.practice.sessionCorrect = 0;
     state.practice.sessionTotal = 0;
   }
@@ -560,6 +608,7 @@
           <button class="btn-secondary btn-sm" id="btn-practice-restart">🔄 Làm lại</button>
         </div>
         <div class="toolbar-group">
+          <label class="toggle-pill"><input type="checkbox" id="chk-word-by-word" ${p.wordByWord ? "checked" : ""}/> 🔤 Dịch từng chữ</label>
           <label class="toggle-pill"><input type="checkbox" id="chk-shuffle-q" ${p.shuffleQ ? "checked" : ""}/> Trộn câu</label>
           ${p.mode === "quiz" ? `<label class="toggle-pill"><input type="checkbox" id="chk-shuffle-o" ${p.shuffleOpts ? "checked" : ""}/> Trộn đáp án</label>` : ""}
           <label class="toggle-pill"><input type="checkbox" id="chk-always-vi" ${p.alwaysShowVi ? "checked" : ""}/> Luôn hiện dịch</label>
@@ -600,7 +649,7 @@
           <button class="${cls}" data-opt-key="${opt.displayKey}" ${item.revealed ? "disabled" : ""}>
             <span class="option-main">
               <span class="option-letter">${opt.displayKey}</span>
-              <span>${esc(opt.text)}</span>
+              <span>${p.wordByWord ? renderWordByWord(opt.text, true) : esc(opt.text)}</span>
             </span>
             <span class="opt-speak-btn" role="button" tabindex="-1" data-speak-opt="${esc(opt.text)}" title="Nghe phát âm đáp án">🔊</span>
           </button>
@@ -670,6 +719,7 @@
           </div>
           <div style="display:flex;align-items:center;gap:6px;">
             <span class="muted" style="font-size:12.5px;margin-right:4px;">Phiên này: <strong>${p.sessionCorrect}/${p.sessionTotal}</strong></span>
+            <button class="btn-icon" id="btn-practice-wbw" title="Bật/Tắt dịch từng chữ bên dưới" style="${p.wordByWord ? "background:var(--primary-soft);border-color:var(--primary);color:var(--primary);" : ""}">🔤</button>
             <button class="btn-icon" id="btn-practice-note" title="Ghi chú cá nhân (N)">📝</button>
             <button class="btn-icon" id="btn-practice-hint" title="Hiện/Ẩn dịch tiếng Việt (H)">💡</button>
             <button class="btn-icon" id="btn-practice-speak" title="Đọc câu hỏi tiếng Anh (P)">🔊</button>
@@ -678,8 +728,24 @@
         </div>
 
         <div class="quiz-question-row">
-          <p class="quiz-question-text">${renderWithInlineTerms(q.question, q.moduleId)}</p>
+          ${p.wordByWord ? renderWordByWord(q.question, false) : `<p class="quiz-question-text">${renderWithInlineTerms(q.question, q.moduleId)}</p>`}
         </div>
+
+        ${
+          !p.wordByWord && p.selectedWord
+            ? `<div class="word-gloss-bar">
+                 <div>
+                   <span style="font-weight:800;color:var(--primary);">${esc(p.selectedWord.word)}</span>
+                   <span class="muted"> → </span>
+                   <strong>${esc(p.selectedWord.vi)}</strong>
+                 </div>
+                 <div style="display:flex;gap:6px;">
+                   <button type="button" class="btn-icon" style="width:28px;height:28px;" data-speak-text="${esc(p.selectedWord.word)}" title="Phát âm từ này">🔊</button>
+                   <button type="button" class="btn-icon" style="width:28px;height:28px;" id="btn-close-word-gloss" title="Đóng">✕</button>
+                 </div>
+               </div>`
+            : ""
+        }
 
         ${showViBox && q.vi ? `<div class="vi-hint-box"><strong>🇻🇳 Gợi ý / Dịch nghĩa:</strong> ${esc(q.vi)}</div>` : ""}
         ${item.revealed && q.answerNote ? `<div class="answer-note-2025"><strong>⚠️ Cập nhật 2025:</strong> ${esc(q.answerNote)}</div>` : ""}
@@ -721,9 +787,10 @@
       ${dotsHtml}
 
       <div class="shortcuts-bar">
-        Bấm vào từ <span style="border-bottom:1.5px dashed var(--primary);padding:0 2px;">gạch chân</span> để xem nghĩa IT •
+        Bấm vào <strong>bất kỳ chữ tiếng Anh nào</strong> để dịch từng chữ •
+        Nút <strong>🔤</strong> để hiện nghĩa dưới từng chữ •
         Phím tắt: <span class="kbd">A</span>-<span class="kbd">D</span>/<span class="kbd">1</span>-<span class="kbd">4</span> •
-        <span class="kbd">H</span> dịch • <span class="kbd">P</span> đọc • <span class="kbd">S</span> sao • <span class="kbd">←</span>/<span class="kbd">→</span>
+        <span class="kbd">H</span> dịch • <span class="kbd">P</span> đọc • <span class="kbd">←</span>/<span class="kbd">→</span>
       </div>
     `;
   }
@@ -1450,6 +1517,7 @@
           </select>
         </div>
         <div class="toolbar-group">
+          <label class="toggle-pill"><input type="checkbox" id="bank-word-by-word" ${b.wordByWord ? "checked" : ""}/> 🔤 Dịch từng chữ</label>
           <label class="toggle-pill"><input type="checkbox" id="bank-show-ans" ${b.showAnswers ? "checked" : ""}/> Hiện đáp án</label>
           <label class="toggle-pill"><input type="checkbox" id="bank-show-vi" ${b.showVi ? "checked" : ""}/> Hiện dịch Việt</label>
           <button class="btn-secondary btn-sm" id="btn-print-bank" title="In hoặc lưu thành PDF">🖨️ In / Lưu PDF</button>
@@ -1483,10 +1551,10 @@
                         <button class="btn-icon" data-toggle-bookmark="${q.id}" title="Đánh dấu">${progress.bookmarks[q.id] ? "⭐" : "☆"}</button>
                       </div>
                     </div>
-                    <div style="font-weight:700;font-size:15.5px;">${renderWithInlineTerms(q.question, q.moduleId)}</div>
+                    <div style="font-weight:700;font-size:15.5px;">${b.wordByWord ? renderWordByWord(q.question, false) : renderWithInlineTerms(q.question, q.moduleId)}</div>
                     <div class="bank-opts">
                       ${Object.entries(q.options)
-                        .map(([k, txt]) => `<div class="bank-opt ${b.showAnswers && k === q.answer ? "is-ans" : ""}"><strong>${k}.</strong> ${esc(txt)}</div>`)
+                        .map(([k, txt]) => `<div class="bank-opt ${b.showAnswers && k === q.answer ? "is-ans" : ""}"><strong>${k}.</strong> ${b.wordByWord ? renderWordByWord(txt, false) : esc(txt)}</div>`)
                         .join("")}
                     </div>
                     ${b.showVi && q.vi ? `<div class="vi-hint-box" style="margin-top:10px;margin-bottom:0;"><strong>🇻🇳 Dịch &amp; ghi chú:</strong> ${esc(q.vi)}</div>` : ""}
@@ -1904,6 +1972,28 @@
       return;
     }
 
+    const wordTok = e.target.closest(".word-token");
+    if (wordTok) {
+      e.stopPropagation();
+      const word = wordTok.dataset.word;
+      const vi = lookupWordVi(word);
+      if (!vi) return;
+      if (state.view === "practice") {
+        state.practice.selectedWord = { word, vi };
+        render();
+      } else {
+        state.currentTermModal = { term: word, pos: "từ vựng", vi, definition: "", example: "" };
+        document.getElementById("term-modal-mod").textContent = "Dịch từng chữ";
+        document.getElementById("term-modal-title").textContent = word;
+        document.getElementById("term-modal-pos").textContent = "";
+        document.getElementById("term-modal-vi").textContent = vi;
+        document.getElementById("term-modal-def").textContent = "Bấm biểu tượng loa 🔊 phía trên để nghe phát âm tiếng Anh của từ này.";
+        document.getElementById("term-modal-ex").textContent = "";
+        document.getElementById("term-modal").classList.remove("hidden");
+      }
+      return;
+    }
+
     const speakOptBtn = e.target.closest("[data-speak-opt]");
     if (speakOptBtn) {
       e.stopPropagation();
@@ -2111,6 +2201,17 @@
       handlePracticeAnswer(optBtn.dataset.optKey);
       return;
     }
+    if (e.target.closest("#btn-practice-wbw")) {
+      state.practice.wordByWord = !state.practice.wordByWord;
+      state.practice.selectedWord = null;
+      render();
+      return;
+    }
+    if (e.target.closest("#btn-close-word-gloss")) {
+      state.practice.selectedWord = null;
+      render();
+      return;
+    }
     if (e.target.closest("#btn-practice-hint")) {
       state.practice.showHint = !state.practice.showHint;
       render();
@@ -2161,6 +2262,7 @@
         state.practice.index -= 1;
         state.practice.showHint = state.practice.alwaysShowVi;
         state.practice.editingNote = false;
+        state.practice.selectedWord = null;
         render();
       }
       return;
@@ -2170,6 +2272,7 @@
         state.practice.index += 1;
         state.practice.showHint = state.practice.alwaysShowVi;
         state.practice.editingNote = false;
+        state.practice.selectedWord = null;
         render();
       }
       return;
@@ -2419,6 +2522,10 @@
       state.practice.showHint = state.practice.alwaysShowVi;
       state.practice.editingNote = false;
       render();
+    } else if (id === "chk-word-by-word") {
+      state.practice.wordByWord = e.target.checked;
+      state.practice.selectedWord = null;
+      render();
     } else if (id === "chk-shuffle-q") {
       state.practice.shuffleQ = e.target.checked;
       initPracticeDeck(state.practice.source);
@@ -2463,6 +2570,9 @@
       render();
     } else if (id === "bank-status-filter") {
       state.bank.statusFilter = e.target.value;
+      render();
+    } else if (id === "bank-word-by-word") {
+      state.bank.wordByWord = e.target.checked;
       render();
     } else if (id === "bank-show-ans") {
       state.bank.showAnswers = e.target.checked;
